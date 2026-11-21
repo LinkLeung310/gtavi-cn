@@ -1,0 +1,1355 @@
+{
+  "regions": {
+    "Nuestra Señora del Ocio": {
+      "url": "/gtavi-cn/assets/discoveries/more-del-ocio-map.jpg",
+      "alt": "清空潜点后的地图卡片标出了 Del Ocio 与 Key Lento 的相对位置。",
+      "credit": "GTA BOOM",
+      "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
+    },
+    "Abismo Key": {
+      "url": "/gtavi-cn/assets/atlas-regions/abismo-key.webp",
+      "alt": "Abismo Key 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/abismo-key/"
+    },
+    "Ambrosia": {
+      "url": "/gtavi-cn/assets/atlas-regions/ambrosia.webp",
+      "alt": "Ambrosia 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/ambrosia/"
+    },
+    "Balsero": {
+      "url": "/gtavi-cn/assets/atlas-regions/balsero.webp",
+      "alt": "Balsero 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/balsero/"
+    },
+    "Bayside": {
+      "url": "/gtavi-cn/assets/atlas-regions/bayside.webp",
+      "alt": "Bayside 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/bayside/"
+    },
+    "Belpoint": {
+      "url": "/gtavi-cn/assets/atlas-regions/belpoint.webp",
+      "alt": "Belpoint 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/belpoint/"
+    },
+    "Belville": {
+      "url": "/gtavi-cn/assets/atlas-regions/belville.webp",
+      "alt": "Belville 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/belville/"
+    },
+    "Big Pine": {
+      "url": "/gtavi-cn/assets/atlas-regions/big-pine.webp",
+      "alt": "Big Pine 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/big-pine/"
+    },
+    "Bluegrass": {
+      "url": "/gtavi-cn/assets/atlas-regions/bluegrass.webp",
+      "alt": "Bluegrass 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/under-the-bridge/bluegrass-railroad-bridge/"
+    },
+    "Bobcat Key": {
+      "url": "/gtavi-cn/assets/atlas-regions/bobcat-key.webp",
+      "alt": "Bobcat Key 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/bobcat-key/"
+    },
+    "Bonanza": {
+      "url": "/gtavi-cn/assets/atlas-regions/bonanza.webp",
+      "alt": "Bonanza 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/bonanza/"
+    },
+    "Buckskin Swamp": {
+      "url": "/gtavi-cn/assets/atlas-regions/buckskin-swamp.webp",
+      "alt": "Buckskin Swamp 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/buckskin-swamp/"
+    },
+    "Capri": {
+      "url": "/gtavi-cn/assets/atlas-regions/capri.webp",
+      "alt": "Capri 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/capri/"
+    },
+    "Casa Guardia": {
+      "url": "/gtavi-cn/assets/atlas-regions/casa-guardia.webp",
+      "alt": "Casa Guardia 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/gang-operation/casa-guardia/"
+    },
+    "Casanova Island": {
+      "url": "/gtavi-cn/assets/atlas-regions/casanova-island.webp",
+      "alt": "Casanova Island 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/under-the-bridge/casanova-island-bridge/"
+    },
+    "Catalan Key": {
+      "url": "/gtavi-cn/assets/atlas-regions/catalan-key.webp",
+      "alt": "Catalan Key 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/catalan-key/"
+    },
+    "Corsair Key": {
+      "url": "/gtavi-cn/assets/atlas-regions/corsair-key.webp",
+      "alt": "Corsair Key 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/corsair-key/"
+    },
+    "Crosstown": {
+      "url": "/gtavi-cn/assets/atlas-regions/crosstown.webp",
+      "alt": "Crosstown 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/crosstown/"
+    },
+    "Decor District": {
+      "url": "/gtavi-cn/assets/atlas-regions/decor-district.webp",
+      "alt": "Decor District 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/decor-district/"
+    },
+    "Downtown": {
+      "url": "/gtavi-cn/assets/atlas-regions/downtown.webp",
+      "alt": "Downtown 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/downtown-vice-city/"
+    },
+    "Draper Island": {
+      "url": "/gtavi-cn/assets/atlas-regions/draper-island.webp",
+      "alt": "Draper Island 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/draper-island/"
+    },
+    "East Lummox County": {
+      "url": "/gtavi-cn/assets/atlas-regions/east-lummox-county.webp",
+      "alt": "East Lummox County 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/east-lummox-county/"
+    },
+    "Emerald Springs": {
+      "url": "/gtavi-cn/assets/atlas-regions/emerald-springs.webp",
+      "alt": "Emerald Springs 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/emerald-springs/"
+    },
+    "Fairbanks Pharmacy": {
+      "url": "/gtavi-cn/assets/atlas-regions/fairbanks-pharmacy.webp",
+      "alt": "Fairbanks Pharmacy 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-jemila-purple/"
+    },
+    "Featherstone Islands": {
+      "url": "/gtavi-cn/assets/atlas-regions/featherstone-islands.webp",
+      "alt": "Featherstone Islands 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/featherstone-islands/"
+    },
+    "Frampton Islands": {
+      "url": "/gtavi-cn/assets/atlas-regions/frampton-islands.webp",
+      "alt": "Frampton Islands 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/frampton-islands/"
+    },
+    "Frogswater": {
+      "url": "/gtavi-cn/assets/atlas-regions/frogswater.webp",
+      "alt": "Frogswater 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/frogswater/"
+    },
+    "Gellhorn": {
+      "url": "/gtavi-cn/assets/atlas-regions/gellhorn.webp",
+      "alt": "Gellhorn 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/gellhorn/"
+    },
+    "Gloriana Key": {
+      "url": "/gtavi-cn/assets/atlas-regions/gloriana-key.webp",
+      "alt": "Gloriana Key 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/gloriana-key/"
+    },
+    "Goose Key": {
+      "url": "/gtavi-cn/assets/atlas-regions/goose-key.webp",
+      "alt": "Goose Key 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/marina/goose-key-marina/"
+    },
+    "Grassrivers": {
+      "url": "/gtavi-cn/assets/atlas-regions/grassrivers.webp",
+      "alt": "Grassrivers 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/grassrivers/"
+    },
+    "Grayson": {
+      "url": "/gtavi-cn/assets/atlas-regions/grayson.webp",
+      "alt": "Grayson 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/grayson/"
+    },
+    "Gullet Marsh": {
+      "url": "/gtavi-cn/assets/atlas-regions/gullet-marsh.webp",
+      "alt": "Gullet Marsh 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/gullet-marsh/"
+    },
+    "Hamlet": {
+      "url": "/gtavi-cn/assets/atlas-regions/hamlet.webp",
+      "alt": "Hamlet 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/hamlet/"
+    },
+    "Hyde Island": {
+      "url": "/gtavi-cn/assets/atlas-regions/hyde-island.webp",
+      "alt": "Hyde Island 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/hyde-island/"
+    },
+    "Kalaga Reservoir": {
+      "url": "/gtavi-cn/assets/atlas-regions/kalaga-reservoir.webp",
+      "alt": "Kalaga Reservoir 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/kalaga-reservoir/"
+    },
+    "Key Lento": {
+      "url": "/gtavi-cn/assets/atlas-regions/key-lento.webp",
+      "alt": "Key Lento 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/key-lento/"
+    },
+    "Killtelligence Provisions": {
+      "url": "/gtavi-cn/assets/atlas-regions/killtelligence-provisions.webp",
+      "alt": "Killtelligence Provisions 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/fence/killtelligence-provisions/"
+    },
+    "La Perle": {
+      "url": "/gtavi-cn/assets/atlas-regions/la-perle.webp",
+      "alt": "La Perle 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/la-perle/"
+    },
+    "Leaf Links": {
+      "url": "/gtavi-cn/assets/atlas-regions/leaf-links.webp",
+      "alt": "Leaf Links 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/leaf-links/"
+    },
+    "Leonida Bay": {
+      "url": "/gtavi-cn/assets/atlas-regions/leonida-bay.webp",
+      "alt": "Leonida Bay 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/leonida-bay/"
+    },
+    "Leonida Carrier Warehouse": {
+      "url": "/gtavi-cn/assets/atlas-regions/leonida-carrier-warehouse.webp",
+      "alt": "Leonida Carrier Warehouse 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/gang-operation/leonida-carrier-warehouse/"
+    },
+    "Leonida Penitentiary": {
+      "url": "/gtavi-cn/assets/atlas-regions/leonida-penitentiary.webp",
+      "alt": "Leonida Penitentiary 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/leonida-penitentiary/"
+    },
+    "Little Cuba": {
+      "url": "/gtavi-cn/assets/atlas-regions/little-cuba.webp",
+      "alt": "Little Cuba 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/little-cuba/"
+    },
+    "Little Hardin Island": {
+      "url": "/gtavi-cn/assets/atlas-regions/little-hardin-island.webp",
+      "alt": "Little Hardin Island 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/little-hardin-island/"
+    },
+    "Manifest Canyon": {
+      "url": "/gtavi-cn/assets/atlas-regions/manifest-canyon.webp",
+      "alt": "Manifest Canyon 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/manifest-canyon/"
+    },
+    "Maroon Key": {
+      "url": "/gtavi-cn/assets/atlas-regions/maroon-key.webp",
+      "alt": "Maroon Key 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/maroon-key/"
+    },
+    "Millport": {
+      "url": "/gtavi-cn/assets/atlas-regions/millport.webp",
+      "alt": "Millport 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/millport/"
+    },
+    "Moreau": {
+      "url": "/gtavi-cn/assets/atlas-regions/moreau.webp",
+      "alt": "Moreau 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/moreau/"
+    },
+    "Mount Kalaga National Park": {
+      "url": "/gtavi-cn/assets/atlas-regions/mount-kalaga-national-park.webp",
+      "alt": "Mount Kalaga National Park 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/mount-kalaga-national-park/"
+    },
+    "North Kelly County": {
+      "url": "/gtavi-cn/assets/atlas-regions/north-kelly-county.webp",
+      "alt": "North Kelly County 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/north-kelly-county/"
+    },
+    "North Leonard County": {
+      "url": "/gtavi-cn/assets/atlas-regions/north-leonard-county.webp",
+      "alt": "North Leonard County 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/north-leonard-county/"
+    },
+    "North Mariana County": {
+      "url": "/gtavi-cn/assets/atlas-regions/north-mariana-county.webp",
+      "alt": "North Mariana County 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/north-mariana-county/"
+    },
+    "Ocean Beach": {
+      "url": "/gtavi-cn/assets/atlas-regions/ocean-beach.webp",
+      "alt": "Ocean Beach 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/ocean-beach/"
+    },
+    "Palmer Fishing Warehouse": {
+      "url": "/gtavi-cn/assets/atlas-regions/palmer-fishing-warehouse.webp",
+      "alt": "Palmer Fishing Warehouse 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/palmer-fishing-warehouse/"
+    },
+    "Peacock Bay": {
+      "url": "/gtavi-cn/assets/atlas-regions/peacock-bay.webp",
+      "alt": "Peacock Bay 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/peacock-bay/"
+    },
+    "Pelican Valley": {
+      "url": "/gtavi-cn/assets/atlas-regions/pelican-valley.webp",
+      "alt": "Pelican Valley 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/pelican-valley/"
+    },
+    "Permit Keys": {
+      "url": "/gtavi-cn/assets/atlas-regions/permit-keys.webp",
+      "alt": "Permit Keys 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/permit-keys/"
+    },
+    "Port Gellhorn": {
+      "url": "/gtavi-cn/assets/atlas-regions/port-gellhorn.webp",
+      "alt": "Port Gellhorn 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/port-gellhorn/"
+    },
+    "Port Vice City": {
+      "url": "/gtavi-cn/assets/atlas-regions/port-vice-city.webp",
+      "alt": "Port Vice City 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/port-vice-city/"
+    },
+    "Richard Barebone State Park": {
+      "url": "/gtavi-cn/assets/atlas-regions/richard-barebone-state-park.webp",
+      "alt": "Richard Barebone State Park 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/richard-barebone-state-park/"
+    },
+    "Riquezas Keys": {
+      "url": "/gtavi-cn/assets/atlas-regions/riquezas-keys.webp",
+      "alt": "Riquezas Keys 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/riquezas-keys/"
+    },
+    "Rockridge": {
+      "url": "/gtavi-cn/assets/atlas-regions/rockridge.webp",
+      "alt": "Rockridge 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/rockridge/"
+    },
+    "Saint Attaway Islands": {
+      "url": "/gtavi-cn/assets/atlas-regions/saint-attaway-islands.webp",
+      "alt": "Saint Attaway Islands 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/saint-attaway-islands/"
+    },
+    "Salton": {
+      "url": "/gtavi-cn/assets/atlas-regions/salton.webp",
+      "alt": "Salton 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/salton/"
+    },
+    "Salton Memorial Island": {
+      "url": "/gtavi-cn/assets/atlas-regions/salton-memorial-island.webp",
+      "alt": "Salton Memorial Island 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/salton-memorial-island/"
+    },
+    "Sandbars": {
+      "url": "/gtavi-cn/assets/atlas-regions/sandbars.webp",
+      "alt": "Sandbars 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/sandbars/"
+    },
+    "Selkie Hole": {
+      "url": "/gtavi-cn/assets/atlas-regions/selkie-hole.webp",
+      "alt": "Selkie Hole 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/selkie-hole/"
+    },
+    "Shoeless Keys": {
+      "url": "/gtavi-cn/assets/atlas-regions/shoeless-keys.webp",
+      "alt": "Shoeless Keys 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/shoeless-keys/"
+    },
+    "Shoreline": {
+      "url": "/gtavi-cn/assets/atlas-regions/shoreline.webp",
+      "alt": "Shoreline 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/marina/shoreline-marina/"
+    },
+    "South Kelly County": {
+      "url": "/gtavi-cn/assets/atlas-regions/south-kelly-county.webp",
+      "alt": "South Kelly County 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/south-kelly-county/"
+    },
+    "South Vice-Dale County": {
+      "url": "/gtavi-cn/assets/atlas-regions/south-vice-dale-county.webp",
+      "alt": "South Vice-Dale County 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/south-vice-dale-county/"
+    },
+    "South West Lummox County": {
+      "url": "/gtavi-cn/assets/atlas-regions/south-west-lummox-county.webp",
+      "alt": "South West Lummox County 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/south-west-lummox-county/"
+    },
+    "Southside": {
+      "url": "/gtavi-cn/assets/atlas-regions/southside.webp",
+      "alt": "Southside 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/southside/"
+    },
+    "Southwind": {
+      "url": "/gtavi-cn/assets/atlas-regions/southwind.webp",
+      "alt": "Southwind 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/southwind/"
+    },
+    "Starfish Island": {
+      "url": "/gtavi-cn/assets/atlas-regions/starfish-island.webp",
+      "alt": "Starfish Island 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/starfish-island/"
+    },
+    "Stockyard": {
+      "url": "/gtavi-cn/assets/atlas-regions/stockyard.webp",
+      "alt": "Stockyard 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/stockyard/"
+    },
+    "Tallaloko": {
+      "url": "/gtavi-cn/assets/atlas-regions/tallaloko.webp",
+      "alt": "Tallaloko 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/tallaloko-lakeside-resort/"
+    },
+    "Tequesta": {
+      "url": "/gtavi-cn/assets/atlas-regions/tequesta.webp",
+      "alt": "Tequesta 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/tequesta/"
+    },
+    "Tequesta Retreat": {
+      "url": "/gtavi-cn/assets/atlas-regions/tequesta-retreat.webp",
+      "alt": "Tequesta Retreat 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/tequesta-retreat/"
+    },
+    "Thrillbilly Mud Club": {
+      "url": "/gtavi-cn/assets/atlas-regions/thrillbilly-mud-club.webp",
+      "alt": "Thrillbilly Mud Club 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/thrillbilly-mud-club/"
+    },
+    "US-183 / King Gator": {
+      "url": "/gtavi-cn/assets/atlas-regions/us-183-king-gator.webp",
+      "alt": "US-183 / King Gator 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-meghan-gold/"
+    },
+    "Vespucci Island": {
+      "url": "/gtavi-cn/assets/atlas-regions/vespucci-island.webp",
+      "alt": "Vespucci Island 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/book-swap/book-swap-6/"
+    },
+    "Vice Beach": {
+      "url": "/gtavi-cn/assets/atlas-regions/vice-beach.webp",
+      "alt": "Vice Beach 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/vice-beach/"
+    },
+    "Vice City International Airport (VCIA)": {
+      "url": "/gtavi-cn/assets/atlas-regions/vice-city-international-airport-vcia.webp",
+      "alt": "Vice City International Airport (VCIA) 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/vcia/"
+    },
+    "Vice-Dale County": {
+      "url": "/gtavi-cn/assets/atlas-regions/vice-dale-county.webp",
+      "alt": "Vice-Dale County 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/vice-dale-county/"
+    },
+    "Waning Sands": {
+      "url": "/gtavi-cn/assets/atlas-regions/waning-sands.webp",
+      "alt": "Waning Sands 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/waning-sands/"
+    },
+    "Washington Beach": {
+      "url": "/gtavi-cn/assets/atlas-regions/washington-beach.webp",
+      "alt": "Washington Beach 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/washington-beach/"
+    },
+    "Watson Bay": {
+      "url": "/gtavi-cn/assets/atlas-regions/watson-bay.webp",
+      "alt": "Watson Bay 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/watson-bay/"
+    },
+    "West Vice-Dale County": {
+      "url": "/gtavi-cn/assets/atlas-regions/west-vice-dale-county.webp",
+      "alt": "West Vice-Dale County 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/west-vice-dale-county/"
+    },
+    "Wetman Bay": {
+      "url": "/gtavi-cn/assets/atlas-regions/wetman-bay.webp",
+      "alt": "Wetman Bay 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/wetman-bay/"
+    },
+    "Wild Hog Point": {
+      "url": "/gtavi-cn/assets/atlas-regions/wild-hog-point.webp",
+      "alt": "Wild Hog Point 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/wild-hog-point/"
+    },
+    "Zephyr Islands": {
+      "url": "/gtavi-cn/assets/atlas-regions/zephyr-islands.webp",
+      "alt": "Zephyr Islands 周边区域图。按条目中的地标寻找物件。",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/locations/zephyr-islands/"
+    }
+  },
+  "byGroup": {
+    "cards-vice-city-flamingos": {
+      "Angel Cienfuegos（浅蓝）": "Buckskin Swamp",
+      "Angel Cienfuegos（粉）": "Abismo Key",
+      "Angel Cienfuegos（银）": "Belville",
+      "Bill Norton": "Southside",
+      "Charlie Spears": "Little Cuba",
+      "Elias Delgado（浅蓝）": "Emerald Springs",
+      "Elias Delgado（粉）": "Ocean Beach",
+      "Elias Delgado（银）": "Watson Bay",
+      "Harold Toye（浅蓝）": "Peacock Bay",
+      "Harold Toye（粉）": "Waning Sands",
+      "Harold Toye（银）": "Grayson",
+      "Jude Flores": "Key Lento",
+      "Julian Cruz（铜）": "Port Gellhorn",
+      "Julian Cruz（银）": "Watson Bay",
+      "Julian Hall": "Balsero",
+      "Mateo Caballero（铜）": "Frogswater",
+      "Mateo Caballero（金）": "Watson Bay",
+      "Sammy Woodsworth": "Port Gellhorn",
+      "Thunder Lee": "Belville",
+      "Ulysses Whitlock（铜）": "Capri",
+      "Ulysses Whitlock（金）": "Ambrosia"
+    },
+    "cards-vice-city-narcos": {
+      "Andre Stevenson": "Waning Sands",
+      "Antoine Bello": "Salton",
+      "Beck R. Heffer（橙）": "Port Gellhorn",
+      "Beck R. Heffer（银）": "Hamlet",
+      "Beck R. Heffer（蓝绿）": "Downtown",
+      "Branko Roncevic": "La Perle",
+      "Bryson Powers": "Washington Beach",
+      "Carl Kasey": "Key Lento",
+      "Christoph Schulz": "Downtown",
+      "Dylan Ezequiel Mack Jr.（铜）": "Downtown",
+      "Dylan Ezequiel Mack Jr.（金）": "Washington Beach",
+      "Dylan Ezequiel Mack Jr.（银）": "Capri",
+      "Kyle Lewicki（橙）": "Capri",
+      "Kyle Lewicki（银）": "Port Gellhorn",
+      "Leroy Rook（铜）": "Watson Bay",
+      "Leroy Rook（金）": "Belville",
+      "Leroy Rook（银）": "South Vice-Dale County",
+      "Nicky McVee（铜）": "Peacock Bay",
+      "Nicky McVee（金）": "Ocean Beach",
+      "Nicky McVee（银）": "Watson Bay",
+      "Otis Adams（橙）": "Washington Beach",
+      "Otis Adams（银）": "Downtown",
+      "Otis Adams（蓝绿）": "Vice City International Airport (VCIA)"
+    },
+    "cards-vice-city-manatees": {
+      "Ali Zeidan": "La Perle",
+      "Anthony Ross（灰粉）": "Vespucci Island",
+      "Anthony Ross（绿）": "Pelican Valley",
+      "Anthony Ross（银）": "Crosstown",
+      "Dominic Brizzolato（铜）": "Ocean Beach",
+      "Dominic Brizzolato（金）": "Catalan Key",
+      "Dominic Brizzolato（银）": "North Mariana County",
+      "Georgie Macklerath（铜）": "Corsair Key",
+      "Georgie Macklerath（金）": "Ambrosia",
+      "Georgie Macklerath（银）": "Key Lento",
+      "Gouwan Marcus": "Capri",
+      "Jacob Schneeman": "Rockridge",
+      "John Morgan（灰粉）": "Casanova Island",
+      "John Morgan（绿）": "Casanova Island",
+      "John Morgan（银）": "Waning Sands",
+      "Junior Taufua（灰粉）": "Tequesta",
+      "Junior Taufua（绿）": "Grayson",
+      "Junior Taufua（银）": "East Lummox County",
+      "Maleek Rivers（铜）": "Ambrosia",
+      "Maleek Rivers（金）": "Ocean Beach",
+      "Maleek Rivers（银）": "Ambrosia",
+      "Manniken Stills": "West Vice-Dale County",
+      "Reggie Pierce": "Rockridge"
+    },
+    "cards-vice-city-club-de-futbol": {
+      "Anne Florence（灰粉）": "Downtown",
+      "Anne Florence（银）": "Gloriana Key",
+      "Anne Florence（蓝绿）": "Downtown",
+      "Badge（铜）": "Tequesta",
+      "Badge（灰粉）": "Balsero",
+      "Badge（金）": "Tallaloko",
+      "Badge（蓝绿）": "La Perle",
+      "Ellie Burke（灰粉）": "Belville",
+      "Ellie Burke（银）": "Ambrosia",
+      "Ellie Burke（蓝绿）": "Little Cuba",
+      "Emma Croydon（灰粉）": "Ocean Beach",
+      "Emma Croydon（金）": "Downtown",
+      "Emma Croydon（银）": "Waning Sands",
+      "Gerry Northgate": "Ocean Beach",
+      "Ian Harris（金）": "Leaf Links",
+      "Leon Correo（灰粉）": "Washington Beach",
+      "Leon Correo（金）": "Capri",
+      "Leon Correo（银）": "Peacock Bay",
+      "Lupin Juarez": "Key Lento",
+      "Oskar Wolff（灰粉）": "Capri",
+      "Oskar Wolff（银）": "Washington Beach",
+      "Oskar Wolff（蓝绿）": "Belville",
+      "Renata Vasquez（灰粉）": "Decor District",
+      "Renata Vasquez（银）": "Bluegrass",
+      "Renata Vasquez（蓝绿）": "North Mariana County",
+      "Sue Prettyman": "Southside"
+    },
+    "cards-liberty-city-swingers": {
+      "Blake Balls（铜）": "East Lummox County",
+      "Blake Balls（金）": "Ambrosia",
+      "Blake Balls（银）": "Capri",
+      "Christian Delgado": "Shoeless Keys",
+      "Christian Freeman（深红）": "Downtown",
+      "Christian Freeman（藏蓝）": "Watson Bay",
+      "Christian Freeman（银）": "Port Gellhorn",
+      "Duke King（深红）": "Ambrosia",
+      "Duke King（藏蓝）": "Hamlet",
+      "Duke King（银）": "North Mariana County",
+      "Ichiro Yamada（铜）": "Vespucci Island",
+      "Ichiro Yamada（金）": "Waning Sands",
+      "Ichiro Yamada（银）": "Port Vice City",
+      "Juan Carlos Garcia": "Downtown",
+      "Lalo Velasco（铜）": "Ambrosia",
+      "Lalo Velasco（银）": "Ocean Beach",
+      "Mario Rugama（深红）": "Washington Beach",
+      "Mario Rugama（藏蓝）": "Belville",
+      "Mario Rugama（银）": "Millport",
+      "Ricardo Zamudio": "Balsero",
+      "Steven Kendricks": "Ocean Beach"
+    },
+    "cards-liberty-city-penetrators": {
+      "Alexander Avain（亮橙）": "Ocean Beach",
+      "Asher Rodriguez": "Tequesta",
+      "D'Angelou Miles": "Waning Sands",
+      "Demario Richardson（铜）": "Salton",
+      "Demario Richardson（银）": "Ocean Beach",
+      "Dimitri Petrov": "Belville",
+      "Lamont Berry": "Little Cuba",
+      "Lev Volkov（铜）": "La Perle",
+      "Lev Volkov（金）": "Leaf Links",
+      "Lev Volkov（银）": "Capri",
+      "Noah Marcus（铜）": "Vespucci Island",
+      "Noah Marcus（金）": "Riquezas Keys",
+      "Noah Marcus（银）": "Tequesta Retreat",
+      "Remy Herbert（亮橙）": "Key Lento",
+      "Remy Herbert（藏蓝）": "Capri",
+      "Rion Yapa（亮橙）": "Waning Sands",
+      "Rion Yapa（藏蓝）": "Washington Beach",
+      "Taylor Blanc": "Southside",
+      "Wenyen Deng": "Watson Bay"
+    },
+    "cards-liberty-city-wrath": {
+      "Anthony Poke II（藏蓝）": "Peacock Bay",
+      "Anthony Poke II（银）": "Washington Beach",
+      "Armando Ibarra Jr.": "Gloriana Key",
+      "Atonga Alaalatoa": "Belville",
+      "B'ryan Barnett（铜）": "Crosstown",
+      "B'ryan Barnett（金）": "Rockridge",
+      "B'ryan Barnett（银）": "Bobcat Key",
+      "Bruce Goosen": "Port Vice City",
+      "Christian Yee（深红）": "Hamlet",
+      "Christian Yee（藏蓝）": "Ocean Beach",
+      "Christian Yee（银）": "Capri",
+      "Dartanyon Pearson": "Key Lento",
+      "James Bowery（深红）": "Southside",
+      "James Bowery（藏蓝）": "Waning Sands",
+      "James Bowery（银）": "Ocean Beach",
+      "Robbie Stine（铜）": "Catalan Key",
+      "Robbie Stine（金）": "Crosstown",
+      "Tayson Briggs": "Salton",
+      "Thien Trinh（铜）": "Grayson",
+      "Thien Trinh（金）": "Watson Bay",
+      "Thien Trinh（银）": "Gellhorn"
+    },
+    "cards-los-santos-corkers": {
+      "Anthony Herndon（铜）": "Frogswater",
+      "Anthony Herndon（金）": "Tequesta",
+      "Anthony Herndon（银）": "Vice City International Airport (VCIA)",
+      "Carlos Larios（金）": "Rockridge",
+      "Carlos Larios（银）": "Balsero",
+      "Franklin Turner（金）": "Capri",
+      "Franklin Turner（银）": "Waning Sands",
+      "Jesus De Fuente": "Hamlet",
+      "Jonah Clemmons（深红）": "Salton",
+      "Jonah Clemmons（藏蓝）": "Southside",
+      "Jonah Clemmons（银）": "Watson Bay",
+      "Miguel Ayala": "Moreau",
+      "Samuel Buono（深红）": "Tequesta",
+      "Samuel Buono（藏蓝）": "Watson Bay",
+      "Samuel Buono（银）": "Grassrivers",
+      "Si-Woo Choo": "Washington Beach",
+      "Terrence Jackson（深红）": "Belville",
+      "Terrence Jackson（藏蓝）": "Grassrivers",
+      "Terrence Jackson（银）": "East Lummox County",
+      "Xavier Gomez": "Hamlet"
+    },
+    "cards-los-santos-panic": {
+      "Carl Camp": "Ambrosia",
+      "Chibuike Bello（铜）": "Ambrosia",
+      "Chibuike Bello（金）": "Waning Sands",
+      "Chibuike Bello（银）": "Little Cuba",
+      "Damarion Carter（紫）": "Ocean Beach",
+      "Damarion Carter（银）": "Washington Beach",
+      "Damarion Carter（黄）": "Waning Sands",
+      "Jackson Belton": "Little Cuba",
+      "Jakob Markic（紫）": "Tequesta",
+      "Jakob Markic（银）": "Little Cuba",
+      "Jakob Markic（黄）": "East Lummox County",
+      "Lloyd Robinson": "Downtown",
+      "Nikkander Orlov（紫）": "Waning Sands",
+      "Nikkander Orlov（黄）": "Southside",
+      "Oluwa Mohammed": "Rockridge",
+      "Quinton Allen（铜）": "East Lummox County",
+      "Quinton Allen（金）": "Emerald Springs",
+      "Quinton Allen（银）": "Ambrosia",
+      "Santiago Lopez": "Key Lento",
+      "Terrance Ericks（金）": "Salton"
+    },
+    "cards-los-santos-pounders": {
+      "Benjamin Quintana": "Ambrosia",
+      "Bingo Johnson": "Port Gellhorn",
+      "Dravy Mease（深红）": "Hamlet",
+      "Dravy Mease（银）": "Washington Beach",
+      "Dravy Mease（黄）": "Ocean Beach",
+      "Granian Beach": "Watson Bay",
+      "Laki Maivia（金）": "Casanova Island",
+      "Laki Maivia（银）": "Ocean Beach",
+      "Lionel Taber": "Key Lento",
+      "Maximus Goldbart（深红）": "Salton",
+      "Maximus Goldbart（银）": "Southwind",
+      "Randolph Topolski（铜）": "Bluegrass",
+      "Randolph Topolski（金）": "Tequesta",
+      "Randolph Topolski（银）": "Manifest Canyon",
+      "Rider Butler（铜）": "Balsero",
+      "Rider Butler（金）": "Ocean Beach",
+      "Rider Butler（银）": "Millport",
+      "Sione Apa（银）": "Rockridge",
+      "Sione Apa（黄）": "Grayson",
+      "Tyson Brooks": "Waning Sands",
+      "Zander Paton": "Waning Sands"
+    },
+    "cards-backyard-wrestling": {
+      "Axel Hughes": "Ambrosia",
+      "Blood Smith": "Manifest Canyon",
+      "Cherry O'Glade": "North Mariana County",
+      "Chico Bonez": "Hamlet",
+      "Chrissy Deangelo": "Mount Kalaga National Park",
+      "Danny McLean": "Watson Bay",
+      "Judas Sterling": "Gloriana Key",
+      "Katie K": "Rockridge",
+      "L.Heavy": "Watson Bay",
+      "Luke X": "South West Lummox County",
+      "Shovel": "Wild Hog Point"
+    },
+    "cards-americas-next-top-hooker": {
+      "Angel（铜）": "Sandbars",
+      "Angel（金）": "Catalan Key",
+      "Angel（银）": "Big Pine",
+      "Bambi": "Ocean Beach",
+      "Beverly（铜）": "Belville",
+      "Beverly（金）": "Riquezas Keys",
+      "Beverly（银）": "Bluegrass",
+      "Boris（铜）": "Washington Beach",
+      "Boris（金）": "North Mariana County",
+      "Boris（银）": "Millport",
+      "Crystal": "North Kelly County",
+      "Diego": "Tequesta",
+      "Drake（铜）": "Manifest Canyon",
+      "Drake（金）": "Moreau",
+      "Drake（银）": "Key Lento",
+      "Kalisha（铜）": "Mount Kalaga National Park",
+      "Kalisha（金）": "Capri",
+      "Sapphire（铜）": "Ambrosia",
+      "Sapphire（金）": "Grassrivers",
+      "Sapphire（银）": "Moreau",
+      "Skyla": "Tequesta"
+    },
+    "cards-delights-dancers": {
+      "Chip": "Watson Bay",
+      "Cleo": "Kalaga Reservoir",
+      "Crystal": "Downtown",
+      "Cyrus": "Vice City International Airport (VCIA)",
+      "Daisy": "La Perle",
+      "Jason": "Port Gellhorn",
+      "Kandi": "Little Cuba",
+      "Lance": "Vice Beach",
+      "Lucky": "La Perle",
+      "Mario": "Vice City International Airport (VCIA)",
+      "Nicole": "Hamlet",
+      "Perla": "Balsero",
+      "Thelma": "Key Lento"
+    },
+    "cards-jack-of-hearts-dancers": {
+      "Brianna Blue（粉）": "Moreau",
+      "Brianna Blue（紫）": "Capri",
+      "Christel（粉）": "Salton",
+      "Christel（紫）": "Ocean Beach",
+      "Jada Watts（铜）": "Port Gellhorn",
+      "Jada Watts（金）": "Gellhorn",
+      "Jada Watts（银）": "Bobcat Key",
+      "Jemila（深红）": "Rockridge",
+      "Jemila（粉）": "Peacock Bay",
+      "Jemila（紫）": "Fairbanks Pharmacy",
+      "Kadisha（深红）": "North Mariana County",
+      "Kadisha（紫）": "Gellhorn",
+      "Kelly（深红）": "Port Gellhorn",
+      "Kelly（粉）": "Belville",
+      "Lexi Campbell（铜）": "North Leonard County",
+      "Lexi Campbell（金）": "Port Gellhorn",
+      "Lexi Campbell（银）": "Buckskin Swamp",
+      "Malena（粉）": "Mount Kalaga National Park",
+      "Malena（紫）": "Emerald Springs",
+      "MonaLi$a（铜）": "South Kelly County",
+      "MonaLi$a（金）": "Abismo Key",
+      "MonaLi$a（银）": "Featherstone Islands",
+      "Pricilla Pace（铜）": "Mount Kalaga National Park",
+      "Pricilla Pace（金）": "Capri",
+      "Pricilla Pace（银）": "Permit Keys",
+      "Vanessa（铜）": "North Leonard County",
+      "Vanessa（金）": "Bayside",
+      "Vanessa（银）": "Salton",
+      "Zaria RI RI Luckett（铜）": "Balsero",
+      "Zaria RI RI Luckett（金）": "Little Hardin Island",
+      "Zaria RI RI Luckett（银）": "Port Gellhorn"
+    },
+    "cards-nine1nine-dancers": {
+      "Aimie（深红）": "Buckskin Swamp",
+      "Aimie（粉）": "Key Lento",
+      "Aimie（紫）": "Capri",
+      "Braelynn（深红）": "North Kelly County",
+      "Braelynn（粉）": "Gellhorn",
+      "Braelynn（紫）": "Millport",
+      "Chrissie（深红）": "Moreau",
+      "Chrissie（粉）": "Port Gellhorn",
+      "Chrissie（紫）": "Manifest Canyon",
+      "Clarissa（铜）": "Little Cuba",
+      "Clarissa（金）": "North Mariana County",
+      "Clarissa（银）": "Capri",
+      "Georgia（深红）": "Millport",
+      "Georgia（粉）": "La Perle",
+      "Georgia（紫）": "Key Lento",
+      "Jesenia（铜）": "Balsero",
+      "Jesenia（金）": "Vespucci Island",
+      "Jesenia（银）": "Permit Keys",
+      "Julia（铜）": "Wild Hog Point",
+      "Julia（金）": "Ocean Beach",
+      "Julia（银）": "Peacock Bay",
+      "Lavinia（深红）": "Draper Island",
+      "Lavinia（粉）": "Millport",
+      "Lavinia（紫）": "Moreau",
+      "Lenora（深红）": "Tequesta Retreat",
+      "Lenora（粉）": "Rockridge",
+      "Lenora（紫）": "Tequesta",
+      "Louise（铜）": "Salton",
+      "Louise（金）": "Balsero",
+      "Louise（银）": "Belville",
+      "Meghan（铜）": "Crosstown",
+      "Meghan（金）": "US-183 / King Gator",
+      "Meghan（银）": "Waning Sands",
+      "Serena（铜）": "Mount Kalaga National Park",
+      "Serena（银）": "Grayson"
+    },
+    "cards-the-legends-of-ratface": {
+      "Captain Krueks（酒红）": "Corsair Key",
+      "Captain Krueks（紫）": "La Perle",
+      "Death of Swallow（蓝）": "Key Lento",
+      "Death of Swallow（酒红）": "Southside",
+      "Death of Swallow（紫）": "Crosstown",
+      "Diddler（蓝）": "Gloriana Key",
+      "Diddler（酒红）": "Capri",
+      "Diddler（紫）": "Crosstown",
+      "Disastrous Duo（蓝）": "Ambrosia",
+      "Disastrous Duo（酒红）": "South Kelly County",
+      "Disastrous Duo（紫）": "North Mariana County",
+      "iFred（蓝）": "Downtown",
+      "iFred（酒红）": "Watson Bay",
+      "iFred（紫）": "Balsero",
+      "Illuminaughty（蓝）": "Hamlet",
+      "Illuminaughty（酒红）": "Stockyard",
+      "Ratface（蓝）": "Gullet Marsh",
+      "Ratface（酒红）": "Capri",
+      "Ratface（紫）": "East Lummox County",
+      "Silver Age Betrayal（蓝）": "Ocean Beach",
+      "Silver Age Betrayal（酒红）": "Bobcat Key",
+      "Silver Age Betrayal（紫）": "Watson Bay",
+      "Swallow（蓝）": "Salton",
+      "Swallow（酒红）": "Salton",
+      "Swallow（紫）": "Port Gellhorn",
+      "The Ratster（蓝）": "Capri",
+      "The Ratster（酒红）": "East Lummox County",
+      "Todd（蓝）": "Tequesta",
+      "Todd（酒红）": "Waning Sands",
+      "Todd（紫）": "Richard Barebone State Park",
+      "Wokester（酒红）": "Watson Bay",
+      "Wokester（紫）": "La Perle"
+    },
+    "cards-right-wing-americas-hero": {
+      "Flamer（蓝）": "Catalan Key",
+      "Flamer & Right Wing（蓝）": "Ambrosia",
+      "Flamer & Right Wing（红）": "Capri",
+      "Flamer & Right Wing（白）": "Waning Sands",
+      "Great Uncle Sam（蓝）": "North Leonard County",
+      "Great Uncle Sam（红）": "Washington Beach",
+      "Great Uncle Sam（白）": "Ambrosia",
+      "Great Uncle Sam & President Blunt（蓝）": "Balsero",
+      "Great Uncle Sam & President Blunt（红）": "Emerald Springs",
+      "Great Uncle Sam & President Blunt（白）": "Port Gellhorn",
+      "Immigrintasma（蓝）": "Ambrosia",
+      "Immigrintasma（红）": "Abismo Key",
+      "Immigrintasma（白）": "La Perle",
+      "President Blunt（蓝）": "Port Gellhorn",
+      "President Blunt（红）": "Port Gellhorn",
+      "President Blunt（白）": "Capri",
+      "President Quinn（蓝）": "East Lummox County",
+      "President Quinn（红）": "Hamlet",
+      "President Quinn（白）": "Mount Kalaga National Park",
+      "Right Wing（蓝）": "Gellhorn",
+      "Right Wing（白）": "Mount Kalaga National Park",
+      "Right Wing vs Left Wing（蓝）": "Watson Bay",
+      "Right Wing vs Left Wing（红）": "Port Gellhorn",
+      "Right Wing vs Left Wing（白）": "Millport",
+      "Right Wing's Truck（蓝）": "Ambrosia",
+      "Right Wing's Truck（红）": "Frogswater",
+      "Right Wing's Truck（白）": "Bluegrass",
+      "The Educated Woman（蓝）": "Crosstown",
+      "The Educated Woman（红）": "Stockyard",
+      "The Educated Woman（白）": "Key Lento",
+      "They（蓝）": "Little Cuba",
+      "They（红）": "Balsero",
+      "They（白）": "Peacock Bay"
+    },
+    "cards-ed-comics-universe": {
+      "Capsule（浅蓝）": "Tequesta",
+      "Capsule（橙）": "Belville",
+      "Capsule（粉）": "Ambrosia",
+      "Diagnosis（浅蓝）": "La Perle",
+      "Diagnosis（橙）": "Grassrivers",
+      "Diagnosis（粉）": "Bluegrass",
+      "Dr. Placebo（橙）": "West Vice-Dale County",
+      "Dr. Placebo（粉）": "Bayside",
+      "Femi-Nemesis（铜）": "Maroon Key",
+      "Femi-Nemesis（金）": "La Perle",
+      "Fornicator（浅蓝）": "Buckskin Swamp",
+      "Fornicator（橙）": "South Kelly County",
+      "Fornicator（粉）": "Gellhorn",
+      "Funny Bones（浅蓝）": "Balsero",
+      "Funny Bones（橙）": "Port Gellhorn",
+      "Funny Bones（粉）": "Hamlet",
+      "General Surgeon（浅蓝）": "West Vice-Dale County",
+      "General Surgeon（橙）": "Hamlet",
+      "General Surgeon（粉）": "Port Gellhorn",
+      "MR.I（浅蓝）": "Buckskin Swamp",
+      "MR.I（橙）": "Downtown",
+      "MR.I（粉）": "Decor District",
+      "Ratface（金）": "Ocean Beach",
+      "Ratface（银）": "Hamlet",
+      "Rightwing（铜）": "Key Lento",
+      "Rightwing（金）": "Vice City International Airport (VCIA)",
+      "Rightwing（银）": "Peacock Bay",
+      "Side Effect（橙）": "Rockridge",
+      "Side Effect（粉）": "East Lummox County",
+      "Vaccerine（浅蓝）": "Hamlet",
+      "Vaccerine（橙）": "Capri",
+      "Vaccerine（粉）": "Grassrivers"
+    },
+    "scan-landmarks": {
+      "Thicc Herbie": "Abismo Key",
+      "Old Goliath": "Ambrosia",
+      "Bobcat Key Experimental Home": "Bobcat Key",
+      "Bonanza Giant": "Bonanza",
+      "Courtland Park Stadium": "Catalan Key",
+      "Hoffman Observatory": "North Kelly County",
+      "Downtown Periscope": "Downtown",
+      "IAA's Friends of Freedom": "Downtown",
+      "Sahara Arena": "Downtown",
+      "Sky Ride": "Emerald Springs",
+      "Howe Dairy Farm's Big Udder": "Emerald Springs",
+      "Tucker's Citrus Farms Water Tower": "Emerald Springs",
+      "Aqua Stadium": "Gloriana Key",
+      "Pelican Valley Observation Tower": "Grassrivers",
+      "St. Lucia Lighthouse": "Little Hardin Island",
+      "Unidentified Building": "Little Hardin Island",
+      "Outlaw's Cabin": "Moreau",
+      "Vice City Sign": "West Vice-Dale County",
+      "Grayson Cairns": "Mount Kalaga National Park",
+      "Tallaloko Amphitheater": "Mount Kalaga National Park",
+      "Riquezas Keys Radome": "Riquezas Keys",
+      "Fleeca Field": "Rockridge",
+      "Wild Hog Point Radar Base": "Wild Hog Point"
+    },
+    "scan-curiosities": {
+      "Abismo Key Carcass": "Abismo Key",
+      "Anti Sugar Residence": "Ambrosia",
+      "Spaceship House": "Ambrosia",
+      "Belville Topiary": "Belville",
+      "Halloween House": "Capri",
+      "Mermaid Display": "Catalan Key",
+      "Camp Moonflower": "Emerald Springs",
+      "Selkie Hole": "Emerald Springs",
+      "Deserted Home": "Emerald Springs",
+      "Intriguing Substance": "East Lummox County",
+      "Wreck of the Meerwunder": "Featherstone Islands",
+      "C0-B8 Debris": "Featherstone Islands",
+      "C0-B8 Fairing": "Featherstone Islands",
+      "Dino Golf": "Frogswater",
+      "Goose Key Carcass": "Goose Key",
+      "Pet Cemetery": "Grayson",
+      "Vibrant Pond": "Gullet Marsh",
+      "Christmas House": "Key Lento",
+      "Plunge Masters Deep Sea Chalet": "Key Lento",
+      "Fossilized Prints": "Moreau",
+      "C0-B8 Engine": "Moreau",
+      "Promotional Sand Vehicles": "Ocean Beach",
+      "Lovers Lookout": "Mount Kalaga National Park",
+      "Beach Party Site": "Permit Keys",
+      "Derelict Spy Vessel": "Permit Keys",
+      "Fingerpost": "Permit Keys",
+      "Hovercraft Crash": "Sandbars",
+      "Desert Island Piano": "Shoeless Keys",
+      "Fairy Lane": "South West Lummox County",
+      "Unidentified Animal Pen (UAP)": "Watson Bay",
+      "Dead Sharks": "Wetman Bay",
+      "NoFlusher Homestead": "Wetman Bay",
+      "Wetman Bay Carcass": "Wetman Bay"
+    },
+    "scan-sculptures": {
+      "Flam Gummies": "Bayside",
+      "Catalan Blvd Garden": "Bayside",
+      "The Grand Turkey of Capri": "Capri",
+      "Gimme All Your Oil": "Decor District",
+      "Leonida Snow": "Downtown",
+      "Thrillbilly Mascot": "Frogswater",
+      "Monument of Leonida": "Gellhorn",
+      "The Wonder Whale": "Key Lento",
+      "Fatal Incursion Plaque": "Key Lento",
+      "Buckskin Swamp Totem": "Buckskin Swamp",
+      "Mother Rushwood": "Millport",
+      "Large Lure": "Ocean Beach",
+      "Junkyard T-Rex": "Mount Kalaga National Park",
+      "Colossus": "Peacock Bay",
+      "Blanco Memorial": "Salton Memorial Island",
+      "Grassrivers Visitor Center Status": "Shoeless Keys",
+      "Chariot to Valhalla": "South West Lummox County",
+      "Princess Robot Bubblegum Statue": "Washington Beach"
+    },
+    "scan-peewee": {
+      "Vice-Dale 广告牌": "Balsero",
+      "Mariana 广告牌": "North Mariana County",
+      "Lummox 广告牌": "South West Lummox County",
+      "Leonard 广告牌": "Waning Sands"
+    },
+    "scan-utility": {
+      "地面标记 9": "Ocean Beach",
+      "地面标记 10": "Ocean Beach",
+      "地面标记 11": "Ocean Beach",
+      "地面标记 12": "Ocean Beach",
+      "地面标记 15": "Ocean Beach",
+      "地面标记 7": "Ocean Beach",
+      "地面标记 2": "Ocean Beach",
+      "地面标记 3": "Ocean Beach",
+      "地面标记 5": "Ocean Beach",
+      "地面标记 14": "Washington Beach",
+      "地面标记 13": "Washington Beach",
+      "地面标记 1": "Washington Beach",
+      "地面标记 6": "Washington Beach",
+      "地面标记 8": "Washington Beach"
+    },
+    "ahol-mattresses": {
+      "Balsero · 床垫 433": "Balsero",
+      "Bayside · 床垫 168": "Bayside",
+      "La Perle · 床垫 318": "La Perle",
+      "La Perle · 床垫 181": "La Perle",
+      "Little Cuba · 床垫 292": "Little Cuba",
+      "Ocean Beach · 床垫 74": "Ocean Beach",
+      "Ocean Beach · 床垫 62": "Ocean Beach",
+      "Salton · 床垫 252": "Salton",
+      "Southside · 床垫 133": "Southside",
+      "Tequesta · 床垫 72": "Tequesta"
+    },
+    "ahol-tires": {
+      "Vice-Dale 县 · 轮胎 140": "Vice-Dale County",
+      "Crosstown · 轮胎 262": "Crosstown",
+      "Downtown · 轮胎 311": "Downtown",
+      "La Perle · 轮胎 51": "La Perle",
+      "La Perle · 轮胎 460": "La Perle",
+      "Rockridge · 轮胎 186": "Rockridge",
+      "Tequesta · 轮胎 44": "Tequesta",
+      "Vice Beach · 轮胎 188": "Vice Beach"
+    },
+    "ahol-wheels": {
+      "Crosstown · 轮圈 78": "Crosstown",
+      "Crosstown · 轮圈 114": "Crosstown",
+      "Downtown · 轮圈 379": "Downtown",
+      "La Perle · 轮圈 71": "La Perle",
+      "La Perle · 轮圈 296": "La Perle",
+      "Little Cuba · 轮圈 468": "Little Cuba",
+      "Little Cuba · 轮圈 498": "Little Cuba",
+      "Rockridge · 轮圈 216": "Rockridge",
+      "Rockridge · 轮圈 429": "Rockridge"
+    },
+    "ahol-fridges": {
+      "Balsero · 冰箱 49": "Balsero",
+      "Crosstown · 冰箱 442": "Crosstown",
+      "Downtown · 冰箱 319": "Downtown",
+      "La Perle · 冰箱 136": "La Perle",
+      "Ocean Beach · 冰箱 25": "Ocean Beach",
+      "Ocean Beach · 冰箱 207": "Ocean Beach",
+      "Ocean Beach · 冰箱 53": "Ocean Beach",
+      "Peacock Bay · 冰箱 199": "Peacock Bay",
+      "Peacock Bay · 冰箱 187": "Peacock Bay"
+    },
+    "ahol-armchairs": {
+      "Bayside · 扶手椅 489": "Bayside",
+      "Bayside · 扶手椅 295": "Bayside",
+      "Little Cuba · 扶手椅 215": "Little Cuba",
+      "Ocean Beach · 扶手椅 251": "Ocean Beach",
+      "Ocean Beach · 扶手椅 205": "Ocean Beach",
+      "Ocean Beach · 扶手椅 11": "Ocean Beach",
+      "Rockridge · 扶手椅 487": "Rockridge"
+    },
+    "ahol-tvs": {
+      "Bayside · 电视机 355": "Bayside",
+      "Decor District · 电视机 367": "Decor District",
+      "La Perle · 电视机 317": "La Perle",
+      "Ocean Beach · 电视机 458": "Ocean Beach",
+      "Ocean Beach · 电视机 240": "Ocean Beach",
+      "Tequesta · 电视机 422": "Tequesta",
+      "Washington Beach · 电视机 170": "Washington Beach",
+      "Washington Beach · 电视机 121": "Washington Beach"
+    },
+    "ahol-containers": {
+      "Bayside · 容器 73": "Bayside",
+      "Decor District · 容器 410": "Decor District",
+      "Downtown · 容器 451": "Downtown",
+      "Downtown · 容器 453": "Downtown",
+      "La Perle · 容器 97": "La Perle",
+      "Little Cuba · 容器 415": "Little Cuba",
+      "Ocean Beach · 容器 259": "Ocean Beach",
+      "Ocean Beach · 容器 290": "Ocean Beach",
+      "Ocean Beach · 容器 313": "Ocean Beach",
+      "Ocean Beach · 容器 23": "Ocean Beach",
+      "Stockyard · 容器 338": "Stockyard",
+      "Tequesta · 容器 54": "Tequesta",
+      "Washington Beach · 容器 211": "Washington Beach",
+      "Washington Beach · 容器 474": "Washington Beach",
+      "Washington Beach · 容器 241": "Washington Beach"
+    },
+    "ahol-cones": {
+      "Crosstown · 路锥 246": "Crosstown",
+      "Decor District · 路锥 435": "Decor District",
+      "Downtown · 路锥 12": "Downtown",
+      "Downtown · 路锥 200": "Downtown",
+      "Downtown · 路锥 29": "Downtown",
+      "Downtown · 路锥 492": "Downtown",
+      "La Perle · 路锥 183": "La Perle",
+      "Ocean Beach · 路锥 344": "Ocean Beach",
+      "Ocean Beach · 路锥 162": "Ocean Beach",
+      "Rockridge · 路锥 399": "Rockridge",
+      "Salton · 路锥 163": "Salton",
+      "Southside · 路锥 395": "Southside",
+      "Starfish Island · 路锥 293": "Starfish Island"
+    },
+    "ahol-buckets": {
+      "Decor District · 桶 212": "Decor District",
+      "La Perle · 桶 314": "La Perle",
+      "Ocean Beach · 桶 195": "Ocean Beach",
+      "Ocean Beach · 桶 310": "Ocean Beach",
+      "Ocean Beach · 桶 274": "Ocean Beach",
+      "Ocean Beach · 桶 271": "Ocean Beach",
+      "Peacock Bay · 桶 129": "Peacock Bay",
+      "Salton · 桶 304": "Salton",
+      "Salton · 桶 171": "Salton",
+      "Tequesta · 桶 394": "Tequesta",
+      "Washington Beach · 桶 437": "Washington Beach"
+    },
+    "ahol-pallets": {
+      "Crosstown · 托盘 346": "Crosstown",
+      "Downtown · 托盘 307": "Downtown",
+      "Downtown · 托盘 353": "Downtown",
+      "Ocean Beach · 托盘 328": "Ocean Beach",
+      "Ocean Beach · 托盘 434": "Ocean Beach",
+      "Ocean Beach · 托盘 134": "Ocean Beach",
+      "Ocean Beach · 托盘 253": "Ocean Beach",
+      "Ocean Beach · 托盘 234": "Ocean Beach",
+      "Ocean Beach · 托盘 113": "Ocean Beach",
+      "Peacock Bay · 托盘 432": "Peacock Bay",
+      "Salton · 托盘 108": "Salton",
+      "Southside · 托盘 50": "Southside",
+      "Southside · 托盘 154": "Southside"
+    },
+    "ahol-chairs": {
+      "Crosstown · 椅子 436": "Crosstown",
+      "Decor District · 椅子 337": "Decor District",
+      "Downtown · 椅子 169": "Downtown",
+      "Downtown · 椅子 135": "Downtown",
+      "La Perle · 椅子 98": "La Perle",
+      "Ocean Beach · 椅子 145": "Ocean Beach",
+      "Peacock Bay · 椅子 370": "Peacock Bay",
+      "Tequesta · 椅子 286": "Tequesta",
+      "Washington Beach · 椅子 99": "Washington Beach"
+    },
+    "1010-murals": {
+      "Extraction Service": "Shoreline",
+      "You Signed the Terms & Conditions": "Shoreline",
+      "Loophole Architecture": "Little Cuba",
+      "Compliance Theater": "Tequesta Retreat",
+      "Privatized Pains Socialized Gains": "Washington Beach"
+    },
+    "wyman-wrecks": {
+      "67 Transgressor · 残骸 1": "Port Gellhorn",
+      "67 Transgressor · 残骸 2": "Port Gellhorn",
+      "67 Transgressor · 残骸 3": "Port Gellhorn",
+      "70 Riata · 残骸 1": "Key Lento",
+      "70 Riata · 残骸 2": "Southwind",
+      "70 Riata · 残骸 3": "Shoeless Keys",
+      "64 Mamba GT · 残骸 1": "Leonida Penitentiary",
+      "64 Mamba GT · 残骸 2": "Ambrosia",
+      "64 Mamba GT · 残骸 3": "Thrillbilly Mud Club",
+      "64 Mamba GT · 残骸 4": "Moreau",
+      "Reynolds Kit Car · 残骸 1": "Salton",
+      "Reynolds Kit Car · 残骸 2": "Casanova Island",
+      "Reynolds Kit Car · 残骸 3": "Wild Hog Point",
+      "Reynolds Kit Car · 残骸 4": "Watson Bay",
+      "Reynolds Kit Car · 残骸 5": "Capri"
+    },
+    "style-magazines-looks": {
+      "Sunset Blush · 日落腮红": "Key Lento",
+      "Ear Web Buzz Cut · 蛛网寸头": "Hamlet",
+      "Goth Garnet · 哥特石榴红妆": "Hamlet",
+      "High Bun and Mymy Clip · 高发髻与发夹": "Capri",
+      "Light Blond Wavy Spikes · 浅金波浪短刺": "Catalan Key",
+      "Diamond Adorned Pink Cat Eye · 镶钻粉色猫眼妆": "Belville",
+      "Spiky Bun and Framing · 尖发髻与脸侧碎发": "Vice Beach"
+    },
+    "style-magazines-tattoos": {
+      "Graffiti Point · 涂鸦纹身": "Mount Kalaga National Park",
+      "The Tower & The High Priestess · 高塔与女祭司": "North Kelly County",
+      "Humanatee & Seductive Mermaid · 海牛人与美人鱼": "Catalan Key",
+      "Glide or Die · 气垫船纹身": "Sandbars"
+    },
+    "luxury-watches": {
+      "Crowex Octane ‘Orca’": "Port Gellhorn",
+      "Crowex Octane ‘Elite’": "Palmer Fishing Warehouse",
+      "B&G Ark Royal Quantum": "Watson Bay",
+      "Crowex Ambassador": "Casa Guardia",
+      "B&G Ark Royal Ashore": "Southside",
+      "Crowex Octane ‘Midas’": "Leonida Carrier Warehouse",
+      "Novak Laurent Alcazar": "Key Lento",
+      "Novak Laurent Argonaut": "Peacock Bay"
+    },
+    "story-reward-watch": {
+      "Crowex Octane ‘Bobby Ambrose’": "Capri"
+    },
+    "meteorites-field": {
+      "Belville · 车库床底": "Belville",
+      "Killtelligence Provisions · 跳伞塔下": "Killtelligence Provisions",
+      "Selkie Hole · 洞穴水道的五块碎片": "Selkie Hole",
+      "Belpoint · 岛北码头": "Belpoint",
+      "Leonida Bay · SOS 标志": "Leonida Bay",
+      "Leonida Bay · 孤岛对面的沙滩": "Leonida Bay",
+      "Leonida Bay · 灯塔下方": "Leonida Bay",
+      "Sandbars · 南岛北岸": "Sandbars",
+      "Sandbars · 北岛栈桥": "Sandbars",
+      "Sandbars · 东岛北岬": "Sandbars",
+      "Sandbars · 小岛南岬": "Sandbars",
+      "Zephyr Islands · 搁浅游艇": "Zephyr Islands",
+      "Featherstone Islands · Meerwunder 桅杆": "Featherstone Islands",
+      "Saint Attaway · 西侧小岛": "Saint Attaway Islands",
+      "Saint Attaway · 东南岛悬崖树林": "Saint Attaway Islands",
+      "Hyde Island · 水道小桥": "Hyde Island",
+      "Frampton · 大岛西岸": "Frampton Islands",
+      "Frampton · 西岸北侧崖边": "Frampton Islands",
+      "Frampton · 东南岬角": "Frampton Islands",
+      "Frampton · 紧邻南岛的东南海岸": "Frampton Islands",
+      "East Lummox County · 原木上的碎片": "East Lummox County",
+      "Waning Sands · 养老院办公室": "Waning Sands"
+    },
+    "meteorites-map": {
+      "营地陨石坑": "Ambrosia",
+      "Watson Bay · 骸骨附近": "Watson Bay",
+      "Watson Bay · Dudz Island 金属结构": "Watson Bay",
+      "Watson Bay · Goose Key 骸骨": "Watson Bay",
+      "Key Lento 一带 · 废弃间谍船北面": "Key Lento",
+      "Key Lento 一带 · 入海口沙地": "Key Lento",
+      "Key Lento 一带 · 石缝": "Key Lento",
+      "Key Lento 一带 · 树根下": "Key Lento",
+      "Key Lento 一带 · 枯树": "Key Lento",
+      "Key Lento 一带 · 倒木旁": "Key Lento",
+      "Key Lento 一带 · 营地旁的树": "Key Lento"
+    },
+    "gold-doubloons": {
+      "Del Ocio · 船头北面的陶器堆": "Nuestra Señora del Ocio",
+      "Del Ocio · 货舱入口": "Nuestra Señora del Ocio",
+      "Del Ocio · 蘑菇状珊瑚": "Nuestra Señora del Ocio",
+      "Del Ocio · 东北方珊瑚边缘": "Nuestra Señora del Ocio",
+      "Del Ocio · 回访时的东侧沙地": "Nuestra Señora del Ocio"
+    }
+  }
+}

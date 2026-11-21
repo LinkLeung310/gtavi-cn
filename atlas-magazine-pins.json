@@ -1,0 +1,521 @@
+[
+  {
+    "id": "magazine-map-issues",
+    "title": "杂志地图（按刊期）",
+    "total": null,
+    "unit": "个图钉",
+    "description": "两份玩家地图目前共同列出 29 个杂志图钉，覆盖 11 个刊名。刊名后的 1、2、3 是地图用于区分收集点的编号，封面可能印着另一组期号。读物收藏按 27 种书刊与漫画统计，同名刊物的不同地点还可能重复；79 项「已发现的造型」另有进度。下图以圆圈标出杂志坐标，街区标签按各地图分别注明。",
+    "sourceUrl": "https://www.gtasixmap.com/guides/magazines",
+    "sourceName": "GTA Six Map · GTABase",
+    "items": [
+      {
+        "name": "Body Copy 1",
+        "location": "第一章到 Key Lento 的杰森住处，走出后阳台。卧推架和哑铃旁边的白桌上可以读到这本健身杂志。",
+        "region": "Key Lento",
+        "note": "GTA Six Map 和 GTABase 均标为 Key Lento。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091829",
+        "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=magazine#magazine-026",
+        "guideUrl": "/gtavi-cn/guides/collectibles/magazines-books-comics.html",
+        "guideAnchor": "entry-5",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-magazine-pins/body-copy-1.webp",
+            "alt": "《Body Copy 1》地图定位，圆圈为该刊物的图钉。",
+            "credit": "Rockstar Games / GTA6Wiki.eu",
+            "sourceUrl": "https://gta6wiki.eu/map/magazine/body-copy-1/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/mag-5.png",
+            "alt": "Body Copy所在位置的实机截图",
+            "credit": "Rare Thief",
+            "sourceUrl": "https://rarethief.com/all-gta-vi-magazines-books-comics-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Off the Hook 1",
+        "location": "在 Key Lento 找到杰森第一章的住处。从外侧楼梯下到屋底的工具棚，在工作台上翻阅这本钓鱼杂志。",
+        "region": "Key Lento",
+        "note": "GTA Six Map 和 GTABase 均标为 Key Lento。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091821",
+        "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=magazine#magazine-027",
+        "guideUrl": "/gtavi-cn/guides/collectibles/magazines-books-comics.html",
+        "guideAnchor": "entry-4",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-magazine-pins/off-the-hook-1.webp",
+            "alt": "《Off the Hook 1》地图定位，圆圈为该刊物的图钉。",
+            "credit": "Rockstar Games / GTA6Wiki.eu",
+            "sourceUrl": "https://gta6wiki.eu/map/magazine/off-the-hook-1/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/mag-4.png",
+            "alt": "Off the Hook所在位置的实机截图",
+            "credit": "Rare Thief",
+            "sourceUrl": "https://rarethief.com/all-gta-vi-magazines-books-comics-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Off the Hook 2",
+        "location": "从 Billie’s Key Lento Gift Shop 往东南找图钉。这是岛上另一处《Off the Hook》，留意它与杰森住处那一处的位置差别。",
+        "region": "Key Lento",
+        "note": "GTA Six Map 和 GTABase 均标为 Key Lento。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091822",
+        "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=magazine#magazine-028",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-magazine-pins/off-the-hook-2.webp",
+            "alt": "《Off the Hook 2》地图定位，圆圈为该刊物的图钉。",
+            "credit": "Rockstar Games / GTA6Wiki.eu",
+            "sourceUrl": "https://gta6wiki.eu/map/magazine/off-the-hook-2/"
+          }
+        ]
+      },
+      {
+        "name": "Pêche 2",
+        "location": "去 Key Lento 的 Dolphin Dr 北段，进开过派对的那栋房子。从外楼梯上楼，左手第一间卧室的床上放着杂志；同一房间的窗前桌上还有腕表。",
+        "region": "Key Lento",
+        "note": "GTA Six Map 和 GTABase 均标为 Key Lento。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091836",
+        "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=magazine#magazine-025",
+        "guideUrl": "/gtavi-cn/guides/collectibles/magazines-books-comics-p2.html",
+        "guideAnchor": "entry-22",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/mag-22.webp",
+            "alt": "《Pêche 2》地图定位，圆圈为该刊物的图钉。",
+            "credit": "Rockstar Games / GTA6Wiki.eu / GTA Wiki",
+            "sourceUrl": "https://gta6wiki.eu/map/magazine/peche-2/"
+          }
+        ]
+      },
+      {
+        "name": "Trigger Happy 2",
+        "location": "沿 Key Lento 的 Sunset Dr 找临水的白房子，上台阶进门，检查餐桌靠边的一角。",
+        "region": "Key Lento",
+        "note": "GTA Six Map 和 GTABase 均标为 Key Lento。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091825",
+        "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=magazine#magazine-029",
+        "guideUrl": "/gtavi-cn/guides/collectibles/magazines-books-comics-p2.html",
+        "guideAnchor": "entry-23",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/mag-23.webp",
+            "alt": "《Trigger Happy 2》地图定位，圆圈为该刊物的图钉。",
+            "credit": "Rockstar Games / GTA6Wiki.eu / GTA Wiki",
+            "sourceUrl": "https://gta6wiki.eu/map/magazine/trigger-happy-2/"
+          }
+        ]
+      },
+      {
+        "name": "Endowed 3",
+        "location": "在地图上找到 Delamore Bridge，再从桥的图标向西南找杂志点。其西北侧另一处参照是 Atlantic Causeway 的桥下穿越点。",
+        "region": "Bohemia",
+        "note": "图钉在 GTA Six Map 归入 Bohemia，在 GTABase 归入 Waning Sands。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091843",
+        "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=magazine#magazine-009",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-magazine-pins/endowed-3.webp",
+            "alt": "《Endowed 3》地图定位，圆圈为该刊物的图钉。",
+            "credit": "Rockstar Games / GTA6Wiki.eu",
+            "sourceUrl": "https://gta6wiki.eu/map/magazine/endowed-3/"
+          }
+        ]
+      },
+      {
+        "name": "High Rollerz 3",
+        "location": "以 Jack of Hearts 俱乐部为地标。进场后上二楼，到录音棚外走廊的西端，检查电子琴旁的小桌。",
+        "region": "Bohemia",
+        "note": "图钉在 GTA Six Map 归入 Bohemia，在 GTABase 归入 Vice City。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091849",
+        "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=magazine#magazine-014",
+        "guideUrl": "/gtavi-cn/guides/collectibles/magazines-books-comics-p2.html",
+        "guideAnchor": "entry-19",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-magazine-pins/high-rollerz-3.webp",
+            "alt": "《High Rollerz 3》地图定位，圆圈为该刊物的图钉。",
+            "credit": "Rockstar Games / GTA6Wiki.eu",
+            "sourceUrl": "https://gta6wiki.eu/map/magazine/high-rollerz-3/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/mag-19.jpg",
+            "alt": "High Rollerz · 第 37 期所在位置的实机截图",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+          }
+        ]
+      },
+      {
+        "name": "¡Bombazo! 3",
+        "location": "先找 La Perle Pawn Shop。以地图的北向为准，杂志图钉在当铺西南面，也在 NW 13th St 路标的南面。",
+        "region": "Bohemia",
+        "note": "图钉在 GTA Six Map 归入 Bohemia，在 GTABase 归入 Vice City。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091846",
+        "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=magazine#magazine-011",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-magazine-pins/bombazo-3.webp",
+            "alt": "《¡Bombazo! 3》地图定位，圆圈为该刊物的图钉。",
+            "credit": "Rockstar Games / GTA6Wiki.eu",
+            "sourceUrl": "https://gta6wiki.eu/map/magazine/bombazo-3/"
+          }
+        ]
+      },
+      {
+        "name": "Body Copy 2",
+        "location": "以地图上的 Zenith 为参照，杂志图钉在它的西南一侧，与 Bimyou 相隔一小段街面。",
+        "region": "Little Cuba",
+        "note": "图钉在 GTA Six Map 归入 Little Cuba，在 GTABase 归入 Vice City。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091830",
+        "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=magazine#magazine-019",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-magazine-pins/body-copy-2.webp",
+            "alt": "《Body Copy 2》地图定位，圆圈为该刊物的图钉。",
+            "credit": "Rockstar Games / GTA6Wiki.eu",
+            "sourceUrl": "https://gta6wiki.eu/map/magazine/body-copy-2/"
+          }
+        ]
+      },
+      {
+        "name": "Drive Shaft 3",
+        "location": "在 North Vice Ave 一带找到 Down Town Pawn。对照图钉向南过一小段街面，Cell Phone Zone 在目标以东。",
+        "region": "Little Cuba",
+        "note": "图钉在 GTA Six Map 归入 Little Cuba，在 GTABase 归入 Vice City。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091834",
+        "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=magazine#magazine-015",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-magazine-pins/drive-shaft-3.webp",
+            "alt": "《Drive Shaft 3》地图定位，圆圈为该刊物的图钉。",
+            "credit": "Rockstar Games / GTA6Wiki.eu",
+            "sourceUrl": "https://gta6wiki.eu/map/magazine/drive-shaft-3/"
+          }
+        ]
+      },
+      {
+        "name": "¡Bombazo! 1",
+        "location": "在 Little Cuba 找 Euroform Automotive，沿图上的南向找杂志位置。NW 4th Ave 的 D 标记在它西侧。",
+        "region": "Little Cuba",
+        "note": "图钉在 GTA Six Map 归入 Little Cuba，在 GTABase 归入 Vice City。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091844",
+        "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=magazine#magazine-017",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-magazine-pins/bombazo-1.webp",
+            "alt": "《¡Bombazo! 1》地图定位，圆圈为该刊物的图钉。",
+            "credit": "Rockstar Games / GTA6Wiki.eu",
+            "sourceUrl": "https://gta6wiki.eu/map/magazine/bombazo-1/"
+          }
+        ]
+      },
+      {
+        "name": "Drive Shaft 1",
+        "location": "从 Draper Island 的火车站向东北到铁路旁的集装箱场。爬上货柜，进入上层黄色货柜，在啤酒托盘顶寻找。",
+        "region": "Draper Island",
+        "note": "图钉在 GTA Six Map 归入 Draper Island，在 GTABase 归入 Port Gellhorn。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091833",
+        "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=magazine#magazine-004",
+        "guideUrl": "/gtavi-cn/guides/collectibles/magazines-books-comics-p2.html",
+        "guideAnchor": "entry-24",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/mag-24.webp",
+            "alt": "《Drive Shaft 1》地图定位，圆圈为该刊物的图钉。",
+            "credit": "Rockstar Games / GTA6Wiki.eu / GTA Wiki",
+            "sourceUrl": "https://gta6wiki.eu/map/magazine/drive-shaft-1/"
+          }
+        ]
+      },
+      {
+        "name": "Manly Gaze",
+        "location": "从 SR-73 到 Farmer Scrumpy’s Red Apple Orchard。去果园靠后的那间小屋，在桶顶翻阅。地图以果园为准，方便从不同攻略使用的区名找到同一地标。",
+        "region": "Draper Island",
+        "note": "图钉在 GTA Six Map 归入 Draper Island，在 GTABase 归入 Port Gellhorn。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091838",
+        "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=magazine#magazine-003",
+        "guideUrl": "/gtavi-cn/guides/collectibles/magazines-books-comics-p2.html",
+        "guideAnchor": "entry-26",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/mag-26.webp",
+            "alt": "《Manly Gaze》地图定位，圆圈为该刊物的图钉。",
+            "credit": "Rockstar Games / GTA6Wiki.eu / GTA Wiki",
+            "sourceUrl": "https://gta6wiki.eu/map/magazine/manly-gaze/"
+          }
+        ]
+      },
+      {
+        "name": "11:59 2",
+        "location": "在 Peacock Bay 找到 Peacock Estate 的飞车特技点。杂志的图钉在它以东，Peacock Bay Marina 在目标的东北方向。",
+        "region": "Peacock Bay",
+        "note": "图钉在 GTA Six Map 归入 Peacock Bay，在 GTABase 归入 Hamlet。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091828",
+        "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=magazine#magazine-021",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-magazine-pins/11-59-2.webp",
+            "alt": "《11:59 2》地图定位，圆圈为该刊物的图钉。",
+            "credit": "Rockstar Games / GTA6Wiki.eu",
+            "sourceUrl": "https://gta6wiki.eu/map/magazine/11-59-2/"
+          }
+        ]
+      },
+      {
+        "name": "Pêche 1",
+        "location": "从 Peacock Estate 的飞车特技点向东南寻找。地图把这本杂志标在 Peacock Bay Marina 的西南方向。",
+        "region": "Peacock Bay",
+        "note": "图钉在 GTA Six Map 归入 Peacock Bay，在 GTABase 归入 Hamlet。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091835",
+        "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=magazine#magazine-022",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-magazine-pins/peche-1.webp",
+            "alt": "《Pêche 1》地图定位，圆圈为该刊物的图钉。",
+            "credit": "Rockstar Games / GTA6Wiki.eu",
+            "sourceUrl": "https://gta6wiki.eu/map/magazine/peche-1/"
+          }
+        ]
+      },
+      {
+        "name": "Off the Hook 3",
+        "location": "在 Port Gellhorn 找到 Wasteland Off-Road，杂志点在它西南面。可用更西北的 Mason’s Shrimp Shack 校正方向。",
+        "region": "Port Gellhorn",
+        "note": "GTA Six Map 和 GTABase 均标为 Port Gellhorn。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091823",
+        "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=magazine#magazine-005",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-magazine-pins/off-the-hook-3.webp",
+            "alt": "《Off the Hook 3》地图定位，圆圈为该刊物的图钉。",
+            "credit": "Rockstar Games / GTA6Wiki.eu",
+            "sourceUrl": "https://gta6wiki.eu/map/magazine/off-the-hook-3/"
+          }
+        ]
+      },
+      {
+        "name": "Trigger Happy 3",
+        "location": "先在 Port Gellhorn 找 La Cascara Motel，杂志图钉就在汽车旅馆正南，沿相同经向向下对照地图。",
+        "region": "Port Gellhorn",
+        "note": "GTA Six Map 和 GTABase 均标为 Port Gellhorn。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091826",
+        "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=magazine#magazine-006",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-magazine-pins/trigger-happy-3.webp",
+            "alt": "《Trigger Happy 3》地图定位，圆圈为该刊物的图钉。",
+            "credit": "Rockstar Games / GTA6Wiki.eu",
+            "sourceUrl": "https://gta6wiki.eu/map/magazine/trigger-happy-3/"
+          }
+        ]
+      },
+      {
+        "name": "Drive Shaft 2",
+        "location": "先定位 Vespucci Mansion，再向东沿 Rialto Islands 的道路寻找。Rialto Causeway 的 P 标记和第 6 处换书箱都在杂志点西北。",
+        "region": "Rialto Islands",
+        "note": "图钉在 GTA Six Map 归入 Rialto Islands，在 GTABase 归入 Vice Beach。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091832",
+        "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=magazine#magazine-013",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-magazine-pins/drive-shaft-2.webp",
+            "alt": "《Drive Shaft 2》地图定位，圆圈为该刊物的图钉。",
+            "credit": "Rockstar Games / GTA6Wiki.eu",
+            "sourceUrl": "https://gta6wiki.eu/map/magazine/drive-shaft-2/"
+          }
+        ]
+      },
+      {
+        "name": "Endowed 1",
+        "location": "从 Vespucci Mansion 向西北找。杂志点在 Rialto Islands 中段，Rialto Causeway 的 P 标记在其东南。",
+        "region": "Rialto Islands",
+        "note": "图钉在 GTA Six Map 归入 Rialto Islands，在 GTABase 归入 Vice City。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091841",
+        "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=magazine#magazine-012",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-magazine-pins/endowed-1.webp",
+            "alt": "《Endowed 1》地图定位，圆圈为该刊物的图钉。",
+            "credit": "Rockstar Games / GTA6Wiki.eu",
+            "sourceUrl": "https://gta6wiki.eu/map/magazine/endowed-1/"
+          }
+        ]
+      },
+      {
+        "name": "Foiled 2",
+        "location": "去 Belville 镇北的住宅排，找到 Andy 住处以西能开门的车库。杂志在车库里的床上。",
+        "region": "Belville",
+        "note": "图钉在 GTA Six Map 归入 Belville，在 GTABase 归入 Waning Sands。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091840",
+        "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=magazine#magazine-008",
+        "guideUrl": "/gtavi-cn/guides/collectibles/magazines-books-comics.html",
+        "guideAnchor": "entry-13",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-magazine-pins/foiled-2.webp",
+            "alt": "《Foiled 2》地图定位，圆圈为该刊物的图钉。",
+            "credit": "Rockstar Games / GTA6Wiki.eu",
+            "sourceUrl": "https://gta6wiki.eu/map/magazine/foiled-2/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/mag-13.jpg",
+            "alt": "Foiled所在位置的实机截图",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Pêche 3",
+        "location": "在 Buckskin Swamp 地图上找东南侧的桥下穿越点，杂志点就在其南面。沿东西向道路找时，可用西侧的 Xero 加油站作参照。",
+        "region": "Buckskin",
+        "note": "图钉在 GTA Six Map 归入 Buckskin，在 GTABase 归入 Vice City。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091837",
+        "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=magazine#magazine-016",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-magazine-pins/peche-3.webp",
+            "alt": "《Pêche 3》地图定位，圆圈为该刊物的图钉。",
+            "credit": "Rockstar Games / GTA6Wiki.eu",
+            "sourceUrl": "https://gta6wiki.eu/map/magazine/peche-3/"
+          }
+        ]
+      },
+      {
+        "name": "11:59 1",
+        "location": "从卡拉加水库往东到 Dawson Dam 一带。沿森林里的瞭望台楼梯登上平台，检查上层的读物。",
+        "region": "Fairyland Forest",
+        "note": "图钉在 GTA Six Map 归入 Fairyland Forest，在 GTABase 归入 Ambrosia。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091827",
+        "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=magazine#magazine-002",
+        "guideUrl": "/gtavi-cn/guides/collectibles/magazines-books-comics-p2.html",
+        "guideAnchor": "entry-21",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/mag-21.webp",
+            "alt": "《11:59 1》地图定位，圆圈为该刊物的图钉。",
+            "credit": "Rockstar Games / GTA6Wiki.eu / GTA Wiki",
+            "sourceUrl": "https://gta6wiki.eu/map/magazine/11-59-1/"
+          }
+        ]
+      },
+      {
+        "name": "Foiled 1",
+        "location": "从 Watson Bay 的桥下穿越点向南找这本杂志。地图上的 Littlehead Porgy 钓点在杂志点以南，二者隔着一小段岸线。",
+        "region": "Grassrivers",
+        "note": "图钉在 GTA Six Map 归入 Grassrivers，在 GTABase 归入 Watson Bay。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091839",
+        "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=magazine#magazine-024",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-magazine-pins/foiled-1.webp",
+            "alt": "《Foiled 1》地图定位，圆圈为该刊物的图钉。",
+            "credit": "Rockstar Games / GTA6Wiki.eu",
+            "sourceUrl": "https://gta6wiki.eu/map/magazine/foiled-1/"
+          }
+        ]
+      },
+      {
+        "name": "¡Bombazo! 2",
+        "location": "在 Hamlet 找 Mariana’s Caféteria 或 Zekes Gadgets，从两处商号向西对照杂志图钉。Hamlet Convenience Store 则位于目标西南。",
+        "region": "Hamlet",
+        "note": "GTA Six Map 和 GTABase 均标为 Hamlet。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091845",
+        "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=magazine#magazine-023",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-magazine-pins/bombazo-2.webp",
+            "alt": "《¡Bombazo! 2》地图定位，圆圈为该刊物的图钉。",
+            "credit": "Rockstar Games / GTA6Wiki.eu",
+            "sourceUrl": "https://gta6wiki.eu/map/magazine/bombazo-2/"
+          }
+        ]
+      },
+      {
+        "name": "High Rollerz 1",
+        "location": "前往 Port Vice City。以 Gulf St 的位置为参照，向东北找图钉；Port Vice City Plus 的停车场特技点在它西南。",
+        "region": "Port Vice City",
+        "note": "图钉在 GTA Six Map 归入 Port Vice City，在 GTABase 归入 Vice City。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091847",
+        "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=magazine#magazine-018",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-magazine-pins/high-rollerz-1.webp",
+            "alt": "《High Rollerz 1》地图定位，圆圈为该刊物的图钉。",
+            "credit": "Rockstar Games / GTA6Wiki.eu",
+            "sourceUrl": "https://gta6wiki.eu/map/magazine/high-rollerz-1/"
+          }
+        ]
+      },
+      {
+        "name": "Trigger Happy 1",
+        "location": "找到 Tallaloko River 的桥下穿越标记，再往西南找。对照 Animal Crackers 的 Log Jam 活动点，目标在该活动点以北。",
+        "region": "St. Joseph",
+        "note": "图钉在 GTA Six Map 归入 St. Joseph，在 GTABase 归入 Waning Sands。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091824",
+        "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=magazine#magazine-001",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-magazine-pins/trigger-happy-1.webp",
+            "alt": "《Trigger Happy 1》地图定位，圆圈为该刊物的图钉。",
+            "credit": "Rockstar Games / GTA6Wiki.eu",
+            "sourceUrl": "https://gta6wiki.eu/map/magazine/trigger-happy-1/"
+          }
+        ]
+      },
+      {
+        "name": "High Rollerz 2",
+        "location": "以 Tequesta Tides Hotel & Spa 北侧的定点跳伞标志为参照，杂志点在它正东略偏南。Tequesta Park In 的飞车特技点在其南面。",
+        "region": "Tequesta Retreat",
+        "note": "图钉在 GTA Six Map 归入 Tequesta Retreat，在 GTABase 归入 Gloriana Key。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091848",
+        "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=magazine#magazine-020",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-magazine-pins/high-rollerz-2.webp",
+            "alt": "《High Rollerz 2》地图定位，圆圈为该刊物的图钉。",
+            "credit": "Rockstar Games / GTA6Wiki.eu",
+            "sourceUrl": "https://gta6wiki.eu/map/magazine/high-rollerz-2/"
+          }
+        ]
+      },
+      {
+        "name": "Endowed 2",
+        "location": "到 Waning Sands 南部湖边找白色别墅。进客厅后看一排书架的左半边，杂志在从下往上数第二层。",
+        "region": "Waning Sands",
+        "note": "GTA Six Map 和 GTABase 均标为 Waning Sands。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091842",
+        "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=magazine#magazine-007",
+        "guideUrl": "/gtavi-cn/guides/collectibles/magazines-books-comics-p2.html",
+        "guideAnchor": "entry-25",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/mag-25.webp",
+            "alt": "《Endowed 2》地图定位，圆圈为该刊物的图钉。",
+            "credit": "Rockstar Games / GTA6Wiki.eu / GTA Wiki",
+            "sourceUrl": "https://gta6wiki.eu/map/magazine/endowed-2/"
+          }
+        ]
+      },
+      {
+        "name": "Body Copy 3",
+        "location": "找到 Washington Beach 的 Ajax Gym。图钉在健身房的东南侧，Bayshore Burger Shot 在目标东北面。",
+        "region": "Washington Beach",
+        "note": "图钉在 GTA Six Map 归入 Washington Beach，在 GTABase 归入 Vice Beach。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091831",
+        "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=magazine#magazine-010",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-magazine-pins/body-copy-3.webp",
+            "alt": "《Body Copy 3》地图定位，圆圈为该刊物的图钉。",
+            "credit": "Rockstar Games / GTA6Wiki.eu",
+            "sourceUrl": "https://gta6wiki.eu/map/magazine/body-copy-3/"
+          }
+        ]
+      }
+    ]
+  }
+]

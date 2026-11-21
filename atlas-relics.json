@@ -1,0 +1,445 @@
+[
+  {
+    "id": "kenton-relics",
+    "title": "五艘沉船的成套宝藏",
+    "total": 30,
+    "unit": "件",
+    "description": "以五艘有成套遗物的沉船为单位查找。每条列出物品英文名、相对船身的方向和对应潜区图。金币教学与海域里的其他发现另列。",
+    "sourceName": "GTA Network France",
+    "sourceUrl": "https://www.gta6.fr/guide/paquets-caches.html",
+    "items": [
+      {
+        "name": "古鼻烟盒 Ancient Snuff Box",
+        "region": "Nuestra Señora de la Ética Laxa",
+        "location": "Nuestra Señora de la Ética Laxa · 从折断的桅杆往沉船西南角找，留意紫色海扇下面。",
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-etica-laxa.html",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-etica-laxa-map.jpg",
+            "alt": "选中南侧的 Ética Laxa 潜区。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
+          },
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-etica-laxa-sea-fan.jpg",
+            "alt": "海扇贴着断木，鼻烟盒的拾取提示就在下方。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
+          }
+        ]
+      },
+      {
+        "name": "金圣杯 Golden Chalice",
+        "region": "Nuestra Señora de la Ética Laxa",
+        "location": "Nuestra Señora de la Ética Laxa · 绕到船南侧，查看靠着箱子的海床。",
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-etica-laxa.html",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-etica-laxa-map.jpg",
+            "alt": "选中南侧的 Ética Laxa 潜区。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
+          }
+        ]
+      },
+      {
+        "name": "金吊坠 Golden Pendant",
+        "region": "Nuestra Señora de la Ética Laxa",
+        "location": "Nuestra Señora de la Ética Laxa · 从南面游进船壳，在船内破箱子里取出。",
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-etica-laxa.html",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-etica-laxa-map.jpg",
+            "alt": "选中南侧的 Ética Laxa 潜区。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
+          }
+        ]
+      },
+      {
+        "name": "仪式用匙 Ceremonial Spoon",
+        "region": "Nuestra Señora de la Ética Laxa",
+        "location": "Nuestra Señora de la Ética Laxa · 到船东南的沙地，打开探测器找埋藏点。",
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-etica-laxa.html",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-etica-laxa-map.jpg",
+            "alt": "选中南侧的 Ética Laxa 潜区。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
+          }
+        ]
+      },
+      {
+        "name": "磨损的杜布隆 Battered Doubloon",
+        "region": "Nuestra Señora de la Ética Laxa",
+        "location": "Nuestra Señora de la Ética Laxa · 离船向南游到珊瑚区，硬币藏在埋住的宝箱里。",
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-etica-laxa.html",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-etica-laxa-map.jpg",
+            "alt": "选中南侧的 Ética Laxa 潜区。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
+          }
+        ]
+      },
+      {
+        "name": "蛇形雕像 Serpentine Statue",
+        "region": "Nuestra Señora de la Noche",
+        "location": "Nuestra Señora de la Noche · 沿中线游到船首找雕像。",
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-la-noche.html",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-wreck-map.jpg",
+            "alt": "地图上的 La Noche 潜区及七件宝藏计数。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
+          }
+        ]
+      },
+      {
+        "name": "锡手甲 Pewter Gauntlet",
+        "region": "Nuestra Señora de la Noche",
+        "location": "Nuestra Señora de la Noche · 从船首转到北面查看船边。",
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-la-noche.html",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-wreck-map.jpg",
+            "alt": "地图上的 La Noche 潜区及七件宝藏计数。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
+          }
+        ]
+      },
+      {
+        "name": "象牙圣像 Ivory Saint",
+        "region": "Nuestra Señora de la Noche",
+        "location": "Nuestra Señora de la Noche · 紧贴沉船北侧寻找，别离开船身太远。",
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-la-noche.html",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-wreck-map.jpg",
+            "alt": "地图上的 La Noche 潜区及七件宝藏计数。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
+          }
+        ]
+      },
+      {
+        "name": "龙形烟斗 Dragon Pipe",
+        "region": "Nuestra Señora de la Noche",
+        "location": "Nuestra Señora de la Noche · 沿南舷游向主桅杆，搜索桅杆附近。",
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-la-noche.html",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-wreck-map.jpg",
+            "alt": "地图上的 La Noche 潜区及七件宝藏计数。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
+          }
+        ]
+      },
+      {
+        "name": "古董烛台 Antique Candlestick",
+        "region": "Nuestra Señora de la Noche",
+        "location": "Nuestra Señora de la Noche · 顺着断桅所指的方向，游到船南侧稍远处。",
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-la-noche.html",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-wreck-map.jpg",
+            "alt": "地图上的 La Noche 潜区及七件宝藏计数。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
+          }
+        ]
+      },
+      {
+        "name": "紫宝石 Purple Gemstone",
+        "region": "Nuestra Señora de la Noche",
+        "location": "Nuestra Señora de la Noche · 沿船侧游到船尾，查看木桶与渔网旁的海床。",
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-la-noche.html",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-wreck-map.jpg",
+            "alt": "地图上的 La Noche 潜区及七件宝藏计数。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
+          },
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-wreck-barrel.jpg",
+            "alt": "潜水灯照着船边木桶，海床上出现 Treasure 提示。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
+          }
+        ]
+      },
+      {
+        "name": "带污渍的杜布隆 Stained Doubloon",
+        "region": "Nuestra Señora de la Noche",
+        "location": "Nuestra Señora de la Noche · 从船尾向西找宝箱，开启后确认硬币。",
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-la-noche.html",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-wreck-map.jpg",
+            "alt": "地图上的 La Noche 潜区及七件宝藏计数。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
+          }
+        ]
+      },
+      {
+        "name": "礼仪盘 Ceremonial Plate",
+        "region": "Urca de Cinco Torres",
+        "location": "Urca de Cinco Torres · 去沉船北面寻找珊瑚覆盖的岩石，盘子紧靠岩边。",
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-cinco-torres.html",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-torres-map.jpg",
+            "alt": "Cinco Torres 的地图卡片与钩形小岛东侧的搜索区。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
+          }
+        ]
+      },
+      {
+        "name": "玉眼杯 Jade-Eye Cup",
+        "region": "Urca de Cinco Torres",
+        "location": "Urca de Cinco Torres · 从船首绕西侧，沿船边查看。",
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-cinco-torres.html",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-torres-map.jpg",
+            "alt": "Cinco Torres 的地图卡片与钩形小岛东侧的搜索区。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
+          }
+        ]
+      },
+      {
+        "name": "金手套 Golden Glove",
+        "region": "Urca de Cinco Torres",
+        "location": "Urca de Cinco Torres · 到沉船最东端，在珊瑚旁寻找。",
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-cinco-torres.html",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-torres-map.jpg",
+            "alt": "Cinco Torres 的地图卡片与钩形小岛东侧的搜索区。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
+          }
+        ]
+      },
+      {
+        "name": "神圣项链 Sacred Necklace",
+        "region": "Urca de Cinco Torres",
+        "location": "Urca de Cinco Torres · 前往东南面散落陶器的沙地，用探测器检查。",
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-cinco-torres.html",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-torres-map.jpg",
+            "alt": "Cinco Torres 的地图卡片与钩形小岛东侧的搜索区。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
+          }
+        ]
+      },
+      {
+        "name": "锈蚀的杜布隆 Rusty Doubloon",
+        "region": "Urca de Cinco Torres",
+        "location": "Urca de Cinco Torres · 游回船身中段，查看南侧沙地。",
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-cinco-torres.html",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-torres-map.jpg",
+            "alt": "Cinco Torres 的地图卡片与钩形小岛东侧的搜索区。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
+          }
+        ]
+      },
+      {
+        "name": "古仪式面具 Ancient Ceremonial Mask",
+        "region": "Urca de Cinco Torres",
+        "location": "Urca de Cinco Torres · 沿沉船南侧的海草慢慢搜索，目标贴近海床。",
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-cinco-torres.html",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-torres-map.jpg",
+            "alt": "Cinco Torres 的地图卡片与钩形小岛东侧的搜索区。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
+          }
+        ]
+      },
+      {
+        "name": "礼仪刀 Ceremonial Knife",
+        "region": "Nuestra Señora Lujuriosa",
+        "location": "Nuestra Señora Lujuriosa · 沿船首附近的石缝寻找。",
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-lujuriosa.html",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-lujuriosa-map.jpg",
+            "alt": "两座近海小岛之间选中的 Lujuriosa 潜区，卡片标有六件宝藏。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
+          }
+        ]
+      },
+      {
+        "name": "玉饰啤酒杯 Jade-Lobe Tankard",
+        "region": "Nuestra Señora Lujuriosa",
+        "location": "Nuestra Señora Lujuriosa · 到船身前半段偏南的一侧，在岩石间搜寻。",
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-lujuriosa.html",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-lujuriosa-map.jpg",
+            "alt": "两座近海小岛之间选中的 Lujuriosa 潜区，卡片标有六件宝藏。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
+          }
+        ]
+      },
+      {
+        "name": "黄金小塑像 Golden Statuette",
+        "region": "Nuestra Señora Lujuriosa",
+        "location": "Nuestra Señora Lujuriosa · 从前桅往船中段北侧游，留意船边。",
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-lujuriosa.html",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-lujuriosa-map.jpg",
+            "alt": "两座近海小岛之间选中的 Lujuriosa 潜区，卡片标有六件宝藏。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
+          }
+        ]
+      },
+      {
+        "name": "金羊驼 Golden Llama",
+        "region": "Nuestra Señora Lujuriosa",
+        "location": "Nuestra Señora Lujuriosa · 向东北的礁石游，塑像在石块上。",
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-lujuriosa.html",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-lujuriosa-map.jpg",
+            "alt": "两座近海小岛之间选中的 Lujuriosa 潜区，卡片标有六件宝藏。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
+          }
+        ]
+      },
+      {
+        "name": "礼仪碗 Ceremonial Bowl",
+        "region": "Nuestra Señora Lujuriosa",
+        "location": "Nuestra Señora Lujuriosa · 从东南侧靠近船尾搜寻。",
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-lujuriosa.html",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-lujuriosa-map.jpg",
+            "alt": "两座近海小岛之间选中的 Lujuriosa 潜区，卡片标有六件宝藏。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
+          }
+        ]
+      },
+      {
+        "name": "闪亮的杜布隆 Shiny Doubloon",
+        "region": "Nuestra Señora Lujuriosa",
+        "location": "Nuestra Señora Lujuriosa · 从沉船向西北找一片珊瑚，检查附近海床。",
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-lujuriosa.html",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-lujuriosa-map.jpg",
+            "alt": "两座近海小岛之间选中的 Lujuriosa 潜区，卡片标有六件宝藏。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
+          }
+        ]
+      },
+      {
+        "name": "黄铜望远镜 Brass Spyglass",
+        "region": "Urca de Santa Sierra",
+        "location": "Urca de Santa Sierra · 游到南端船首，再沿其西侧检查。",
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-santa-sierra.html",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-sierra-map.jpg",
+            "alt": "地图上位于远海的 Santa Sierra 潜区及其六件宝藏计数。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
+          }
+        ]
+      },
+      {
+        "name": "分规 Dividing Compass",
+        "region": "Urca de Santa Sierra",
+        "location": "Urca de Santa Sierra · 沿船壳西侧到中段，查看红色帆布与残骸之间。",
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-santa-sierra.html",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-sierra-map.jpg",
+            "alt": "地图上位于远海的 Santa Sierra 潜区及其六件宝藏计数。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
+          }
+        ]
+      },
+      {
+        "name": "船钟 Sierra Santa Bell",
+        "region": "Urca de Santa Sierra",
+        "location": "Urca de Santa Sierra · 从船首西北侧靠近红色船帆，沿帆布北缘检查沙地。",
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-santa-sierra.html",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-sierra-map.jpg",
+            "alt": "地图上位于远海的 Santa Sierra 潜区及其六件宝藏计数。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
+          }
+        ]
+      },
+      {
+        "name": "雕花怀表 Ornate Pocket Watch",
+        "region": "Urca de Santa Sierra",
+        "location": "Urca de Santa Sierra · 到北面的船尾残片，检查残留的船板。",
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-santa-sierra.html",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-sierra-map.jpg",
+            "alt": "地图上位于远海的 Santa Sierra 潜区及其六件宝藏计数。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
+          }
+        ]
+      },
+      {
+        "name": "银质酒壶 Silver Hip Flask",
+        "region": "Urca de Santa Sierra",
+        "location": "Urca de Santa Sierra · 从船壳略向东游，找到被礁石、珊瑚包围的大块碎片。",
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-santa-sierra.html",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-sierra-map.jpg",
+            "alt": "地图上位于远海的 Santa Sierra 潜区及其六件宝藏计数。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
+          }
+        ]
+      },
+      {
+        "name": "旧杜布隆 Worn Doubloon",
+        "region": "Urca de Santa Sierra",
+        "location": "Urca de Santa Sierra · 在船北侧找到长珊瑚的礁石，检查旁边沙地。",
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-santa-sierra.html",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-sierra-map.jpg",
+            "alt": "地图上位于远海的 Santa Sierra 潜区及其六件宝藏计数。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
+          }
+        ]
+      }
+    ]
+  }
+]

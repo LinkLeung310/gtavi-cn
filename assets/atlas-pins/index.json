@@ -1,0 +1,2174 @@
+{
+  "cards-nine1nine-dancers": {
+    "Serena（银）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-932f8cc8beacffe3.webp",
+      "alt": "Serena（银） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2069,
+      "py": 1777,
+      "label": "Serena（银）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-serena-silver/"
+    },
+    "Lenora（深红）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-c5cb1affefbf79cc.webp",
+      "alt": "Lenora（深红） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4198,
+      "py": 4658,
+      "label": "Lenora（深红）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-lenora-deep-red/"
+    },
+    "Chrissie（深红）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-d1c57d1db4a4d62a.webp",
+      "alt": "Chrissie（深红） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2860,
+      "py": 1323,
+      "label": "Chrissie（深红）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-chrissie-deep-red/"
+    },
+    "Lavinia（紫）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-ba543edf653bb247.webp",
+      "alt": "Lavinia（紫） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2859,
+      "py": 1429,
+      "label": "Lavinia（紫）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-lavinia-purple/"
+    },
+    "Braelynn（紫）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-22dc5ef66a8dbaff.webp",
+      "alt": "Braelynn（紫） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3792,
+      "py": 1769,
+      "label": "Braelynn（紫）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-braelynn-purple/"
+    },
+    "Serena（铜）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-719798551a451444.webp",
+      "alt": "Serena（铜） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3377,
+      "py": 1797,
+      "label": "Serena（铜）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-serena-bronze/"
+    },
+    "Lavinia（粉）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-c34df590a9435002.webp",
+      "alt": "Lavinia（粉） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3876,
+      "py": 1804,
+      "label": "Lavinia（粉）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-lavinia-pink/"
+    },
+    "Georgia（深红）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-384b32f3016c2ca3.webp",
+      "alt": "Georgia（深红） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3948,
+      "py": 1840,
+      "label": "Georgia（深红）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-georgia-deep-red/"
+    },
+    "Lavinia（深红）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-d4a09e03740b130d.webp",
+      "alt": "Lavinia（深红） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 1454,
+      "py": 2236,
+      "label": "Lavinia（深红）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-lavinia-deep-red/"
+    },
+    "Braelynn（深红）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-ab2d09bd7bae05e8.webp",
+      "alt": "Braelynn（深红） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2625,
+      "py": 2232,
+      "label": "Braelynn（深红）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-braelynn-deep-red/"
+    },
+    "Chrissie（紫）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-6b58d000d395a8b8.webp",
+      "alt": "Chrissie（紫） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2331,
+      "py": 2260,
+      "label": "Chrissie（紫）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-chrissie-purple/"
+    },
+    "Louise（银）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-9c953e8df9e890d6.webp",
+      "alt": "Louise（银） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3706,
+      "py": 2608,
+      "label": "Louise（银）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-louise-silver/"
+    },
+    "Chrissie（粉）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-5a42870e17441bab.webp",
+      "alt": "Chrissie（粉） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 1842,
+      "py": 2812,
+      "label": "Chrissie（粉）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-chrissie-pink/"
+    },
+    "Julia（铜）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-7f2b17e8205e4500.webp",
+      "alt": "Julia（铜） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 1559,
+      "py": 2990,
+      "label": "Julia（铜）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-julia-bronze/"
+    },
+    "Meghan（银）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-df87f248e40c8749.webp",
+      "alt": "Meghan（银） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4683,
+      "py": 2947,
+      "label": "Meghan（银）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-meghan-silver/"
+    },
+    "Braelynn（粉）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-4bcb51f2e5f14c64.webp",
+      "alt": "Braelynn（粉） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 1789,
+      "py": 3633,
+      "label": "Braelynn（粉）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-braelynn-pink/"
+    },
+    "Jesenia（铜）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-8fefecc2940903a8.webp",
+      "alt": "Jesenia（铜） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3740,
+      "py": 3684,
+      "label": "Jesenia（铜）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-jesenia-bronze/"
+    },
+    "Jesenia（金）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-47f0a94e9b8eb137.webp",
+      "alt": "Jesenia（金） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4468,
+      "py": 3711,
+      "label": "Jesenia（金）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-jesenia-gold/"
+    },
+    "Georgia（粉）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-0076e3094c9d76f0.webp",
+      "alt": "Georgia（粉） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3865,
+      "py": 3758,
+      "label": "Georgia（粉）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-georgia-pink/"
+    },
+    "Aimie（深红）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-9926a3553269a911.webp",
+      "alt": "Aimie（深红） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2753,
+      "py": 3796,
+      "label": "Aimie（深红）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-amie-deep-red/"
+    },
+    "Meghan（金）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-ed044930d628307f.webp",
+      "alt": "Meghan（金） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2300,
+      "py": 3834,
+      "label": "Meghan（金）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-meghan-gold/"
+    },
+    "Meghan（铜）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-c4ea722600830799.webp",
+      "alt": "Meghan（铜） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4054,
+      "py": 3811,
+      "label": "Meghan（铜）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-meghan-bronze/"
+    },
+    "Lenora（粉）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-4ba5b7c68359158c.webp",
+      "alt": "Lenora（粉） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3929,
+      "py": 3857,
+      "label": "Lenora（粉）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-lenora-pink/"
+    },
+    "Clarissa（银）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-c476f297dbd5943e.webp",
+      "alt": "Clarissa（银） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 1524,
+      "py": 4032,
+      "label": "Clarissa（银）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-clarissa-silver/"
+    },
+    "Aimie（紫）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-df3495350787b04a.webp",
+      "alt": "Aimie（紫） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 1583,
+      "py": 4058,
+      "label": "Aimie（紫）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-amie-purple/"
+    },
+    "Julia（金）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-a5e9396d522a232d.webp",
+      "alt": "Julia（金） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4894,
+      "py": 4040,
+      "label": "Julia（金）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-julia-gold/"
+    },
+    "Louise（金）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-7fc123f576d8630e.webp",
+      "alt": "Louise（金） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3391,
+      "py": 4105,
+      "label": "Louise（金）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-louise-gold/"
+    },
+    "Clarissa（铜）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-27c1ae09367cff6c.webp",
+      "alt": "Clarissa（铜） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3879,
+      "py": 4342,
+      "label": "Clarissa（铜）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-clarissa-bronze/"
+    },
+    "Louise（铜）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-56a5503ce79e9487.webp",
+      "alt": "Louise（铜） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3873,
+      "py": 4503,
+      "label": "Louise（铜）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-louise-bronze/"
+    },
+    "Lenora（紫）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-46ec3a7c809f8aed.webp",
+      "alt": "Lenora（紫） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3919,
+      "py": 4569,
+      "label": "Lenora（紫）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-lenora-purple/"
+    },
+    "Clarissa（金）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-ddfb3a361510377b.webp",
+      "alt": "Clarissa（金） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2503,
+      "py": 4824,
+      "label": "Clarissa（金）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-clarissa-gold/"
+    },
+    "Julia（银）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-2a4c191766e1741a.webp",
+      "alt": "Julia（银） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3829,
+      "py": 4906,
+      "label": "Julia（银）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-julia-silver/"
+    },
+    "Serena（金）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-c9f9f0509dad622f.webp",
+      "alt": "Serena（金） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3893,
+      "py": 5322,
+      "label": "Serena（金）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-serena-gold/"
+    },
+    "Aimie（粉）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-9cdd636b456169b8.webp",
+      "alt": "Aimie（粉） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3460,
+      "py": 6280,
+      "label": "Aimie（粉）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-amie-pink/"
+    },
+    "Jesenia（银）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-d1eb176f9e87a401.webp",
+      "alt": "Jesenia（银） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2213,
+      "py": 6569,
+      "label": "Jesenia（银）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-jesenia-silver/"
+    },
+    "Georgia（紫）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-840b8a1bd4632911.webp",
+      "alt": "Georgia（紫） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3371,
+      "py": 6566,
+      "label": "Georgia（紫）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-georgia-purple/"
+    }
+  },
+  "cards-delights-dancers": {
+    "Cleo": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-83f144c730f2bcc6.webp",
+      "alt": "Cleo 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3209,
+      "py": 1769,
+      "label": "Cleo",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-cleo-standard/"
+    },
+    "Nevaeh": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-5c4a936da8bbbb4d.webp",
+      "alt": "Nevaeh 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2823,
+      "py": 1091,
+      "label": "Nevaeh",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-nevaeh-standard/"
+    },
+    "Jason": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-e3eeec429feca55a.webp",
+      "alt": "Jason 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 1886,
+      "py": 2920,
+      "label": "Jason",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-jason-standard/"
+    },
+    "Harley": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-5f4ff26cb1e21a17.webp",
+      "alt": "Harley 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 1892,
+      "py": 2923,
+      "label": "Harley",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-harley-standard/"
+    },
+    "Daisy": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-2010bf2b29d2ae8d.webp",
+      "alt": "Daisy 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4073,
+      "py": 3525,
+      "label": "Daisy",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-daisy-standard/"
+    },
+    "Lucky": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-a00907fd88614e6d.webp",
+      "alt": "Lucky 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4027,
+      "py": 3657,
+      "label": "Lucky",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-lucky-standard/"
+    },
+    "Amber": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-c8b141240127856b.webp",
+      "alt": "Amber 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3601,
+      "py": 3667,
+      "label": "Amber",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-amber-standard/"
+    },
+    "Perla": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-86fc2c00c784acf7.webp",
+      "alt": "Perla 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3421,
+      "py": 3705,
+      "label": "Perla",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-perla-standard/"
+    },
+    "Kandi": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-3ebf1fec393febfd.webp",
+      "alt": "Kandi 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3848,
+      "py": 4277,
+      "label": "Kandi",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-kandi-standard/"
+    },
+    "Crystal": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-cd84f00250d98764.webp",
+      "alt": "Crystal 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4124,
+      "py": 4320,
+      "label": "Crystal",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-crystal-standard/"
+    },
+    "Tracy": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-2eb283fb385ace19.webp",
+      "alt": "Tracy 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3837,
+      "py": 4419,
+      "label": "Tracy",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-tracy-standard/"
+    },
+    "Lance": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-b1be64d78716dee4.webp",
+      "alt": "Lance 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 5134,
+      "py": 4432,
+      "label": "Lance",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-lance-standard/"
+    },
+    "Cyrus": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-ee9707ceb6618740.webp",
+      "alt": "Cyrus 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3685,
+      "py": 4486,
+      "label": "Cyrus",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-cyrus-standard/"
+    },
+    "Mario": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-3d55fcaf9f37e930.webp",
+      "alt": "Mario 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3490,
+      "py": 4983,
+      "label": "Mario",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-mario-standard/"
+    },
+    "Vicki": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-1a5b4367532b8cdd.webp",
+      "alt": "Vicki 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3611,
+      "py": 5046,
+      "label": "Vicki",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-vicki-standard/"
+    },
+    "Chip": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-af510f7b529f041e.webp",
+      "alt": "Chip 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2441,
+      "py": 5427,
+      "label": "Chip",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-chip-standard/"
+    },
+    "Nicole": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-4ff143a0825d9df5.webp",
+      "alt": "Nicole 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3290,
+      "py": 5483,
+      "label": "Nicole",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-nicole-standard/"
+    },
+    "Thelma": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-927a3aaf634b4b85.webp",
+      "alt": "Thelma 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3308,
+      "py": 6574,
+      "label": "Thelma",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-thelma-standard/"
+    }
+  },
+  "cards-jack-of-hearts-dancers": {
+    "Brianna Blue（粉）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-cacfa087bb2c7889.webp",
+      "alt": "Brianna Blue（粉） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2954,
+      "py": 1161,
+      "label": "Brianna Blue（粉）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-brianna-blue-pink/"
+    },
+    "MonaLi$a（银）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-bd8ce045c0c4e40c.webp",
+      "alt": "MonaLi$a（银） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2316,
+      "py": 1173,
+      "label": "MonaLi$a（银）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-monali-a-silver/"
+    },
+    "Pricilla Pace（铜）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-c40027085015be9c.webp",
+      "alt": "Pricilla Pace（铜） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3238,
+      "py": 1415,
+      "label": "Pricilla Pace（铜）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-pricilla-pace-bronze/"
+    },
+    "Malena（粉）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-ab8b0639ad6fd713.webp",
+      "alt": "Malena（粉） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3145,
+      "py": 1558,
+      "label": "Malena（粉）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-malena-pink/"
+    },
+    "Lexi Campbell（铜）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-69553f5fb463acde.webp",
+      "alt": "Lexi Campbell（铜） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3484,
+      "py": 1920,
+      "label": "Lexi Campbell（铜）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-lexi-campbell-bronze/"
+    },
+    "Vanessa（铜）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-ecf490fd5f0d5d3e.webp",
+      "alt": "Vanessa（铜） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3427,
+      "py": 1981,
+      "label": "Vanessa（铜）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-vanessa-bronze/"
+    },
+    "Zaria RI RI Luckett（金）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-0863aacdb78c4e96.webp",
+      "alt": "Zaria RI RI Luckett（金） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4393,
+      "py": 2093,
+      "label": "Zaria RI RI Luckett（金）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-zaria-ri-ri-luckett-gold/"
+    },
+    "Kelly（深红）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-b5a72f156f81dc33.webp",
+      "alt": "Kelly（深红） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 1867,
+      "py": 2616,
+      "label": "Kelly（深红）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-kelly-deep-red/"
+    },
+    "Lexi Campbell（金）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-23da77c3ca2fb898.webp",
+      "alt": "Lexi Campbell（金） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 1828,
+      "py": 2773,
+      "label": "Lexi Campbell（金）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-lexi-campbell-gold/"
+    },
+    "Jada Watts（铜）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-1bc7cd9a343ae381.webp",
+      "alt": "Jada Watts（铜） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 1682,
+      "py": 2852,
+      "label": "Jada Watts（铜）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-jada-watts-bronze/"
+    },
+    "Zaria RI RI Luckett（银）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-eb035cb6722327a7.webp",
+      "alt": "Zaria RI RI Luckett（银） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 1812,
+      "py": 2955,
+      "label": "Zaria RI RI Luckett（银）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-zaria-ri-ri-luckett-silver/"
+    },
+    "Kadisha（紫）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-28e3e7f119ad82a8.webp",
+      "alt": "Kadisha（紫） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2162,
+      "py": 3026,
+      "label": "Kadisha（紫）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-kadisha-purple/"
+    },
+    "Jada Watts（金）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-cf3aeaa04b4fd409.webp",
+      "alt": "Jada Watts（金） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2312,
+      "py": 3107,
+      "label": "Jada Watts（金）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-jada-watts-gold/"
+    },
+    "Malena（深红）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-94db9fce9631becd.webp",
+      "alt": "Malena（深红） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3705,
+      "py": 3137,
+      "label": "Malena（深红）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-malena-deep-red/"
+    },
+    "Kelly（粉）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-f92f9c92e3b3103f.webp",
+      "alt": "Kelly（粉） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3767,
+      "py": 3297,
+      "label": "Kelly（粉）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-kelly-pink/"
+    },
+    "Malena（紫）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-7dde7000ff0ea8a8.webp",
+      "alt": "Malena（紫） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3104,
+      "py": 3583,
+      "label": "Malena（紫）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-malena-purple/"
+    },
+    "Christel（深红）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-0b9686715292ade9.webp",
+      "alt": "Christel（深红） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3988,
+      "py": 3724,
+      "label": "Christel（深红）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-christel-deep-red/"
+    },
+    "Vanessa（金）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-c46c2cfb0bdee1df.webp",
+      "alt": "Vanessa（金） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4155,
+      "py": 3771,
+      "label": "Vanessa（金）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-vanessa-gold/"
+    },
+    "Jemila（深红）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-9540a1fb2774ca63.webp",
+      "alt": "Jemila（深红） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3825,
+      "py": 3861,
+      "label": "Jemila（深红）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-jemila-deep-red/"
+    },
+    "Jemila（紫）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-6dad15b2068dcd49.webp",
+      "alt": "Jemila（紫） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 5006,
+      "py": 3867,
+      "label": "Jemila（紫）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-jemila-purple/"
+    },
+    "Lexi Campbell（银）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-887bd65b15200717.webp",
+      "alt": "Lexi Campbell（银） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3041,
+      "py": 3944,
+      "label": "Lexi Campbell（银）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-lexi-campbell-silver/"
+    },
+    "Zaria RI RI Luckett（铜）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-68e3d33bdc03fbdd.webp",
+      "alt": "Zaria RI RI Luckett（铜） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3543,
+      "py": 3958,
+      "label": "Zaria RI RI Luckett（铜）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-zaria-ri-ri-luckett-bronze/"
+    },
+    "Pricilla Pace（金）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-30344b1380e75729.webp",
+      "alt": "Pricilla Pace（金） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 1884,
+      "py": 4099,
+      "label": "Pricilla Pace（金）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-pricilla-pace-gold/"
+    },
+    "Christel（紫）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-b227ec9da615ffaf.webp",
+      "alt": "Christel（紫） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4924,
+      "py": 4123,
+      "label": "Christel（紫）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-christel-purple/"
+    },
+    "MonaLi$a（铜）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-5711db717ac1f873.webp",
+      "alt": "MonaLi$a（铜） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2270,
+      "py": 4187,
+      "label": "MonaLi$a（铜）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-monali-a-bronze/"
+    },
+    "Christel（粉）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-a351daac7c6c69b7.webp",
+      "alt": "Christel（粉） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3561,
+      "py": 4198,
+      "label": "Christel（粉）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-christel-pink/"
+    },
+    "Brianna Blue（紫）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-0d36dbb3a00ddc9f.webp",
+      "alt": "Brianna Blue（紫） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 1827,
+      "py": 4364,
+      "label": "Brianna Blue（紫）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-brianna-blue-purple/"
+    },
+    "Kadisha（粉）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-7835f4aac7931ca2.webp",
+      "alt": "Kadisha（粉） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3741,
+      "py": 4508,
+      "label": "Kadisha（粉）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-kadisha-pink/"
+    },
+    "Kelly（紫）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-9180604c04a3d804.webp",
+      "alt": "Kelly（紫） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3863,
+      "py": 4626,
+      "label": "Kelly（紫）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-kelly-purple/"
+    },
+    "Vanessa（银）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-a1bd42433e0661fa.webp",
+      "alt": "Vanessa（银） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3791,
+      "py": 4707,
+      "label": "Vanessa（银）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-vanessa-silver/"
+    },
+    "Kadisha（深红）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-02285d55862155f1.webp",
+      "alt": "Kadisha（深红） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2755,
+      "py": 4920,
+      "label": "Kadisha（深红）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-kadisha-deep-red/"
+    },
+    "Jemila（粉）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-b772b8b200465e45.webp",
+      "alt": "Jemila（粉） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3769,
+      "py": 5040,
+      "label": "Jemila（粉）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-jemila-pink/"
+    },
+    "Jada Watts（银）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-569924ea17fc30b7.webp",
+      "alt": "Jada Watts（银） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2205,
+      "py": 5457,
+      "label": "Jada Watts（银）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-jada-watts-silver/"
+    },
+    "Brianna Blue（深红）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-6b329d696b5ea877.webp",
+      "alt": "Brianna Blue（深红） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2751,
+      "py": 5721,
+      "label": "Brianna Blue（深红）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-brianna-blue-deep-red/"
+    },
+    "Pricilla Pace（银）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-fc5f1273b38c5b38.webp",
+      "alt": "Pricilla Pace（银） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2075,
+      "py": 6642,
+      "label": "Pricilla Pace（银）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-pricilla-pace-silver/"
+    },
+    "MonaLi$a（金）": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-fff3d0f2c5b710e4.webp",
+      "alt": "MonaLi$a（金） 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2945,
+      "py": 7303,
+      "label": "MonaLi$a（金）",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-monali-a-gold/"
+    }
+  },
+  "cards-los-santos-corkers": {
+    "Victor Maravilla": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-da264a506d745161.webp",
+      "alt": "Victor Maravilla 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2286,
+      "py": 2974,
+      "label": "Victor Maravilla",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/victor-maravilla-card/"
+    }
+  },
+  "cards-vice-city-narcos": {
+    "Carl Kasey": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-9899e776ffd61617.webp",
+      "alt": "Carl Kasey 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3429,
+      "py": 6540,
+      "label": "Carl Kasey",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/narcos-vice-city-card-carl-kasey/"
+    }
+  },
+  "cards-backyard-wrestling": {
+    "J.D. Wild": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-c62159c29383641a.webp",
+      "alt": "J.D. Wild 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3180,
+      "py": 5819,
+      "label": "J.D. Wild",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/collectible-card/b-a-m-backyard-wrestling-card-j-d-wild/"
+    }
+  },
+  "scan-landmarks": {
+    "Thicc Herbie": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-22b4c5dc9ae14a2b.webp",
+      "alt": "Thicc Herbie 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2449,
+      "py": 7021,
+      "label": "Thicc Herbie",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/thicc-herbie/"
+    },
+    "Old Goliath": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-65019ad1dcd554e4.webp",
+      "alt": "Old Goliath 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3029,
+      "py": 2652,
+      "label": "Old Goliath",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/old-goliath/"
+    },
+    "Belpoint Lighthouse": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-23aba0fac5b33e63.webp",
+      "alt": "Belpoint Lighthouse 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 1283,
+      "py": 4490,
+      "label": "Belpoint Lighthouse",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/belpoint-lighthouse/"
+    },
+    "Bobcat Key Experimental Home": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-d9c5e1148a56a2a2.webp",
+      "alt": "Bobcat Key Experimental Home 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 1827,
+      "py": 5208,
+      "label": "Bobcat Key Experimental Home",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/bobcat-key-experimental-home/"
+    },
+    "Bonanza Giant": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-2ef2a98ac5a49bad.webp",
+      "alt": "Bonanza Giant 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2734,
+      "py": 1167,
+      "label": "Bonanza Giant",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/bonanza-giant/"
+    },
+    "Courtland Park Stadium": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-3fb4d035985ea6fe.webp",
+      "alt": "Courtland Park Stadium 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4209,
+      "py": 4988,
+      "label": "Courtland Park Stadium",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/courtland-park-stadium/"
+    },
+    "Hoffman Observatory": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-ab2d09bd7bae05e8.webp",
+      "alt": "Hoffman Observatory 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2625,
+      "py": 2232,
+      "label": "Hoffman Observatory",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/hoffman-observatory/"
+    },
+    "Downtown Periscope": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-33899883127d8e6b.webp",
+      "alt": "Downtown Periscope 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4182,
+      "py": 4381,
+      "label": "Downtown Periscope",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/downtown-periscope/"
+    },
+    "IAA's Friends of Freedom": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-69059ce7e46e3fea.webp",
+      "alt": "IAA's Friends of Freedom 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4170,
+      "py": 4285,
+      "label": "IAA's Friends of Freedom",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/iaas-friends-of-freedom/"
+    },
+    "Sahara Arena": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-617ec6440f3605c3.webp",
+      "alt": "Sahara Arena 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4167,
+      "py": 4074,
+      "label": "Sahara Arena",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/sahara-arena/"
+    },
+    "Dock Ring": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-5bf12f0dc14d53bc.webp",
+      "alt": "Dock Ring 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4315,
+      "py": 4205,
+      "label": "Dock Ring",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/dock-ring/"
+    },
+    "Sky Ride": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-b81c5bf0ea8e0653.webp",
+      "alt": "Sky Ride 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2719,
+      "py": 3274,
+      "label": "Sky Ride",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/sky-ride/"
+    },
+    "Howe Dairy Farm's Big Udder": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-a9bba750b6504b7d.webp",
+      "alt": "Howe Dairy Farm's Big Udder 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2391,
+      "py": 2989,
+      "label": "Howe Dairy Farm's Big Udder",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/howe-dairy-farms-big-udder/"
+    },
+    "Tucker's Citrus Farms Water Tower": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-074c494805db14ca.webp",
+      "alt": "Tucker's Citrus Farms Water Tower 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2821,
+      "py": 3143,
+      "label": "Tucker's Citrus Farms Water Tower",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/tuckers-citrus-farms-water-tower/"
+    },
+    "Aqua Stadium": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-853e4085db438700.webp",
+      "alt": "Aqua Stadium 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4534,
+      "py": 4956,
+      "label": "Aqua Stadium",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/aqua-stadium/"
+    },
+    "Pelican Valley Observation Tower": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-b4a82989282909e6.webp",
+      "alt": "Pelican Valley Observation Tower 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2888,
+      "py": 5312,
+      "label": "Pelican Valley Observation Tower",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/pelican-valley-observation-tower/"
+    },
+    "Grayson Assembly": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-48a57f6adceb896e.webp",
+      "alt": "Grayson Assembly 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2215,
+      "py": 1658,
+      "label": "Grayson Assembly",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/grayson-assembly/"
+    },
+    "Badger R&D Tower": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-f5de3f4a33003ac2.webp",
+      "alt": "Badger R&D Tower 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3308,
+      "py": 6575,
+      "label": "Badger R&D Tower",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/badger-r-d-tower/"
+    },
+    "St. Lucia Lighthouse": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-166703212ac8b4b3.webp",
+      "alt": "St. Lucia Lighthouse 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4554,
+      "py": 1831,
+      "label": "St. Lucia Lighthouse",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/st-lucia-lighthouse/"
+    },
+    "Unidentified Building": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-7d13ca8035d232e1.webp",
+      "alt": "Unidentified Building 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4351,
+      "py": 2230,
+      "label": "Unidentified Building",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/unidentified-building/"
+    },
+    "Farmer Scrumpy's Apple Orchard": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-4c605f40497cdab5.webp",
+      "alt": "Farmer Scrumpy's Apple Orchard 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2092,
+      "py": 2274,
+      "label": "Farmer Scrumpy's Apple Orchard",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/farmer-scrumpys-apple-orchard/"
+    },
+    "Outlaw's Cabin": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-75c4a845ce6306d2.webp",
+      "alt": "Outlaw's Cabin 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2953,
+      "py": 1160,
+      "label": "Outlaw's Cabin",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/outlaws-cabin/"
+    },
+    "Lawton Co. Paper Mill": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-5fa5f7a2bcfdda97.webp",
+      "alt": "Lawton Co. Paper Mill 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2756,
+      "py": 1453,
+      "label": "Lawton Co. Paper Mill",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/lawton-co-paper-mill/"
+    },
+    "Vice City Sign": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-23bfcb81a6bed90e.webp",
+      "alt": "Vice City Sign 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2880,
+      "py": 4452,
+      "label": "Vice City Sign",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/vice-city-sign/"
+    },
+    "Kalaga Lookout": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-993a25067587257f.webp",
+      "alt": "Kalaga Lookout 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2746,
+      "py": 1823,
+      "label": "Kalaga Lookout",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/kalaga-lookout/"
+    },
+    "Grayson Cairns": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-baa01236ac9722fb.webp",
+      "alt": "Grayson Cairns 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2688,
+      "py": 1854,
+      "label": "Grayson Cairns",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/grayson-cairns/"
+    },
+    "Tallaloko Amphitheater": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-c149eba00c5079b7.webp",
+      "alt": "Tallaloko Amphitheater 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3360,
+      "py": 1574,
+      "label": "Tallaloko Amphitheater",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/tallaloko-amphitheater/"
+    },
+    "Gellhorn Fun Fair": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-0239dda9f6f21e75.webp",
+      "alt": "Gellhorn Fun Fair 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 1830,
+      "py": 3056,
+      "label": "Gellhorn Fun Fair",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/gellhorn-fun-fair/"
+    },
+    "Riquezas Keys Radome": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-9a2614b1f7e4a96c.webp",
+      "alt": "Riquezas Keys Radome 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 1248,
+      "py": 6900,
+      "label": "Riquezas Keys Radome",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/riquezas-keys-radome/"
+    },
+    "Fleeca Field": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-54fbd0962a7ef92e.webp",
+      "alt": "Fleeca Field 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3697,
+      "py": 3864,
+      "label": "Fleeca Field",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/fleeca-field/"
+    },
+    "Wild Hog Point Radar Base": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-f5f22884cde0bab3.webp",
+      "alt": "Wild Hog Point Radar Base 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 1456,
+      "py": 3058,
+      "label": "Wild Hog Point Radar Base",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/wild-hog-point-radar-base/"
+    }
+  },
+  "scan-curiosities": {
+    "Abismo Key Carcass": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-46034aad1806735e.webp",
+      "alt": "Abismo Key Carcass 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2618,
+      "py": 7121,
+      "label": "Abismo Key Carcass",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/abismo-key-carcass/"
+    },
+    "Anti Sugar Residence": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-4121cb5093b29d8d.webp",
+      "alt": "Anti Sugar Residence 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3094,
+      "py": 2841,
+      "label": "Anti Sugar Residence",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/anti-sugar-residence/"
+    },
+    "Spaceship House": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-a9bcdca5d5055722.webp",
+      "alt": "Spaceship House 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3092,
+      "py": 2716,
+      "label": "Spaceship House",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/spaceship-house/"
+    },
+    "Belville Topiary": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-82431893d72f088b.webp",
+      "alt": "Belville Topiary 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3885,
+      "py": 3254,
+      "label": "Belville Topiary",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/belville-topiary/"
+    },
+    "Halloween House": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-70bfcd883669ca98.webp",
+      "alt": "Halloween House 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 1787,
+      "py": 4275,
+      "label": "Halloween House",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/halloween-house/"
+    },
+    "Mermaid Display": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-83fd8b8008de615a.webp",
+      "alt": "Mermaid Display 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4379,
+      "py": 4881,
+      "label": "Mermaid Display",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/mermaid-display/"
+    },
+    "Big Entrance": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-6a1190ce2937a4b3.webp",
+      "alt": "Big Entrance 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 5014,
+      "py": 4761,
+      "label": "Big Entrance",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/big-entrance/"
+    },
+    "Camp Moonflower": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-bb2212a40083e546.webp",
+      "alt": "Camp Moonflower 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2746,
+      "py": 3560,
+      "label": "Camp Moonflower",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/camp-moonflower/"
+    },
+    "Selkie Hole": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-8944f3e5bf60c58b.webp",
+      "alt": "Selkie Hole 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2588,
+      "py": 3252,
+      "label": "Selkie Hole",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/selkie-hole/"
+    },
+    "Deserted Home": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-823ebd6c736dffda.webp",
+      "alt": "Deserted Home 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2759,
+      "py": 3500,
+      "label": "Deserted Home",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/deserted-home/"
+    },
+    "Intriguing Substance": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-d607955cfd1d7921.webp",
+      "alt": "Intriguing Substance 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3808,
+      "py": 1614,
+      "label": "Intriguing Substance",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/intriguing-substance/"
+    },
+    "Wreck of the Meerwunder": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-c06e46d9f6ff6a52.webp",
+      "alt": "Wreck of the Meerwunder 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2301,
+      "py": 1175,
+      "label": "Wreck of the Meerwunder",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/wreck-of-the-meerwunder/"
+    },
+    "C0-B8 Debris": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-4a4c6a0b2844bd25.webp",
+      "alt": "C0-B8 Debris 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2054,
+      "py": 1363,
+      "label": "C0-B8 Debris",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/c0-b8-debris/"
+    },
+    "C0-B8 Fairing": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-ef8df802dfbb4ec8.webp",
+      "alt": "C0-B8 Fairing 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2249,
+      "py": 1272,
+      "label": "C0-B8 Fairing",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/c0-b8-fairing/"
+    },
+    "Dino Golf": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-d70a63c15bcad5ed.webp",
+      "alt": "Dino Golf 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2593,
+      "py": 2817,
+      "label": "Dino Golf",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/dino-golf/"
+    },
+    "Goose Key Carcass": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-5e6ae0423d1843e9.webp",
+      "alt": "Goose Key Carcass 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 1804,
+      "py": 6509,
+      "label": "Goose Key Carcass",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/goose-key-carcass/"
+    },
+    "Pet Cemetery": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-f63d33e55568237e.webp",
+      "alt": "Pet Cemetery 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2174,
+      "py": 1755,
+      "label": "Pet Cemetery",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/pet-cemetery/"
+    },
+    "Vibrant Pond": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-4c907eb057bf11d5.webp",
+      "alt": "Vibrant Pond 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3024,
+      "py": 6255,
+      "label": "Vibrant Pond",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/vibrant-pond/"
+    },
+    "Christmas House": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-48997eff4452faad.webp",
+      "alt": "Christmas House 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3259,
+      "py": 6619,
+      "label": "Christmas House",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/christmas-house/"
+    },
+    "Plunge Masters Deep Sea Chalet": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-81bf8b46e52b2546.webp",
+      "alt": "Plunge Masters Deep Sea Chalet 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3205,
+      "py": 6679,
+      "label": "Plunge Masters Deep Sea Chalet",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/plunge-masters-deep-sea-chalet/"
+    },
+    "Fossilized Prints": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-29a70709a8ba4809.webp",
+      "alt": "Fossilized Prints 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2636,
+      "py": 1461,
+      "label": "Fossilized Prints",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/fossilized-prints/"
+    },
+    "C0-B8 Engine": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-dfc35cf31163beb0.webp",
+      "alt": "C0-B8 Engine 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2699,
+      "py": 1293,
+      "label": "C0-B8 Engine",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/c0-b8-engine/"
+    },
+    "Promotional Sand Vehicles": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-47c0a789e0359b3d.webp",
+      "alt": "Promotional Sand Vehicles 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 5074,
+      "py": 4119,
+      "label": "Promotional Sand Vehicles",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/promotional-sand-vehicles/"
+    },
+    "Lovers Lookout": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-8fc1fef11a8d258a.webp",
+      "alt": "Lovers Lookout 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2408,
+      "py": 2004,
+      "label": "Lovers Lookout",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/lovers-lookout/"
+    },
+    "Imperial Spanish Ruins": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-59abb8da803d0427.webp",
+      "alt": "Imperial Spanish Ruins 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2562,
+      "py": 1913,
+      "label": "Imperial Spanish Ruins",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/imperial-spanish-ruins/"
+    },
+    "Beach Party Site": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-adc7da9b48052d13.webp",
+      "alt": "Beach Party Site 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2077,
+      "py": 6645,
+      "label": "Beach Party Site",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/beach-party-site/"
+    },
+    "Derelict Spy Vessel": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-4a78f31ef2670369.webp",
+      "alt": "Derelict Spy Vessel 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2206,
+      "py": 6853,
+      "label": "Derelict Spy Vessel",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/derelict-spy-vessel/"
+    },
+    "Fingerpost": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-9f51da06a28dfba1.webp",
+      "alt": "Fingerpost 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2051,
+      "py": 6674,
+      "label": "Fingerpost",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/fingerpost/"
+    },
+    "Hovercraft Crash": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-1c38ed36801f10be.webp",
+      "alt": "Hovercraft Crash 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 850,
+      "py": 3620,
+      "label": "Hovercraft Crash",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/hovercraft-crash/"
+    },
+    "Desert Island Piano": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-007b3ecb1883aa95.webp",
+      "alt": "Desert Island Piano 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2846,
+      "py": 6388,
+      "label": "Desert Island Piano",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/desert-island-piano/"
+    },
+    "Fairy Lane": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-f4e32514e849582f.webp",
+      "alt": "Fairy Lane 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2238,
+      "py": 1768,
+      "label": "Fairy Lane",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/fairy-lane/"
+    },
+    "Unidentified Animal Pen (UAP)": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-251940f0d5a6c648.webp",
+      "alt": "Unidentified Animal Pen (UAP) 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2450,
+      "py": 5384,
+      "label": "Unidentified Animal Pen (UAP)",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/unidentified-animal-pen-uap/"
+    },
+    "Dead Sharks": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-3db5c6034c1e4d2f.webp",
+      "alt": "Dead Sharks 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2746,
+      "py": 6130,
+      "label": "Dead Sharks",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/dead-sharks/"
+    },
+    "NoFlusher Homestead": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-10b306e69599cb3a.webp",
+      "alt": "NoFlusher Homestead 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2485,
+      "py": 5904,
+      "label": "NoFlusher Homestead",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/noflusher-homestead/"
+    },
+    "Wetman Bay Carcass": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-3f01d5be26ff4860.webp",
+      "alt": "Wetman Bay Carcass 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2588,
+      "py": 6041,
+      "label": "Wetman Bay Carcass",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-curiosity/wetman-bay-carcass/"
+    }
+  },
+  "scan-sculptures": {
+    "Flam Gummies": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-168b2abc67787605.webp",
+      "alt": "Flam Gummies 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4270,
+      "py": 3992,
+      "label": "Flam Gummies",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-sculpture/flam-gummies/"
+    },
+    "Catalan Blvd Garden": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-3aae1baef878eb70.webp",
+      "alt": "Catalan Blvd Garden 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4208,
+      "py": 3698,
+      "label": "Catalan Blvd Garden",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-sculpture/catalan-blvd-garden/"
+    },
+    "The Grand Turkey of Capri": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-bd15e3d46fc73497.webp",
+      "alt": "The Grand Turkey of Capri 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 1792,
+      "py": 4141,
+      "label": "The Grand Turkey of Capri",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-sculpture/grand-turkey-of-capri/"
+    },
+    "Triangler Sculpture": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-18501f6488bdc7f5.webp",
+      "alt": "Triangler Sculpture 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3755,
+      "py": 6055,
+      "label": "Triangler Sculpture",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-sculpture/triangler-sculpture/"
+    },
+    "Gimme All Your Oil": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-dde5075ad079ee45.webp",
+      "alt": "Gimme All Your Oil 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4263,
+      "py": 3483,
+      "label": "Gimme All Your Oil",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-sculpture/gimme-all-your-oil/"
+    },
+    "Leonida Snow": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-6fc3fab00f28f5d2.webp",
+      "alt": "Leonida Snow 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4163,
+      "py": 4405,
+      "label": "Leonida Snow",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-sculpture/leonida-snow/"
+    },
+    "Thrillbilly Mascot": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-af75dac7d2623278.webp",
+      "alt": "Thrillbilly Mascot 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2469,
+      "py": 2618,
+      "label": "Thrillbilly Mascot",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-sculpture/thrillbilly-mascot/"
+    },
+    "Monument of Leonida": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-0d008d2c79c332c9.webp",
+      "alt": "Monument of Leonida 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2058,
+      "py": 2916,
+      "label": "Monument of Leonida",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-sculpture/monument-of-leonida/"
+    },
+    "The Wonder Whale": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-2c08521ba9f69673.webp",
+      "alt": "The Wonder Whale 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3198,
+      "py": 6729,
+      "label": "The Wonder Whale",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-sculpture/wonder-whale/"
+    },
+    "Fatal Incursion Plaque": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-529ce72885da1741.webp",
+      "alt": "Fatal Incursion Plaque 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3026,
+      "py": 6892,
+      "label": "Fatal Incursion Plaque",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-sculpture/fatal-incursion-plaque/"
+    },
+    "Monument of Leonidan Supremacy": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-207513c5bdd95f16.webp",
+      "alt": "Monument of Leonidan Supremacy 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2077,
+      "py": 2166,
+      "label": "Monument of Leonidan Supremacy",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-sculpture/monument-of-leonidan-supremacy/"
+    },
+    "Buckskin Swamp Totem": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-705a52fdbccd1864.webp",
+      "alt": "Buckskin Swamp Totem 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2735,
+      "py": 3834,
+      "label": "Buckskin Swamp Totem",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-sculpture/buckskin-swamp-totem/"
+    },
+    "Mother Rushwood": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-f43408999d893e19.webp",
+      "alt": "Mother Rushwood 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3941,
+      "py": 1643,
+      "label": "Mother Rushwood",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-sculpture/mother-rushwood/"
+    },
+    "Large Lure": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-ab4e4793a1fce45e.webp",
+      "alt": "Large Lure 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4901,
+      "py": 4368,
+      "label": "Large Lure",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-sculpture/large-lure/"
+    },
+    "Junkyard T-Rex": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-b556f2bae9983a3f.webp",
+      "alt": "Junkyard T-Rex 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3294,
+      "py": 1388,
+      "label": "Junkyard T-Rex",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-sculpture/junkyard-t-rex/"
+    },
+    "Colossus": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-1c11f146eecae059.webp",
+      "alt": "Colossus 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3867,
+      "py": 4995,
+      "label": "Colossus",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-sculpture/colossus/"
+    },
+    "Blanco Memorial": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-d2a22ec7056f0134.webp",
+      "alt": "Blanco Memorial 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4608,
+      "py": 3894,
+      "label": "Blanco Memorial",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-sculpture/blanco-memorial/"
+    },
+    "Grassrivers Visitor Center Status": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-78e33f42aab1f624.webp",
+      "alt": "Grassrivers Visitor Center Status 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3285,
+      "py": 6074,
+      "label": "Grassrivers Visitor Center Status",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-sculpture/grassrivers-visitor-center-status/"
+    },
+    "Chariot to Valhalla": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-679cc4768ab8e433.webp",
+      "alt": "Chariot to Valhalla 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2464,
+      "py": 1584,
+      "label": "Chariot to Valhalla",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-sculpture/chariot-to-valhalla/"
+    },
+    "Pixel Fountain": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-54cbd37ef023a630.webp",
+      "alt": "Pixel Fountain 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4022,
+      "py": 4591,
+      "label": "Pixel Fountain",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-sculpture/pixel-fountain/"
+    },
+    "Princess Robot Bubblegum Statue": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-28613e4ec98042ad.webp",
+      "alt": "Princess Robot Bubblegum Statue 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 5058,
+      "py": 3646,
+      "label": "Princess Robot Bubblegum Statue",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-sculpture/princess-robot-bubblegum-statue/"
+    },
+    "Vice Museum of Art Sculpture": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-a774828f7bd440f1.webp",
+      "alt": "Vice Museum of Art Sculpture 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 5000,
+      "py": 3691,
+      "label": "Vice Museum of Art Sculpture",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-sculpture/vice-museum-of-art-sculpture/"
+    },
+    "Neptune Rises": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-e6d22474e9629194.webp",
+      "alt": "Neptune Rises 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4792,
+      "py": 3197,
+      "label": "Neptune Rises",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/waink-sculpture/neptune-rises/"
+    }
+  },
+  "1010-murals": {
+    "Extraction Service": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-709e40fc8cbc0e57.webp",
+      "alt": "Extraction Service 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4124,
+      "py": 4305,
+      "label": "Extraction Service",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/mural/1010-mural-extraction-service/"
+    },
+    "You Signed the Terms & Conditions": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-a714653b6f517471.webp",
+      "alt": "You Signed the Terms & Conditions 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4055,
+      "py": 3888,
+      "label": "You Signed the Terms & Conditions",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/mural/1010-mural-you-signed-the-terms-conditions/"
+    },
+    "Loophole Architecture": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-09296398c4218dc1.webp",
+      "alt": "Loophole Architecture 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3802,
+      "py": 3979,
+      "label": "Loophole Architecture",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/mural/1010-mural-loophole-architecture/"
+    },
+    "Compliance Theater": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-c4fb7b04929afbe5.webp",
+      "alt": "Compliance Theater 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4119,
+      "py": 4440,
+      "label": "Compliance Theater",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/mural/1010-mural-compliance-theater/"
+    },
+    "Privatized Pains Socialized Gains": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-74febed11a6a4dea.webp",
+      "alt": "Privatized Pains Socialized Gains 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4832,
+      "py": 3724,
+      "label": "Privatized Pains Socialized Gains",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/mural/1010-mural-privatized-pains-socialized-gains/"
+    }
+  },
+  "magazine-map-issues": {
+    "Body Copy 1": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-bca12944e2013af8.webp",
+      "alt": "Body Copy 1 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3419,
+      "py": 6377,
+      "label": "Body Copy 1",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/body-copy-1/"
+    },
+    "Off the Hook 1": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-ce44630c742a2577.webp",
+      "alt": "Off the Hook 1 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3421,
+      "py": 6379,
+      "label": "Off the Hook 1",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/off-the-hook-1/"
+    },
+    "Off the Hook 2": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-12669466c1b57246.webp",
+      "alt": "Off the Hook 2 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3452,
+      "py": 6529,
+      "label": "Off the Hook 2",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/off-the-hook-2/"
+    },
+    "Pêche 2": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-8cb0cfc55310696f.webp",
+      "alt": "Pêche 2 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3605,
+      "py": 6304,
+      "label": "Pêche 2",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/peche-2/"
+    },
+    "Trigger Happy 2": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-fce5c68f6ce1b474.webp",
+      "alt": "Trigger Happy 2 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3241,
+      "py": 6647,
+      "label": "Trigger Happy 2",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/trigger-happy-2/"
+    },
+    "Endowed 3": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-44b083fa8e3d8ac8.webp",
+      "alt": "Endowed 3 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4508,
+      "py": 3153,
+      "label": "Endowed 3",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/endowed-3/"
+    },
+    "High Rollerz 3": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-3953f6b238bd5155.webp",
+      "alt": "High Rollerz 3 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4042,
+      "py": 3797,
+      "label": "High Rollerz 3",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/high-rollerz-3/"
+    },
+    "¡Bombazo! 3": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-b28024a388751627.webp",
+      "alt": "¡Bombazo! 3 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4029,
+      "py": 3660,
+      "label": "¡Bombazo! 3",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/bombazo-3/"
+    },
+    "Body Copy 2": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-dd4c97b7e1066e00.webp",
+      "alt": "Body Copy 2 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3994,
+      "py": 4477,
+      "label": "Body Copy 2",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/body-copy-2/"
+    },
+    "Drive Shaft 3": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-b6755f35bb39dc39.webp",
+      "alt": "Drive Shaft 3 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4013,
+      "py": 3922,
+      "label": "Drive Shaft 3",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/drive-shaft-3/"
+    },
+    "¡Bombazo! 1": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-77d0cb653c945223.webp",
+      "alt": "¡Bombazo! 1 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3867,
+      "py": 4339,
+      "label": "¡Bombazo! 1",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/bombazo-1/"
+    },
+    "Drive Shaft 1": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-f02deec98d8f8af6.webp",
+      "alt": "Drive Shaft 1 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 1534,
+      "py": 2313,
+      "label": "Drive Shaft 1",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/drive-shaft-1/"
+    },
+    "Manly Gaze": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-c32ec8eb3ca06d0a.webp",
+      "alt": "Manly Gaze 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2094,
+      "py": 2278,
+      "label": "Manly Gaze",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/manly-gaze/"
+    },
+    "11:59 2": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-9393134c37a6eb86.webp",
+      "alt": "11:59 2 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3839,
+      "py": 5259,
+      "label": "11:59 2",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/11-59-2/"
+    },
+    "Pêche 1": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-69b1ad273a18d492.webp",
+      "alt": "Pêche 1 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3892,
+      "py": 5321,
+      "label": "Pêche 1",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/peche-1/"
+    },
+    "Off the Hook 3": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-13ceacc7441b915c.webp",
+      "alt": "Off the Hook 3 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 1886,
+      "py": 2684,
+      "label": "Off the Hook 3",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/off-the-hook-3/"
+    },
+    "Trigger Happy 3": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-cba2fe3c10e21bfd.webp",
+      "alt": "Trigger Happy 3 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 1704,
+      "py": 2810,
+      "label": "Trigger Happy 3",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/trigger-happy-3/"
+    },
+    "Drive Shaft 2": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-866d84b99c13b4e6.webp",
+      "alt": "Drive Shaft 2 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4539,
+      "py": 3785,
+      "label": "Drive Shaft 2",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/drive-shaft-2/"
+    },
+    "Endowed 1": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-02897868f132e703.webp",
+      "alt": "Endowed 1 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4469,
+      "py": 3713,
+      "label": "Endowed 1",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/endowed-1/"
+    },
+    "Foiled 2": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-6845a8778f027db2.webp",
+      "alt": "Foiled 2 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3736,
+      "py": 3121,
+      "label": "Foiled 2",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/foiled-2/"
+    },
+    "Pêche 3": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-85070046435a9d01.webp",
+      "alt": "Pêche 3 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3044,
+      "py": 3946,
+      "label": "Pêche 3",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/peche-3/"
+    },
+    "11:59 1": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-5c57f17de39c7026.webp",
+      "alt": "11:59 1 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3309,
+      "py": 1675,
+      "label": "11:59 1",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/11-59-1/"
+    },
+    "Foiled 1": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-7af94bbdb4a1952a.webp",
+      "alt": "Foiled 1 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2703,
+      "py": 5691,
+      "label": "Foiled 1",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/foiled-1/"
+    },
+    "¡Bombazo! 2": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-5364823c70eef67a.webp",
+      "alt": "¡Bombazo! 2 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3276,
+      "py": 5481,
+      "label": "¡Bombazo! 2",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/bombazo-2/"
+    },
+    "High Rollerz 1": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-e2214c182d9ba704.webp",
+      "alt": "High Rollerz 1 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4439,
+      "py": 4358,
+      "label": "High Rollerz 1",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/high-rollerz-1/"
+    },
+    "Trigger Happy 1": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-bb337d240c8f6e3f.webp",
+      "alt": "Trigger Happy 1 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3761,
+      "py": 1663,
+      "label": "Trigger Happy 1",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/trigger-happy-1/"
+    },
+    "High Rollerz 2": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-f7c55bae8bf2c903.webp",
+      "alt": "High Rollerz 2 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4202,
+      "py": 4564,
+      "label": "High Rollerz 2",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/high-rollerz-2/"
+    },
+    "Endowed 2": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-a1a10d5192ba9f0c.webp",
+      "alt": "Endowed 2 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4302,
+      "py": 2915,
+      "label": "Endowed 2",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/endowed-2/"
+    },
+    "Body Copy 3": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-e55ff7129671f594.webp",
+      "alt": "Body Copy 3 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4844,
+      "py": 3579,
+      "label": "Body Copy 3",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/body-copy-3/"
+    }
+  },
+  "magazines-books-comics": {
+    "Body Copy": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-bca12944e2013af8.webp",
+      "alt": "Body Copy 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3419,
+      "py": 6377,
+      "label": "Body Copy",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/body-copy-1/"
+    },
+    "Off the Hook": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-ce44630c742a2577.webp",
+      "alt": "Off the Hook 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3421,
+      "py": 6379,
+      "label": "Off the Hook",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/off-the-hook-1/"
+    },
+    "Pêche · 第 69 期": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-8cb0cfc55310696f.webp",
+      "alt": "Pêche · 第 69 期 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3605,
+      "py": 6304,
+      "label": "Pêche · 第 69 期",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/peche-2/"
+    },
+    "Trigger Happy · 第 99 期": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-fce5c68f6ce1b474.webp",
+      "alt": "Trigger Happy · 第 99 期 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3241,
+      "py": 6647,
+      "label": "Trigger Happy · 第 99 期",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/trigger-happy-2/"
+    },
+    "High Rollerz · 第 37 期": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-3953f6b238bd5155.webp",
+      "alt": "High Rollerz · 第 37 期 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4042,
+      "py": 3797,
+      "label": "High Rollerz · 第 37 期",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/high-rollerz-3/"
+    },
+    "Drive Shaft": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-f02deec98d8f8af6.webp",
+      "alt": "Drive Shaft 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 1534,
+      "py": 2313,
+      "label": "Drive Shaft",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/drive-shaft-1/"
+    },
+    "Manly Gaze": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-c32ec8eb3ca06d0a.webp",
+      "alt": "Manly Gaze 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2094,
+      "py": 2278,
+      "label": "Manly Gaze",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/manly-gaze/"
+    },
+    "Foiled": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-6845a8778f027db2.webp",
+      "alt": "Foiled 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3736,
+      "py": 3121,
+      "label": "Foiled",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/foiled-2/"
+    },
+    "11:59 Survivalist Culture": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-5c57f17de39c7026.webp",
+      "alt": "11:59 Survivalist Culture 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3309,
+      "py": 1675,
+      "label": "11:59 Survivalist Culture",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/11-59-1/"
+    },
+    "Endowed": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-a1a10d5192ba9f0c.webp",
+      "alt": "Endowed 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4302,
+      "py": 2915,
+      "label": "Endowed",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/magazine/endowed-2/"
+    },
+    "ED Comics: The Fornicator": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-c8f17c25ab34e5ac.webp",
+      "alt": "ED Comics: The Fornicator 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2284,
+      "py": 3865,
+      "label": "ED Comics: The Fornicator",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/comics/ed-comics-the-fornicator/"
+    }
+  },
+  "book-swaps": {
+    "The Wizard’s Ruin: Loud Clap of the Night": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-e535c0e1a10da4ff.webp",
+      "alt": "The Wizard’s Ruin: Loud Clap of the Night 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2402,
+      "py": 5489,
+      "label": "The Wizard’s Ruin: Loud Clap of the Night",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/book-swap/book-swap-1/"
+    },
+    "Killer Prom": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-2eb8f0de29ab1d22.webp",
+      "alt": "Killer Prom 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3576,
+      "py": 6361,
+      "label": "Killer Prom",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/book-swap/book-swap-2/"
+    },
+    "Thighlander: A Tale of True Scotsmen": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-e632c92571207fae.webp",
+      "alt": "Thighlander: A Tale of True Scotsmen 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3563,
+      "py": 5036,
+      "label": "Thighlander: A Tale of True Scotsmen",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/book-swap/book-swap-3/"
+    },
+    "Goodnight, Dollface, Goodnight": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-dbafd3022316b092.webp",
+      "alt": "Goodnight, Dollface, Goodnight 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4523,
+      "py": 3774,
+      "label": "Goodnight, Dollface, Goodnight",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/book-swap/book-swap-6/"
+    },
+    "Outback Gas Junkie": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-bdd923d4b8c4a6ac.webp",
+      "alt": "Outback Gas Junkie 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4328,
+      "py": 2844,
+      "label": "Outback Gas Junkie",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/book-swap/book-swap-4/"
+    },
+    "Humanity vs Space": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-ed5994af35b91e62.webp",
+      "alt": "Humanity vs Space 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3287,
+      "py": 2589,
+      "label": "Humanity vs Space",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/book-swap/book-swap-5/"
+    },
+    "Badlands Revenge: Ride Like Hell": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-2db49cdc086d412c.webp",
+      "alt": "Badlands Revenge: Ride Like Hell 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 1783,
+      "py": 4271,
+      "label": "Badlands Revenge: Ride Like Hell",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/book-swap/book-swap-7/"
+    }
+  },
+  "unique-playlists": {
+    "The Sniper of La Perle": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-70b352d3eb495045.webp",
+      "alt": "海报 1 · La Perle 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3950,
+      "py": 3760,
+      "label": "海报 1 · La Perle",
+      "credit": "Rockstar Games / GTA6Wiki.eu",
+      "sourceUrl": "https://gta6wiki.eu/map/playlist/sniper-of-la-perle-1/",
+      "alternates": [
+        {
+          "url": "/gtavi-cn/assets/atlas-pins/pin-56436977e27bd5ba.webp",
+          "alt": "海报 2 · La Perle 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+          "px": 3923,
+          "py": 3690,
+          "label": "海报 2 · La Perle",
+          "credit": "Rockstar Games / GTA6Wiki.eu",
+          "sourceUrl": "https://gta6wiki.eu/map/playlist/sniper-of-la-perle-2/"
+        },
+        {
+          "url": "/gtavi-cn/assets/atlas-pins/pin-e0ad224997bf906e.webp",
+          "alt": "海报 3 · Crosstown 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+          "px": 4047,
+          "py": 3800,
+          "label": "海报 3 · Crosstown",
+          "credit": "Rockstar Games / GTA6Wiki.eu",
+          "sourceUrl": "https://gta6wiki.eu/map/playlist/sniper-of-la-perle-3/"
+        },
+        {
+          "url": "/gtavi-cn/assets/atlas-pins/pin-f08a2601aba76061.webp",
+          "alt": "海报 4 · La Perle 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+          "px": 3906,
+          "py": 3728,
+          "label": "海报 4 · La Perle",
+          "credit": "Rockstar Games / GTA6Wiki.eu",
+          "sourceUrl": "https://gta6wiki.eu/map/playlist/sniper-of-la-perle-4/"
+        }
+      ]
+    }
+  }
+}

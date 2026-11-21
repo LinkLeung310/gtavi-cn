@@ -1,0 +1,1626 @@
+[
+  {
+    "id": "scan-landmarks",
+    "title": "WAiNK 地标",
+    "total": 31,
+    "unit": "处",
+    "description": "扫描建筑、场地或指定标牌，部分需要从地面仰拍。",
+    "sourceUrl": "https://www.gta6.fr/guide/lieux-waink.html",
+    "sourceName": "GTA Network France",
+    "items": [
+      {
+        "name": "Thicc Herbie",
+        "location": "Abismo Key · 在 Sunbelt Hwy 路边停车场看向 Maroon Key，扫描停着的大型飞艇。",
+        "region": "Abismo Key",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091644"
+      },
+      {
+        "name": "Old Goliath",
+        "location": "Ambrosia · 城西北 Magnolia Rd 与 Sycamore Ave 路口，扫描巨树。",
+        "region": "Ambrosia",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091633"
+      },
+      {
+        "name": "Belpoint Lighthouse",
+        "location": "Belpoint · 走到岛的南端，扫描金属灯塔。",
+        "region": "Belpoint",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091639",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-city/scan-landmarks-3.webp",
+            "alt": "Belpoint Lighthouse附近的游戏画面",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+            "credit": "PowerPyx"
+          }
+        ]
+      },
+      {
+        "name": "Bobcat Key Experimental Home",
+        "location": "Bobcat Key · 沿海岸找半沉入水中的混凝土房屋残骸。",
+        "region": "Bobcat Key",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091646"
+      },
+      {
+        "name": "Bonanza Giant",
+        "location": "Bonanza · 登上南边的林地小山，扫描山顶的木雕。",
+        "region": "Bonanza",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091658"
+      },
+      {
+        "name": "Courtland Park Stadium",
+        "location": "Catalan Key · 在主岛中央找体育场，扫描场馆正门外的牌子。",
+        "region": "Catalan Key",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091717"
+      },
+      {
+        "name": "Hoffman Observatory",
+        "location": "凯利县北部 · 沿县西部的土路找废弃天文台。",
+        "region": "凯利县北部",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091632"
+      },
+      {
+        "name": "Downtown Periscope",
+        "location": "Downtown · 从 Mariner’s Hwy 和 Catalan Blvd 路口的公园仰拍观景塔顶。",
+        "region": "Downtown",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091683"
+      },
+      {
+        "name": "IAA's Friends of Freedom",
+        "location": "Downtown · 市中心小公园里，找各国名称旁边的墙刻文字。",
+        "region": "Downtown",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091669"
+      },
+      {
+        "name": "Sahara Arena",
+        "location": "Downtown · 在东岸对准 Sahara Arena 外墙的大招牌。",
+        "region": "Downtown"
+      },
+      {
+        "name": "Dock Ring",
+        "location": "Downtown · 走上东侧码头，扫描水上的摩天轮。",
+        "region": "Downtown",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091654",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-city/scan-landmarks-11.webp",
+            "alt": "Dock Ring附近的游戏画面",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+            "credit": "PowerPyx"
+          }
+        ]
+      },
+      {
+        "name": "Sky Ride",
+        "location": "Emerald Springs · 沿 Emerald 河到游乐园，对准游乐设施的顶部。",
+        "region": "Emerald Springs",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091662"
+      },
+      {
+        "name": "Howe Dairy Farm's Big Udder",
+        "location": "Emerald Springs · 在 CR 62 附近找 Howe 农场，扫描黑白奶牛斑点筒仓。",
+        "region": "Emerald Springs",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091650"
+      },
+      {
+        "name": "Tucker's Citrus Farms Water Tower",
+        "location": "Emerald Springs · 到北边 Tucker’s Citrus 果园，站在水塔下仰拍。",
+        "region": "Emerald Springs",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091706"
+      },
+      {
+        "name": "Aqua Stadium",
+        "location": "Gloriana Key · 在岛南侧沿 Catalan 湾岸边找长条形建筑。",
+        "region": "Gloriana Key",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091636"
+      },
+      {
+        "name": "Pelican Valley Observation Tower",
+        "location": "Grassrivers · 上 Sweetbay Rd 附近的栈道，从高处对准东侧观景塔。",
+        "region": "Grassrivers",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091678"
+      },
+      {
+        "name": "Grayson Assembly",
+        "location": "Grayson · 进镇中心，扫描 Grayson Assembly 的正门。",
+        "region": "Grayson",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091648",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-city/scan-landmarks-17.webp",
+            "alt": "Grayson Assembly附近的游戏画面",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+            "credit": "PowerPyx"
+          }
+        ]
+      },
+      {
+        "name": "Badger R&D Tower",
+        "location": "Key Lento · 在岛中心偏西找水泥高塔，Sunset Dr 可看到塔身。",
+        "region": "Key Lento",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091637",
+        "guideUrl": "/gtavi-cn/guides/collectibles/key-lento-badger-tower.html",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/discoveries/collect-badger-map.jpg",
+            "alt": "街区地图上的灰色塔身，旁边是海岸与服装店",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-sm-69-sniper-location-504f"
+          },
+          {
+            "url": "/gtavi-cn/assets/discoveries/collect-badger-scan.jpg",
+            "alt": "从房车和广告牌之间看向 Badger 研发塔，右下角已出现扫描提示",
+            "credit": "GameSpot",
+            "sourceUrl": "https://www.gamespot.com/articles/all-waink-landmarks-in-gta-6/"
+          }
+        ]
+      },
+      {
+        "name": "St. Lucia Lighthouse",
+        "location": "Little Hardin Island · 到岛北面的灯塔，扫描塔脚的标牌。",
+        "region": "Little Hardin Island",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091671"
+      },
+      {
+        "name": "Unidentified Building",
+        "location": "Little Hardin Island · 在群岛最南端那座岛，找通往地下隧道的门。",
+        "region": "Little Hardin Island",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091641"
+      },
+      {
+        "name": "Farmer Scrumpy's Apple Orchard",
+        "location": "Manifest Canyon · 上山坡的苹果园，在园子中央找大谷仓。",
+        "region": "Manifest Canyon",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091635",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-city/scan-landmarks-21.webp",
+            "alt": "Farmer Scrumpy's Apple Orchard附近的游戏画面",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+            "credit": "PowerPyx"
+          }
+        ]
+      },
+      {
+        "name": "Outlaw's Cabin",
+        "location": "Moreau · 沿 Rockledge Rd 走入山区小街，找倾塌的房屋。",
+        "region": "Moreau",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091679"
+      },
+      {
+        "name": "Lawton Co. Paper Mill",
+        "location": "Moreau · 到西南面河边，扫描造纸厂遗址。",
+        "region": "Moreau",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091680",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-city/scan-landmarks-23.webp",
+            "alt": "Lawton Co. Paper Mill附近的游戏画面",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+            "credit": "PowerPyx"
+          }
+        ]
+      },
+      {
+        "name": "Vice City Sign",
+        "location": "Vice-Dale 县西部 · 在 Three Toe 湖与 VCIA 机场之间找 Vice City 大字招牌。",
+        "region": "Vice-Dale 县西部"
+      },
+      {
+        "name": "Kalaga Lookout",
+        "location": "卡拉加山国家公园 · 山上遗址里，查看岩檐下方有涂鸦的大石。",
+        "region": "卡拉加山国家公园",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091688",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-city/scan-landmarks-25.webp",
+            "alt": "Kalaga Lookout附近的游戏画面",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+            "credit": "PowerPyx"
+          }
+        ]
+      },
+      {
+        "name": "Grayson Cairns",
+        "location": "卡拉加山国家公园 · 四条小路围住的山头上，扫描堆起的石块。",
+        "region": "卡拉加山国家公园",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091701"
+      },
+      {
+        "name": "Tallaloko Amphitheater",
+        "location": "卡拉加山国家公园 · 公园东部露天剧场遗址，扫描中央带钟的建筑。",
+        "region": "卡拉加山国家公园",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091718"
+      },
+      {
+        "name": "Gellhorn Fun Fair",
+        "location": "Port Gellhorn · 南部废弃游乐场里，瞄准摩天轮的轮心。",
+        "region": "Port Gellhorn",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091630",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-city/scan-landmarks-28.webp",
+            "alt": "Gellhorn Fun Fair附近的游戏画面",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+            "credit": "PowerPyx"
+          }
+        ]
+      },
+      {
+        "name": "Riquezas Keys Radome",
+        "location": "Riquezas Keys · 在最南端岛的小基地外，扫描雷达圆顶。",
+        "region": "Riquezas Keys",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091687"
+      },
+      {
+        "name": "Fleeca Field",
+        "location": "Rockridge · 在街区西边的体育场正门，找场馆标牌。",
+        "region": "Rockridge"
+      },
+      {
+        "name": "Wild Hog Point Radar Base",
+        "location": "Wild Hog Point · 靠近机场，扫描雷达塔顶的圆罩。",
+        "region": "Wild Hog Point",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091715"
+      }
+    ]
+  },
+  {
+    "id": "scan-curiosities",
+    "title": "WAiNK 奇观",
+    "total": 35,
+    "unit": "处",
+    "description": "沿岸、洞穴和住宅区都有目标。找对地点后，将画面中心对准描述中的物件。",
+    "sourceUrl": "https://www.gta6.fr/guide/lieux-waink.html",
+    "sourceName": "GTA Network France",
+    "items": [
+      {
+        "name": "Abismo Key Carcass",
+        "location": "Abismo Key · 到岛的南岸，沿水边找搁浅的不明生物遗骸。",
+        "region": "Abismo Key",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091691"
+      },
+      {
+        "name": "Anti Sugar Residence",
+        "location": "Ambrosia · 到城西工地，扫描围在施工区中央的独栋房屋。",
+        "region": "Ambrosia",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091640"
+      },
+      {
+        "name": "Spaceship House",
+        "location": "Ambrosia · 城西 Maple Ln 与 Cedar St 路口，飞船在住宅屋顶上。",
+        "region": "Ambrosia",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091700"
+      },
+      {
+        "name": "Belville Topiary",
+        "location": "Belville · 往南到 Harmony Dr 的白色住宅，找庭院里的蛇形灌木。",
+        "region": "Belville",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091690"
+      },
+      {
+        "name": "Halloween House",
+        "location": "Capri · 在岛中央寻找布满万圣节装饰的住宅。",
+        "region": "Capri",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091665"
+      },
+      {
+        "name": "Mermaid Display",
+        "location": "Catalan Key · 从海洋馆码头一侧进仓库后室，扫描水族箱内的人鱼与人形海牛。",
+        "region": "Catalan Key",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091659"
+      },
+      {
+        "name": "Big Entrance",
+        "location": "Dalton Island · 到岛中央的 Big Entrance 雕塑下，读它的说明牌。",
+        "region": "Dalton Island",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091697",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-city/scan-curiosities-7.webp",
+            "alt": "Big Entrance附近的游戏画面",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+            "credit": "PowerPyx"
+          }
+        ]
+      },
+      {
+        "name": "Camp Moonflower",
+        "location": "Emerald Springs · 在 Emerald Springs Dr 往 Buckskin 沼泽方向，找营地标牌。",
+        "region": "Emerald Springs",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091647"
+      },
+      {
+        "name": "Selkie Hole",
+        "location": "Emerald Springs · 进入西面的 Selkie Hole，在洞内木栈桥上对准光柱。",
+        "region": "Emerald Springs",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091711"
+      },
+      {
+        "name": "Deserted Home",
+        "location": "Emerald Springs · 在镇西南沼泽边找被树叶盖住的废弃房屋。",
+        "region": "Emerald Springs",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091670"
+      },
+      {
+        "name": "Intriguing Substance",
+        "location": "拉莫克斯县东部 · 往南到下水道入口，查看楼梯下沿墙流出的绿色物质。",
+        "region": "拉莫克斯县东部",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091664"
+      },
+      {
+        "name": "Wreck of the Meerwunder",
+        "location": "Featherstone Islands · 到群岛中部的小岛，扫描侧翻的货轮。",
+        "region": "Featherstone Islands",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091638"
+      },
+      {
+        "name": "C0-B8 Debris",
+        "location": "Featherstone Islands · 在小岛中央找半埋的 C0-B8 火箭碎片。",
+        "region": "Featherstone Islands",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091695"
+      },
+      {
+        "name": "C0-B8 Fairing",
+        "location": "Featherstone Islands · 到东边大岛的西岸，扫描埋在沙里的 C0-B8 整流罩。",
+        "region": "Featherstone Islands",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091696"
+      },
+      {
+        "name": "Dino Golf",
+        "location": "Frogswater · 在南面的废弃迷你高尔夫球场找 Dino Adventure Golf 招牌。",
+        "region": "Frogswater",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091653"
+      },
+      {
+        "name": "Goose Key Carcass",
+        "location": "Goose Key · 在 Mile Zero 空军基地北岸寻找不明生物遗骸。",
+        "region": "Goose Key",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091693"
+      },
+      {
+        "name": "Pet Cemetery",
+        "location": "Grayson · 在镇南 SR-73 旁的小墓地里扫描墓碑。",
+        "region": "Grayson",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091684"
+      },
+      {
+        "name": "Vibrant Pond",
+        "location": "Gullet Marsh · 往南到群岛最下方的岛，扫描死鱼湖畔的警示牌。",
+        "region": "Gullet Marsh",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091704"
+      },
+      {
+        "name": "Christmas House",
+        "location": "Key Lento · 在岛中央的住宅区找满是圣诞装饰的房子。",
+        "region": "Key Lento",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091666"
+      },
+      {
+        "name": "Plunge Masters Deep Sea Chalet",
+        "location": "Key Lento · 在岛南的 Plunge-Masters 潜水中心，扫描外墙壁画。",
+        "region": "Key Lento",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091708"
+      },
+      {
+        "name": "Fossilized Prints",
+        "location": "Moreau · 到西南的桥下，检查谷底石头上的脚印。",
+        "region": "Moreau",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091652"
+      },
+      {
+        "name": "C0-B8 Engine",
+        "location": "Moreau · 去西部山区 MacAlister 金矿附近，找埋在土中的 C0-B8 引擎。",
+        "region": "Moreau",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091694"
+      },
+      {
+        "name": "Promotional Sand Vehicles",
+        "location": "Ocean Beach · 沿东侧海滩找用沙雕成的汽车。",
+        "region": "Ocean Beach",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091689"
+      },
+      {
+        "name": "Lovers Lookout",
+        "location": "卡拉加山国家公园 · 在公园西南的林地，沿崖边找木拱门。",
+        "region": "卡拉加山国家公园",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091673"
+      },
+      {
+        "name": "Imperial Spanish Ruins",
+        "location": "卡拉加山国家公园 · 到公园西部的废塔，进入塔底，朝上扫描塔顶。",
+        "region": "卡拉加山国家公园",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091660",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-city/scan-curiosities-25.webp",
+            "alt": "Imperial Spanish Ruins附近的游戏画面",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+            "credit": "PowerPyx"
+          }
+        ]
+      },
+      {
+        "name": "Beach Party Site",
+        "location": "Permit Keys · 在中央岛东侧码头附近的沙滩，找小木平台。",
+        "region": "Permit Keys",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091655"
+      },
+      {
+        "name": "Derelict Spy Vessel",
+        "location": "Permit Keys · 往东南小岛南岸寻找搁浅的小船。",
+        "region": "Permit Keys",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091642"
+      },
+      {
+        "name": "Fingerpost",
+        "location": "Permit Keys · 在中央大岛的中间扫描指路牌。",
+        "region": "Permit Keys",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091699"
+      },
+      {
+        "name": "Hovercraft Crash",
+        "location": "Sandbars · 从南岛北侧靠近 Leonida 湾，找损毁的气垫船。",
+        "region": "Sandbars",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091631"
+      },
+      {
+        "name": "Desert Island Piano",
+        "location": "Shoeless Keys · 最西侧的小岛中央有一架钢琴。",
+        "region": "Shoeless Keys",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091685"
+      },
+      {
+        "name": "Fairy Lane",
+        "location": "拉莫克斯县西南部 · 在西南林区的两座拱门之间找红色小屋，门朝外敞开。",
+        "region": "拉莫克斯县西南部",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091657"
+      },
+      {
+        "name": "Unidentified Animal Pen (UAP)",
+        "location": "Watson Bay · 在北面 Kingston Rd 的浅蓝色住宅后院，扫描飞碟形谷仓。",
+        "region": "Watson Bay",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091707"
+      },
+      {
+        "name": "Dead Sharks",
+        "location": "Wetman Bay · 沿狭长岛的海岸查看成群的鲨鱼遗骸。",
+        "region": "Wetman Bay",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091651"
+      },
+      {
+        "name": "NoFlusher Homestead",
+        "location": "Wetman Bay · 到 Y 字形的岛上，扫描农场的主楼。",
+        "region": "Wetman Bay",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091668"
+      },
+      {
+        "name": "Wetman Bay Carcass",
+        "location": "Wetman Bay · 在群岛中部一座岛的南岸，寻找不明生物遗骸。",
+        "region": "Wetman Bay",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091692"
+      }
+    ]
+  },
+  {
+    "id": "scan-sculptures",
+    "title": "WAiNK 雕塑",
+    "total": 23,
+    "unit": "处",
+    "description": "定位后打开手机的 WAiNK，对准作品，等待扫描提示。",
+    "sourceUrl": "https://www.gta6.fr/guide/lieux-waink.html",
+    "sourceName": "GTA Network France",
+    "items": [
+      {
+        "name": "Flam Gummies",
+        "location": "Bayside · 到 Panos Plaza 面水的一边，找漂浮在水面上的小熊。",
+        "region": "Bayside",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091686"
+      },
+      {
+        "name": "Catalan Blvd Garden",
+        "location": "Bayside · 在滨水公园里找手形雕塑，手指上停着一只鸟。",
+        "region": "Bayside",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091681"
+      },
+      {
+        "name": "The Grand Turkey of Capri",
+        "location": "Capri · 岛东滨水公园中央有一座火鸡雕像。",
+        "region": "Capri",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091709"
+      },
+      {
+        "name": "Triangler Sculpture",
+        "location": "Corsair Key · 离开南岸少许，在近海处扫描马林鱼雕塑。",
+        "region": "Corsair Key",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091674",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-city/scan-sculptures-4.webp",
+            "alt": "Triangler Sculpture附近的游戏画面",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
+            "credit": "PowerPyx"
+          }
+        ]
+      },
+      {
+        "name": "Gimme All Your Oil",
+        "location": "Decor District · 在街区南侧找巨型手枪雕塑，枪口朝地面的壁画。",
+        "region": "Decor District",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091714"
+      },
+      {
+        "name": "Leonida Snow",
+        "location": "Downtown · 在 Mariner’s Hwy 与 Catalan Blvd 路口的公园里扫描雕塑。",
+        "region": "Downtown",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091649"
+      },
+      {
+        "name": "Thrillbilly Mascot",
+        "location": "Frogswater · 走到 Thrillbilly 赛道西侧，找用轮胎叠成的人像。",
+        "region": "Frogswater",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091705"
+      },
+      {
+        "name": "Monument of Leonida",
+        "location": "Gellhorn · 在北部树林里的崖边找柱形纪念物。",
+        "region": "Gellhorn",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091675"
+      },
+      {
+        "name": "The Wonder Whale",
+        "location": "Key Lento · 从 Sunbelt Hwy 与 Lemon St 交界向南看，寻找巨鲸雕塑。",
+        "region": "Key Lento",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091716"
+      },
+      {
+        "name": "Fatal Incursion Plaque",
+        "location": "Key Lento · 来到岛南水边，在说明牌旁找一组雕像。",
+        "region": "Key Lento",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091672"
+      },
+      {
+        "name": "Monument of Leonidan Supremacy",
+        "location": "Manifest Canyon · 在 SR-73 西侧的马群雕塑间，找托举地球的独石。",
+        "region": "Manifest Canyon",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091713",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-city/scan-sculptures-11.webp",
+            "alt": "Monument of Leonidan Supremacy附近的游戏画面",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
+            "credit": "PowerPyx"
+          }
+        ]
+      },
+      {
+        "name": "Buckskin Swamp Totem",
+        "location": "Buckskin 沼泽 · 前往沼泽内的小岛，扫描介绍牌后方的图腾柱。",
+        "region": "Buckskin 沼泽",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091703"
+      },
+      {
+        "name": "Mother Rushwood",
+        "location": "Millport · 在东北侧船厂与 Tallaloko Lake Rd 路口找木雕。",
+        "region": "Millport",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091677"
+      },
+      {
+        "name": "Large Lure",
+        "location": "Ocean Beach · 南端公园里有一件巨大的钓鱼拟饵雕塑。",
+        "region": "Ocean Beach",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091634"
+      },
+      {
+        "name": "Junkyard T-Rex",
+        "location": "卡拉加山国家公园 · 在公园东北方 Sassafrass Rd 旁的小路上找车轮盖拼成的恐龙。",
+        "region": "卡拉加山国家公园",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091667"
+      },
+      {
+        "name": "Colossus",
+        "location": "Peacock Bay · 在 Marina Vista Cir 与 South Vice Ave 路口，找像岩石拔地而起的青铜雕塑。",
+        "region": "Peacock Bay",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091682"
+      },
+      {
+        "name": "Blanco Memorial",
+        "location": "Salton Memorial Island · 走到岛中心，扫描纪念碑。",
+        "region": "Salton Memorial Island",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091698"
+      },
+      {
+        "name": "Grassrivers Visitor Center Status",
+        "location": "Shoeless Keys · 在 Grassrivers 游客中心对面，扫描 Old Fort Rd 两条车道中间的动物像。",
+        "region": "Shoeless Keys",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091663"
+      },
+      {
+        "name": "Chariot to Valhalla",
+        "location": "拉莫克斯县西南部 · 沿 Rockledge Rd 找路边纪念地的雕塑。",
+        "region": "拉莫克斯县西南部",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091676"
+      },
+      {
+        "name": "Pixel Fountain",
+        "location": "Tequesta · 在 Catalan Blvd 与 South Vice Ave 路口扫描方块喷泉。",
+        "region": "Tequesta",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091661",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-city/scan-sculptures-20.webp",
+            "alt": "Pixel Fountain附近的游戏画面",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
+            "credit": "PowerPyx"
+          }
+        ]
+      },
+      {
+        "name": "Princess Robot Bubblegum Statue",
+        "location": "Washington Beach · 在东南侧 Y Hotel 停车场前，找三座并排的塑像。",
+        "region": "Washington Beach",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091702"
+      },
+      {
+        "name": "Vice Museum of Art Sculpture",
+        "location": "Washington Beach · 到南面的 Vice City 美术馆，找入口前的表情符号雕塑。",
+        "region": "Washington Beach",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091656",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-city/scan-sculptures-22.webp",
+            "alt": "Vice Museum of Art Sculpture附近的游戏画面",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
+            "credit": "PowerPyx"
+          }
+        ]
+      },
+      {
+        "name": "Neptune Rises",
+        "location": "Washington Beach · 在 Flamingo Pkwy 大桥下，扫描大型海神雕像。",
+        "region": "Washington Beach",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091645",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-city/scan-sculptures-23.webp",
+            "alt": "Neptune Rises附近的游戏画面",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
+            "credit": "PowerPyx"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scan-peewee",
+    "title": "PeeWee 公路广告牌",
+    "total": 4,
+    "unit": "处",
+    "description": "四块广告牌都在公路旁。沿路边找合适的停车点，步行对准招牌。",
+    "sourceUrl": "https://www.gta6.fr/guide/lieux-waink.html",
+    "sourceName": "GTA Network France",
+    "items": [
+      {
+        "name": "Vice-Dale 广告牌",
+        "location": "Balsero · 去街区西边的 US-10 匝道，抬头看横跨匝道的标牌。",
+        "region": "Balsero"
+      },
+      {
+        "name": "Mariana 广告牌",
+        "location": "马里亚纳县北部 · 沿 US-82 行至县北部与 Grassrivers 之间，查看中央分隔带。",
+        "region": "马里亚纳县北部"
+      },
+      {
+        "name": "Lummox 广告牌",
+        "location": "拉莫克斯县西南部 · 在靠近卡拉加山国家公园边界的 US-628 上方。",
+        "region": "拉莫克斯县西南部"
+      },
+      {
+        "name": "Leonard 广告牌",
+        "location": "Waning Sands · 往西北去铁路与 SR-27 之间寻找标牌。",
+        "region": "Waning Sands"
+      }
+    ]
+  },
+  {
+    "id": "scan-utility",
+    "title": "No Flusher 地面标记",
+    "total": null,
+    "unit": "处",
+    "description": "这些标记都在人行道上。GTA Network France 列出 15 处，PowerPyx 总表写有 23 处；现阶段保留两种统计口径。",
+    "sourceUrl": "https://www.gta6.fr/guide/lieux-waink.html",
+    "sourceName": "GTA Network France",
+    "items": [
+      {
+        "name": "地面标记 9",
+        "location": "Ocean Beach · 在 Koko Blvd 与 Admiral Cswy 路口，查看 Luxx Artemis Heights 门前人行道。",
+        "region": "Ocean Beach"
+      },
+      {
+        "name": "地面标记 10",
+        "location": "Ocean Beach · 到 Seaview Blvd 与 Shore Dr 路口，看 Hathaway Apartments 门前地面。",
+        "region": "Ocean Beach"
+      },
+      {
+        "name": "地面标记 11",
+        "location": "Ocean Beach · 沿 Grape St 到 Jollies 门前，扫描人行道。",
+        "region": "Ocean Beach"
+      },
+      {
+        "name": "地面标记 12",
+        "location": "Ocean Beach · 在 Cabega St 的 Tootsie Katz Shrimp House 店门口地面。",
+        "region": "Ocean Beach"
+      },
+      {
+        "name": "地面标记 15",
+        "location": "Ocean Beach · 沿 Huevo St 找 Bean Machine 咖啡馆，检查门前人行道。",
+        "region": "Ocean Beach"
+      },
+      {
+        "name": "地面标记 7",
+        "location": "Ocean Beach · 在南侧 Shore Dr 的 Positano Towers 大楼门口。",
+        "region": "Ocean Beach"
+      },
+      {
+        "name": "地面标记 2",
+        "location": "Ocean Beach · 在 Harborside Ave 尽头附近，Maritime Court Luxury Apartments 门前。",
+        "region": "Ocean Beach"
+      },
+      {
+        "name": "地面标记 3",
+        "location": "Ocean Beach · 走到 Portside Ln 绕过蓝白建筑的拐弯处，看路面标记。",
+        "region": "Ocean Beach"
+      },
+      {
+        "name": "地面标记 4",
+        "location": "Ocean Beach · 在 Shore Dr 与 Huevo St 的 Banana Hole 酒吧门前人行道。",
+        "region": "Ocean Beach",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-city/scan-utility-9.webp",
+            "alt": "地面标记 4附近的游戏画面",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/",
+            "credit": "PowerPyx"
+          }
+        ]
+      },
+      {
+        "name": "地面标记 5",
+        "location": "Ocean Beach · 沿 D St 走到 Atlantic Ave 路口，Fuji Kitchen 正门前。",
+        "region": "Ocean Beach"
+      },
+      {
+        "name": "地面标记 14",
+        "location": "Washington Beach · Northside Ave 附近的 Wash Haus 自助洗衣店门前。",
+        "region": "Washington Beach"
+      },
+      {
+        "name": "地面标记 13",
+        "location": "Washington Beach · 沿 Barlow St 向海岸走，在 Sea Scoop Cafe 门前找标记。",
+        "region": "Washington Beach"
+      },
+      {
+        "name": "地面标记 1",
+        "location": "Washington Beach · Shorebeach Rd 附近的小街上，High Tide Hotel 门前。",
+        "region": "Washington Beach"
+      },
+      {
+        "name": "地面标记 6",
+        "location": "Washington Beach · 在北面的 Mariposa Ave，米色和蓝绿色的楼房门前。",
+        "region": "Washington Beach"
+      },
+      {
+        "name": "地面标记 8",
+        "location": "Washington Beach · Oldby 岛 · 在 Oldby 岛 Oleander Blvd 与 SW 4th St 路口，Hotel Sapphire 门前。",
+        "region": "Washington Beach · Oldby 岛"
+      }
+    ]
+  },
+  {
+    "id": "ahol-mattresses",
+    "title": "AHOL 彩绘床垫",
+    "total": 10,
+    "unit": "件",
+    "description": "寻找画有 AHOL 图案的床垫。步行靠近并用手机 WAiNK 扫描，可在「进度 → 收藏 → AHOL Street Art」复核系列进度。编号沿用来源，方便对照。",
+    "sourceUrl": "https://www.gta6.fr/guide/art-de-rue-ahol.html",
+    "sourceName": "GTA Network France",
+    "items": [
+      {
+        "name": "Balsero · 床垫 433",
+        "region": "Balsero",
+        "location": "SW 6th Ave 南侧停车位对面，找红、米、黄三色外墙。"
+      },
+      {
+        "name": "Bayside · 床垫 168",
+        "region": "Bayside",
+        "location": "Catalan Blvd 与 NE 4th Ave 的在建停车场内，靠断开的混凝土墙。"
+      },
+      {
+        "name": "La Perle · 床垫 318",
+        "region": "La Perle",
+        "location": "从 Mirimar Dr 进 Imperial Plaza 公寓，检查垃圾房外墙。"
+      },
+      {
+        "name": "La Perle · 床垫 181",
+        "region": "La Perle",
+        "location": "NW 11th Pl 和 Del Rio Blvd 路口工地，红色大垃圾箱旁。"
+      },
+      {
+        "name": "Little Cuba · 床垫 292",
+        "region": "Little Cuba",
+        "location": "从 NW 5th St 进小巷，穿过栅门查看楼后。"
+      },
+      {
+        "name": "Ocean Beach · 床垫 74",
+        "region": "Ocean Beach",
+        "location": "沿 Fig St 绕到 Cirque de Cuisine 餐厅后巷。"
+      },
+      {
+        "name": "Ocean Beach · 床垫 62",
+        "region": "Ocean Beach",
+        "location": "Shore Ct 两栋楼间的小巷，沿矮墙寻找。"
+      },
+      {
+        "name": "Salton · 床垫 252",
+        "region": "Salton",
+        "location": "Expresso Cafe & Liquor 旁的车位尽头，靠 SR-25 桥。"
+      },
+      {
+        "name": "Southside · 床垫 133",
+        "region": "Southside",
+        "location": "SW 3rd Ave 的 Violet Villas 大门外，查垃圾桶围栏。"
+      },
+      {
+        "name": "Tequesta · 床垫 72",
+        "region": "Tequesta",
+        "location": "SW 4th St 西侧住宅，找通往二楼的室外楼梯。"
+      }
+    ]
+  },
+  {
+    "id": "ahol-tires",
+    "title": "AHOL 彩绘轮胎",
+    "total": 8,
+    "unit": "件",
+    "description": "寻找画有 AHOL 图案的轮胎。步行靠近并用手机 WAiNK 扫描，可在「进度 → 收藏 → AHOL Street Art」复核系列进度。编号沿用来源，方便对照。",
+    "sourceUrl": "https://www.gta6.fr/guide/art-de-rue-ahol.html",
+    "sourceName": "GTA Network France",
+    "items": [
+      {
+        "name": "Vice-Dale 县 · 轮胎 140",
+        "region": "Vice-Dale 县",
+        "location": "机场东侧，Bayside Dr 和 El Joven Blvd 路口的 Arrow 加油站旁空地。"
+      },
+      {
+        "name": "Crosstown · 轮胎 262",
+        "region": "Crosstown",
+        "location": "North Vice Ave 工地附近，停车场边缘的短柱上。"
+      },
+      {
+        "name": "Downtown · 轮胎 311",
+        "region": "Downtown",
+        "location": "沿 NW 4th Ct 走到 Mariner’s Hwy 匝道下，查水泥桥柱。"
+      },
+      {
+        "name": "La Perle · 轮胎 51",
+        "region": "La Perle",
+        "location": "NW 11th St 的 Jeff’s Discount Center 招牌下。"
+      },
+      {
+        "name": "La Perle · 轮胎 460",
+        "region": "La Perle",
+        "location": "NW 9th Ave 的 Auto Repair & Collision 修车厂侧面，紧靠大垃圾箱。"
+      },
+      {
+        "name": "Rockridge · 轮胎 186",
+        "region": "Rockridge",
+        "location": "NW 9th St 的 J&M Multi Services 后巷。"
+      },
+      {
+        "name": "Tequesta · 轮胎 44",
+        "region": "Tequesta",
+        "location": "Harbor Sound Dr 工地，两块水泥隔离墩的夹角。"
+      },
+      {
+        "name": "Vice Beach · 轮胎 188",
+        "region": "Vice Beach",
+        "location": "Portside Ln 和 Harborside Ave 的 Beach Rose 公寓停车场，走到两只垃圾箱之间。"
+      }
+    ]
+  },
+  {
+    "id": "ahol-wheels",
+    "title": "AHOL 彩绘轮圈",
+    "total": 9,
+    "unit": "件",
+    "description": "寻找画有 AHOL 图案的轮圈。步行靠近并用手机 WAiNK 扫描，可在「进度 → 收藏 → AHOL Street Art」复核系列进度。编号沿用来源，方便对照。",
+    "sourceUrl": "https://www.gta6.fr/guide/art-de-rue-ahol.html",
+    "sourceName": "GTA Network France",
+    "items": [
+      {
+        "name": "Crosstown · 轮圈 78",
+        "region": "Crosstown",
+        "location": "从 NE 5th Ave 变电站进后巷，靠 Going Spare Imports & Exports 的外墙。"
+      },
+      {
+        "name": "Crosstown · 轮圈 114",
+        "region": "Crosstown",
+        "location": "NW 2nd Ave 人行道，Pedro’s Paint & Body Shop 店外。"
+      },
+      {
+        "name": "Downtown · 轮圈 379",
+        "region": "Downtown",
+        "location": "NE 1st St 的 Clinkers Family Jewels 珠宝店后巷。"
+      },
+      {
+        "name": "La Perle · 轮圈 71",
+        "region": "La Perle",
+        "location": "Coral Ave 与 Del Rio Blvd 路口的 Xero 加油站墙边。"
+      },
+      {
+        "name": "La Perle · 轮圈 296",
+        "region": "La Perle",
+        "location": "Del Rio Blvd 上 Simon’s Tires 和 Victor’s Autocare 中间的小巷。"
+      },
+      {
+        "name": "Little Cuba · 轮圈 468",
+        "region": "Little Cuba",
+        "location": "Northbrook Dr 的修车厂与药店之间，找工地旁凹进去的墙面。"
+      },
+      {
+        "name": "Little Cuba · 轮圈 498",
+        "region": "Little Cuba",
+        "location": "Papaya Ln 的 Euroform Automotive 维修车库门旁。"
+      },
+      {
+        "name": "Rockridge · 轮圈 216",
+        "region": "Rockridge",
+        "location": "NW 8th St 的 VCA Motorsports 院内，轮圈靠在角落的柱子上。"
+      },
+      {
+        "name": "Rockridge · 轮圈 429",
+        "region": "Rockridge",
+        "location": "NW 10th Ave 附近，Cornerback 酒吧和 Xero 之间；看有涂鸦的 GAS 牌下方。"
+      }
+    ]
+  },
+  {
+    "id": "ahol-fridges",
+    "title": "AHOL 彩绘冰箱",
+    "total": 9,
+    "unit": "件",
+    "description": "寻找画有 AHOL 图案的冰箱。步行靠近并用手机 WAiNK 扫描，可在「进度 → 收藏 → AHOL Street Art」复核系列进度。编号沿用来源，方便对照。",
+    "sourceUrl": "https://www.gta6.fr/guide/art-de-rue-ahol.html",
+    "sourceName": "GTA Network France",
+    "items": [
+      {
+        "name": "Balsero · 冰箱 49",
+        "region": "Balsero",
+        "location": "NW 17th St 的 Logan’s Machine Shop 外墙，靠电线杆。"
+      },
+      {
+        "name": "Crosstown · 冰箱 442",
+        "region": "Crosstown",
+        "location": "NE 10th St 与 Mirimar Dr 路口，空地广告牌底下。"
+      },
+      {
+        "name": "Downtown · 冰箱 319",
+        "region": "Downtown",
+        "location": "NW 6th St 的 The Vault 夜店所在街道，沿人行道找通往车库门的楼梯。"
+      },
+      {
+        "name": "La Perle · 冰箱 136",
+        "region": "La Perle",
+        "location": "Del Rio Blvd 的 Tropical Thrift Store 侧面，通往后院的门旁。"
+      },
+      {
+        "name": "Ocean Beach · 冰箱 25",
+        "region": "Ocean Beach",
+        "location": "Atlantic Ave 的 Hoochie Mama’s 酒铺收货区，垃圾桶旁。"
+      },
+      {
+        "name": "Ocean Beach · 冰箱 207",
+        "region": "Ocean Beach",
+        "location": "Westbrook Dr 以西，两排住宅间的小巷中段，紧挨垃圾桶。"
+      },
+      {
+        "name": "Ocean Beach · 冰箱 53",
+        "region": "Ocean Beach",
+        "location": "Trinity Theater 和 Lickety Split 之间的巷子，查院内垃圾桶。"
+      },
+      {
+        "name": "Peacock Bay · 冰箱 199",
+        "region": "Peacock Bay",
+        "location": "South Vice Ave 附近的白色、桃色公寓前，查墙角。"
+      },
+      {
+        "name": "Peacock Bay · 冰箱 187",
+        "region": "Peacock Bay",
+        "location": "SW 7th St 附近，Cafe Peacock 和 Ariadne Apartments 后巷的电箱旁。"
+      }
+    ]
+  },
+  {
+    "id": "ahol-armchairs",
+    "title": "AHOL 彩绘扶手椅",
+    "total": 7,
+    "unit": "件",
+    "description": "寻找画有 AHOL 图案的扶手椅。步行靠近并用手机 WAiNK 扫描，可在「进度 → 收藏 → AHOL Street Art」复核系列进度。编号沿用来源，方便对照。",
+    "sourceUrl": "https://www.gta6.fr/guide/art-de-rue-ahol.html",
+    "sourceName": "GTA Network France",
+    "items": [
+      {
+        "name": "Bayside · 扶手椅 489",
+        "region": "Bayside",
+        "location": "Nelo Fino Dr 白绿公寓停车场角落，沿垃圾点旁的栅栏找。"
+      },
+      {
+        "name": "Bayside · 扶手椅 295",
+        "region": "Bayside",
+        "location": "Catalan Blvd 上 Cospace 楼的露台，垃圾桶旁。"
+      },
+      {
+        "name": "Little Cuba · 扶手椅 215",
+        "region": "Little Cuba",
+        "location": "NE 3rd Ave 和 NW 4th Ave 路口空地，树荫下。"
+      },
+      {
+        "name": "Ocean Beach · 扶手椅 251",
+        "region": "Ocean Beach",
+        "location": "D St 的粉白色公寓和 Blue Hamlet 之间，走到巷尾。"
+      },
+      {
+        "name": "Ocean Beach · 扶手椅 205",
+        "region": "Ocean Beach",
+        "location": "Harborside Ave 尽头，Maritime Court Luxury Apartments 旁的垃圾区。"
+      },
+      {
+        "name": "Ocean Beach · 扶手椅 11",
+        "region": "Ocean Beach",
+        "location": "Indigo St 的 New Shores Apartment Complex 后巷，停车场角落。"
+      },
+      {
+        "name": "Rockridge · 扶手椅 487",
+        "region": "Rockridge",
+        "location": "Santiago Ave 的 Venture Apartment 前，沿墙往左找。"
+      }
+    ]
+  },
+  {
+    "id": "ahol-tvs",
+    "title": "AHOL 彩绘电视机",
+    "total": 8,
+    "unit": "件",
+    "description": "寻找画有 AHOL 图案的电视机。步行靠近并用手机 WAiNK 扫描，可在「进度 → 收藏 → AHOL Street Art」复核系列进度。编号沿用来源，方便对照。",
+    "sourceUrl": "https://www.gta6.fr/guide/art-de-rue-ahol.html",
+    "sourceName": "GTA Network France",
+    "items": [
+      {
+        "name": "Bayside · 电视机 355",
+        "region": "Bayside",
+        "location": "Rialto Cswy 与 Mirimar Dr 路口，废楼外角。"
+      },
+      {
+        "name": "Decor District · 电视机 367",
+        "region": "Decor District",
+        "location": "Crockett Ter 的黑绿建筑入口，查门口雨棚下。"
+      },
+      {
+        "name": "La Perle · 电视机 317",
+        "region": "La Perle",
+        "location": "Del Rio Blvd 的 Best Priced Electrical Supplies 店前，旧电视机堆旁。"
+      },
+      {
+        "name": "Ocean Beach · 电视机 458",
+        "region": "Ocean Beach",
+        "location": "Thompson Ct 的 Hobbs Milford 楼后，巷内垃圾桶旁。"
+      },
+      {
+        "name": "Ocean Beach · 电视机 240",
+        "region": "Ocean Beach",
+        "location": "Barlow St 的 Prestige Firearms 与银行之间，在垃圾和电表房里。"
+      },
+      {
+        "name": "Tequesta · 电视机 422",
+        "region": "Tequesta",
+        "location": "SW 5th St 的 Pleonex 地产中介侧门，垃圾桶旁。"
+      },
+      {
+        "name": "Washington Beach · 电视机 170",
+        "region": "Washington Beach",
+        "location": "Portside Ln 的 Ring of Fire Chili House 与蓝楼之间的小巷。"
+      },
+      {
+        "name": "Washington Beach · 电视机 121",
+        "region": "Washington Beach",
+        "location": "Oleander Blvd 的 Caliber Watches & Jewelry 店后，杂物堆和设备房旁。"
+      }
+    ]
+  },
+  {
+    "id": "ahol-containers",
+    "title": "AHOL 彩绘容器",
+    "total": 15,
+    "unit": "件",
+    "description": "寻找画有 AHOL 图案的容器。步行靠近并用手机 WAiNK 扫描，可在「进度 → 收藏 → AHOL Street Art」复核系列进度。编号沿用来源，方便对照。",
+    "sourceUrl": "https://www.gta6.fr/guide/art-de-rue-ahol.html",
+    "sourceName": "GTA Network France",
+    "items": [
+      {
+        "name": "Bayside · 容器 73",
+        "region": "Bayside",
+        "location": "Mirimar Dr 绿色公寓楼梯下，靠近 Mirimar Dr - C 公交站。"
+      },
+      {
+        "name": "Decor District · 容器 410",
+        "region": "Decor District",
+        "location": "NE 20th St 的 Vice Decor District Optometrist 店前电箱上。"
+      },
+      {
+        "name": "Downtown · 容器 451",
+        "region": "Downtown",
+        "location": "North Vice Ave 的 Opulens 停车场，查写有 Opulens 的巷口。"
+      },
+      {
+        "name": "Downtown · 容器 453",
+        "region": "Downtown",
+        "location": "North Vice Ave 废弃的 Sloppy Seconds 商店门边。"
+      },
+      {
+        "name": "La Perle · 容器 97",
+        "region": "La Perle",
+        "location": "NE 区边缘的 NW 13th St，Grey Matter Ready-Mix 水泥厂旁有盖垃圾箱上。"
+      },
+      {
+        "name": "Little Cuba · 容器 415",
+        "region": "Little Cuba",
+        "location": "NW 3rd Ave 的 Casa del Sol 旁，带旗子白楼的雨棚长椅上。"
+      },
+      {
+        "name": "Ocean Beach · 容器 259",
+        "region": "Ocean Beach",
+        "location": "Palm Leaf Cafe 后巷，Grape St 至 Fig St 之间的车库门下。"
+      },
+      {
+        "name": "Ocean Beach · 容器 290",
+        "region": "Ocean Beach",
+        "location": "Vice-Dale Health Clinic 停车场的矮墙角，靠 Indigo St 后巷。"
+      },
+      {
+        "name": "Ocean Beach · 容器 313",
+        "region": "Ocean Beach",
+        "location": "Thompson Ct 的 Celosa Hair & Nail 店外，垃圾桶旁的电箱上。"
+      },
+      {
+        "name": "Ocean Beach · 容器 23",
+        "region": "Ocean Beach",
+        "location": "Shore Dr 的 Positano Towers 旁，沿着树篱看石墙上方。"
+      },
+      {
+        "name": "Stockyard · 容器 338",
+        "region": "Stockyard",
+        "location": "Coral Ave 的 Coral Ave - B 公交站角落。"
+      },
+      {
+        "name": "Tequesta · 容器 54",
+        "region": "Tequesta",
+        "location": "Peacock Bay 车站西北侧楼梯下，Barentine Dr 一侧电箱上。"
+      },
+      {
+        "name": "Washington Beach · 容器 211",
+        "region": "Washington Beach",
+        "location": "Basix 食品店背后、码头上方的过道，靠 SW 4th St 桥。"
+      },
+      {
+        "name": "Washington Beach · 容器 474",
+        "region": "Washington Beach",
+        "location": "Barlow St 靠海的一端，沙地上蓝色大垃圾桶旁。"
+      },
+      {
+        "name": "Washington Beach · 容器 241",
+        "region": "Washington Beach",
+        "location": "Oleander Blvd 的 Perfect Arch 与银行夹巷内，梯子旁。"
+      }
+    ]
+  },
+  {
+    "id": "ahol-cones",
+    "title": "AHOL 彩绘路锥",
+    "total": 13,
+    "unit": "件",
+    "description": "寻找画有 AHOL 图案的路锥。步行靠近并用手机 WAiNK 扫描，可在「进度 → 收藏 → AHOL Street Art」复核系列进度。编号沿用来源，方便对照。",
+    "sourceUrl": "https://www.gta6.fr/guide/art-de-rue-ahol.html",
+    "sourceName": "GTA Network France",
+    "items": [
+      {
+        "name": "Crosstown · 路锥 246",
+        "region": "Crosstown",
+        "location": "NE 14th St 与 NE 5th Ave 路口，Mastodon U.S.A. 厂墙外的电线杆下。"
+      },
+      {
+        "name": "Decor District · 路锥 435",
+        "region": "Decor District",
+        "location": "Catalan Blvd 的 Opulence Condominium 施工场地北入口。"
+      },
+      {
+        "name": "Downtown · 路锥 12",
+        "region": "Downtown",
+        "location": "NW 4th Ct 人行道，I-97 跨线桥柱脚下。"
+      },
+      {
+        "name": "Downtown · 路锥 200",
+        "region": "Downtown",
+        "location": "NE 5th St 和 NE 1st Ave 的高架铁路柱下。"
+      },
+      {
+        "name": "Downtown · 路锥 29",
+        "region": "Downtown",
+        "location": "South Vice Ave 附近，沿 bam1 大楼外侧环路找成堆的管材。"
+      },
+      {
+        "name": "Downtown · 路锥 492",
+        "region": "Downtown",
+        "location": "NW 4th St 工地边的人行道，靠未完工的墙。"
+      },
+      {
+        "name": "La Perle · 路锥 183",
+        "region": "La Perle",
+        "location": "NE 4th St 的 Grey Matter Ready-Mix 水泥厂外，沿砖墙找。"
+      },
+      {
+        "name": "Ocean Beach · 路锥 344",
+        "region": "Ocean Beach",
+        "location": "Thompson Ave 的 Climax Condominiums 工地，小施工区内。"
+      },
+      {
+        "name": "Ocean Beach · 路锥 162",
+        "region": "Ocean Beach",
+        "location": "Thompson Ct 的 Accum Tower 后入口。"
+      },
+      {
+        "name": "Rockridge · 路锥 399",
+        "region": "Rockridge",
+        "location": "NW 5th St 的 Bailey’s Bail Bonds 背后，查停车位角落。"
+      },
+      {
+        "name": "Salton · 路锥 163",
+        "region": "Salton",
+        "location": "SW 6th Ave 与小路的交会处，高架铁路柱脚下。"
+      },
+      {
+        "name": "Southside · 路锥 395",
+        "region": "Southside",
+        "location": "SW 10th Ave 和 SW 11th St 路口，工地铁网旁。"
+      },
+      {
+        "name": "Starfish Island · 路锥 293",
+        "region": "Starfish Island",
+        "location": "South Vice Ave 和 Harbor Sound Dr 路口，Ryder Construction 工地前路灯下。"
+      }
+    ]
+  },
+  {
+    "id": "ahol-buckets",
+    "title": "AHOL 彩绘桶",
+    "total": 11,
+    "unit": "件",
+    "description": "寻找画有 AHOL 图案的桶。步行靠近并用手机 WAiNK 扫描，可在「进度 → 收藏 → AHOL Street Art」复核系列进度。编号沿用来源，方便对照。",
+    "sourceUrl": "https://www.gta6.fr/guide/art-de-rue-ahol.html",
+    "sourceName": "GTA Network France",
+    "items": [
+      {
+        "name": "Decor District · 桶 212",
+        "region": "Decor District",
+        "location": "NE 19th St 正在装修的 Têtes à Claques 店前，垃圾箱上。"
+      },
+      {
+        "name": "La Perle · 桶 314",
+        "region": "La Perle",
+        "location": "Saltbank Rd 与 Del Rio Blvd 路口，废楼墙角的电箱上。"
+      },
+      {
+        "name": "Ocean Beach · 桶 195",
+        "region": "Ocean Beach",
+        "location": "Jasmina Blvd 的 Palus Developments 在建大楼，一层开口上沿。"
+      },
+      {
+        "name": "Ocean Beach · 桶 310",
+        "region": "Ocean Beach",
+        "location": "Grape St 的 Ava Addair 画廊后巷，楼房与楼梯之间。"
+      },
+      {
+        "name": "Ocean Beach · 桶 274",
+        "region": "Ocean Beach",
+        "location": "Atlantic Ct 的 Mart Nouveau 后巷，走上台阶查看边缘。"
+      },
+      {
+        "name": "Ocean Beach · 桶 271",
+        "region": "Ocean Beach",
+        "location": "Huevo St 的白绿色楼房门前，雨棚下配电盘旁。"
+      },
+      {
+        "name": "Peacock Bay · 桶 129",
+        "region": "Peacock Bay",
+        "location": "Peacock Bay Playhouse 后停车场入口路旁，靠设备房，近 SW 5th Ave。"
+      },
+      {
+        "name": "Salton · 桶 304",
+        "region": "Salton",
+        "location": "SW 7th Ave 黄色公寓前，矮墙旁的灌木下。"
+      },
+      {
+        "name": "Salton · 桶 171",
+        "region": "Salton",
+        "location": "SW 8th Ave 与 SW 4th St 路口，旧公寓门廊的折叠桌下。"
+      },
+      {
+        "name": "Tequesta · 桶 394",
+        "region": "Tequesta",
+        "location": "Bayside Dr 的 Xero 加油站前角，梯凳与另一只桶之间。"
+      },
+      {
+        "name": "Washington Beach · 桶 437",
+        "region": "Washington Beach",
+        "location": "Shorebeach Rd 的 Hoopla 工地旁，街边绿色垃圾箱下方。"
+      }
+    ]
+  },
+  {
+    "id": "ahol-pallets",
+    "title": "AHOL 彩绘托盘",
+    "total": 13,
+    "unit": "件",
+    "description": "寻找画有 AHOL 图案的托盘。步行靠近并用手机 WAiNK 扫描，可在「进度 → 收藏 → AHOL Street Art」复核系列进度。编号沿用来源，方便对照。",
+    "sourceUrl": "https://www.gta6.fr/guide/art-de-rue-ahol.html",
+    "sourceName": "GTA Network France",
+    "items": [
+      {
+        "name": "Crosstown · 托盘 346",
+        "region": "Crosstown",
+        "location": "NE 1st Ave 附近的 El Gran Salón 店外，垃圾桶旁。"
+      },
+      {
+        "name": "Downtown · 托盘 307",
+        "region": "Downtown",
+        "location": "Catalan Blvd 接 Mariner’s Hwy 匝道处，MVP Park 坡道旁地块的墙边。"
+      },
+      {
+        "name": "Downtown · 托盘 353",
+        "region": "Downtown",
+        "location": "South Vice Ave 的 Golden Palms Suites 入口小巷。"
+      },
+      {
+        "name": "Ocean Beach · 托盘 328",
+        "region": "Ocean Beach",
+        "location": "Barlow St 尽头，Aruna Apartments 旁蓝色集装箱边。"
+      },
+      {
+        "name": "Ocean Beach · 托盘 434",
+        "region": "Ocean Beach",
+        "location": "海滨公园通道旁一排车库门，从左数第二扇。"
+      },
+      {
+        "name": "Ocean Beach · 托盘 134",
+        "region": "Ocean Beach",
+        "location": "Shore Ct 的 Dominion Hotel 西墙，杆子下方。"
+      },
+      {
+        "name": "Ocean Beach · 托盘 253",
+        "region": "Ocean Beach",
+        "location": "Huevo St 粉色楼房背后，Cruda y Asi 顾客停车场边。"
+      },
+      {
+        "name": "Ocean Beach · 托盘 234",
+        "region": "Ocean Beach",
+        "location": "沿 Hummingbird Park 棒球场土路走，找蓝色集装箱。"
+      },
+      {
+        "name": "Ocean Beach · 托盘 113",
+        "region": "Ocean Beach",
+        "location": "Harborside Ave 与 Indigo St 路口，废弃 247 便利店外墙。"
+      },
+      {
+        "name": "Peacock Bay · 托盘 432",
+        "region": "Peacock Bay",
+        "location": "SW 5th Ave 的 Leonida National Bank 外墙，梯子下，近 Totemica。"
+      },
+      {
+        "name": "Salton · 托盘 108",
+        "region": "Salton",
+        "location": "Westbrook Dr 上 Lusting Sensations 与 Waterway Coastal Supply 入口之间的栅栏。"
+      },
+      {
+        "name": "Southside · 托盘 50",
+        "region": "Southside",
+        "location": "SW 3rd Ave 与 SW 11th Way 路口，Morale’s 商场北侧的 Cafeteria Sofia 外墙。"
+      },
+      {
+        "name": "Southside · 托盘 154",
+        "region": "Southside",
+        "location": "SW 9th Ave 与 El Joven Blvd 路口，RON 加油站北墙。"
+      }
+    ]
+  },
+  {
+    "id": "ahol-chairs",
+    "title": "AHOL 彩绘椅子",
+    "total": 9,
+    "unit": "件",
+    "description": "寻找画有 AHOL 图案的椅子。步行靠近并用手机 WAiNK 扫描，可在「进度 → 收藏 → AHOL Street Art」复核系列进度。编号沿用来源，方便对照。",
+    "sourceUrl": "https://www.gta6.fr/guide/art-de-rue-ahol.html",
+    "sourceName": "GTA Network France",
+    "items": [
+      {
+        "name": "Crosstown · 椅子 436",
+        "region": "Crosstown",
+        "location": "NE 4th Ave 米红双色公寓背面，沙发旁。"
+      },
+      {
+        "name": "Decor District · 椅子 337",
+        "region": "Decor District",
+        "location": "NE 17th St 的 Pizzazz 大楼，靠侧门。"
+      },
+      {
+        "name": "Downtown · 椅子 169",
+        "region": "Downtown",
+        "location": "NW 6th St 的 The Vault 后出口，楼梯顶端栏杆旁。"
+      },
+      {
+        "name": "Downtown · 椅子 135",
+        "region": "Downtown",
+        "location": "East Royale St 的 New Quay Plaza 和 Petra Apartments 夹巷，门旁。"
+      },
+      {
+        "name": "La Perle · 椅子 98",
+        "region": "La Perle",
+        "location": "NW 11th St 小商场的侧面铁门。"
+      },
+      {
+        "name": "Ocean Beach · 椅子 145",
+        "region": "Ocean Beach",
+        "location": "Shorefront Ave 的 Josefina’s 与 Dream Shoes 之间，穿楼通道靠美容店的墙。"
+      },
+      {
+        "name": "Peacock Bay · 椅子 370",
+        "region": "Peacock Bay",
+        "location": "SW 3rd Ave 附近临水的 Banquet Bay Marina，走上侧门前的小楼梯。"
+      },
+      {
+        "name": "Tequesta · 椅子 286",
+        "region": "Tequesta",
+        "location": "Bayside Dr 人行道，Mine Sweeper 的外墙。"
+      },
+      {
+        "name": "Washington Beach · 椅子 99",
+        "region": "Washington Beach",
+        "location": "Oldby 岛 SW 4th St 的 Fast Eddie’s Pizza 旁，绿色楼梯底下。"
+      }
+    ]
+  },
+  {
+    "id": "1010-murals",
+    "title": "1010 壁画",
+    "total": 5,
+    "unit": "幅",
+    "description": "五幅壁画有各自的名称和拍摄位置。沿地图找点位，再通过手机的拍照挑战核对完成记录。",
+    "sourceUrl": "https://www.gtasixmap.com/guides/murals",
+    "sourceName": "GTA 6 Map",
+    "items": [
+      {
+        "name": "Extraction Service",
+        "region": "Shoreline",
+        "location": "Shoreline · 对照本条地图标记前往楼宇，在手机 Snapmatic 的 1010 挑战里查看取景提示，找到指定视角并拍摄。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091858"
+      },
+      {
+        "name": "You Signed the Terms & Conditions",
+        "region": "Shoreline",
+        "location": "Shoreline · 对照本条地图标记前往楼宇，在手机 Snapmatic 的 1010 挑战里查看取景提示，找到指定视角并拍摄。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091861"
+      },
+      {
+        "name": "Loophole Architecture",
+        "region": "Little Cuba",
+        "location": "Little Cuba · 对照本条地图标记前往楼宇，在手机 Snapmatic 的 1010 挑战里查看取景提示，找到指定视角并拍摄。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091857"
+      },
+      {
+        "name": "Compliance Theater",
+        "region": "Tequesta Retreat",
+        "location": "Tequesta Retreat · 对照本条地图标记前往楼宇，在手机 Snapmatic 的 1010 挑战里查看取景提示，找到指定视角并拍摄。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091859"
+      },
+      {
+        "name": "Privatized Pains Socialized Gains",
+        "region": "Washington Beach",
+        "location": "Washington Beach · 对照本条地图标记前往楼宇，在手机 Snapmatic 的 1010 挑战里查看取景提示，找到指定视角并拍摄。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091860"
+      }
+    ]
+  },
+  {
+    "id": "wyman-wrecks",
+    "title": "怀曼修复车残骸（终极版）",
+    "total": 15,
+    "unit": "处",
+    "description": "第二章完成 Thrillbillies 后留意怀曼的信息。手机扫描四种车的十五处残骸，修复流程结束后才会开启第五辆 Born Free Deviant。",
+    "sourceUrl": "https://www.gta6.fr/guide/voitures-de-wyman.html",
+    "sourceName": "GTA Network France",
+    "items": [
+      {
+        "name": "67 Transgressor · 残骸 1",
+        "region": "Port Gellhorn",
+        "location": "Port Gellhorn · US-9 的 McCarthy’s 果蔬店后方房车营地，树荫里的混凝土平台。"
+      },
+      {
+        "name": "67 Transgressor · 残骸 2",
+        "region": "Port Gellhorn",
+        "location": "Port Gellhorn · 沿 Gellhorn Ave 经网球场，找院里有向日葵的蓝房，车在皮卡后方的敞棚。"
+      },
+      {
+        "name": "67 Transgressor · 残骸 3",
+        "region": "Port Gellhorn",
+        "location": "Port Gellhorn · 沿 Dirt Merchants 单车店旁土路到底，绕到停有房车的小楼背面围栏。"
+      },
+      {
+        "name": "70 Riata · 残骸 1",
+        "region": "Key Lento",
+        "location": "Key Lento · Sunbelt Hwy 警局后方扣车场对面，在海边民宅车道，喷射艇拖车旁。"
+      },
+      {
+        "name": "70 Riata · 残骸 2",
+        "region": "Southwind",
+        "location": "Southwind · 从主路 Xero 站转向海岸，沿路走到尽头，查看住宅车棚。"
+      },
+      {
+        "name": "70 Riata · 残骸 3",
+        "region": "Shoeless Keys",
+        "location": "Shoeless Keys · 在 Old Fort Rd 找废加油站，绕到后方遮棚。"
+      },
+      {
+        "name": "64 Mamba GT · 残骸 1",
+        "region": "Leonida 州立监狱北",
+        "location": "Leonida 州立监狱北 · 从 Gruppe Sechs 路口转上山，打开山顶住宅的独立车库。"
+      },
+      {
+        "name": "64 Mamba GT · 残骸 2",
+        "region": "Ambrosia",
+        "location": "Ambrosia · Tiny Frank 彩虹广告下的 Xero 站对面，商店排后巷，绿色房车旁的小车库。"
+      },
+      {
+        "name": "64 Mamba GT · 残骸 3",
+        "region": "Thrillbilly Mud Club",
+        "location": "Thrillbilly Mud Club · 进大门后连续左转，在土赛道左手池塘中。"
+      },
+      {
+        "name": "64 Mamba GT · 残骸 4",
+        "region": "Moreau",
+        "location": "Moreau · 靠 Bonanza 边界的旧断桥，残骸在桥下沼泽水中。"
+      },
+      {
+        "name": "Reynolds Kit Car · 残骸 1",
+        "region": "Salton",
+        "location": "Salton · 7th Avenue Garage 北面，绿色停车楼西边的 Willie’s Service Center，进侧门查看。"
+      },
+      {
+        "name": "Reynolds Kit Car · 残骸 2",
+        "region": "Casanova Island",
+        "location": "Casanova Island · 走北岸公路，在空地左侧的建筑推开车道门。"
+      },
+      {
+        "name": "Reynolds Kit Car · 残骸 3",
+        "region": "Wild Hog Point",
+        "location": "Wild Hog Point · 从跑道尽头沿沙路往海滩，目标在单独摆放的橙色货柜里。"
+      },
+      {
+        "name": "Reynolds Kit Car · 残骸 4",
+        "region": "Watson Bay",
+        "location": "Watson Bay · 从 Seabell Ave 的海滨汽车旅馆过街，绕到 Donnie’s Auto Repair 背后。"
+      },
+      {
+        "name": "Reynolds Kit Car · 残骸 5",
+        "region": "Capri",
+        "location": "Capri · 往西北角走，找工地对面门口有两个倒伏路锥的别墅，沿车道进木边框车库。"
+      }
+    ]
+  }
+]

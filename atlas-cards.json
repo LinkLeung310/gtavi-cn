@@ -1,0 +1,3413 @@
+[
+  {
+    "id": "cards-vice-city-flamingos",
+    "title": "罪城火烈鸟 · Vice City Flamingos",
+    "total": 24,
+    "unit": "张",
+    "description": "本组收录棒球球员卡。按区域和现场标志查找，卡名保留英文，方便对照游戏的收藏菜单。",
+    "sourceName": "GTA6.fr 地区图鉴",
+    "sourceUrl": "https://www.gta6.fr/guide/cartes-a-collectionner.html#vice-city-flamingos",
+    "items": [
+      {
+        "name": "Angel Cienfuegos（浅蓝）",
+        "location": "Buckskin Swamp · Omega Pkwy 的 Xero 加油站里，卡放在员工休息室的微波炉上。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-flamingos-angel-cienfuegos-light-blue"
+      },
+      {
+        "name": "Angel Cienfuegos（粉）",
+        "location": "Abismo Key · 南岸海滩的公厕后沿有一圈木栅栏，沿围栏找立柱上的卡。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-flamingos-angel-cienfuegos-pink"
+      },
+      {
+        "name": "Angel Cienfuegos（银）",
+        "location": "Belville · Grace Ave 上找门前有 Cellerica 旗的白房子，进车库查看小文件柜。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-flamingos-angel-cienfuegos-silver"
+      },
+      {
+        "name": "Bill Norton",
+        "location": "Southside · SW 3rd Ave 的 E-Z Kwik 楼上有阳台，走到尽头检查拱门边缘。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-flamingos-bill-norton-standard"
+      },
+      {
+        "name": "Charlie Spears",
+        "location": "Little Cuba · 进 Northbrook Dr 上的蓝房子，看厨房冰箱门。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-flamingos-charlie-spears-standard"
+      },
+      {
+        "name": "Elias Delgado（浅蓝）",
+        "location": "Emerald Springs · 过 Emerald 河上的桥，查看桥头小屋的栏杆。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-flamingos-elias-delgado-light-blue"
+      },
+      {
+        "name": "Elias Delgado（粉）",
+        "location": "Ocean Beach · Spirea Ln 住宅区深处找黄色公寓；雨棚下沙发旁的地面有卡。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-flamingos-elias-delgado-pink"
+      },
+      {
+        "name": "Elias Delgado（银）",
+        "location": "Watson Bay · Beaumont Ave 的 JDs Fabrication 仓库旁，检查独立车库工作台的下层。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-flamingos-elias-delgado-silver"
+      },
+      {
+        "name": "Harold Toye（浅蓝）",
+        "location": "Peacock Bay · SW 8th St 的 Open Door Immigration Services 后面，卡在折叠椅下。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-flamingos-harold-toye-light-blue"
+      },
+      {
+        "name": "Harold Toye（粉）",
+        "location": "Waning Sands · Flamingo Pkwy 东南找粉色大宅，进独立车库检查最里侧的墙架。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-flamingos-harold-toye-pink"
+      },
+      {
+        "name": "Harold Toye（银）",
+        "location": "Grayson · SR-45 路边的木屋前，认准旗子与摇椅，卡在椅旁地上。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-flamingos-harold-toye-silver"
+      },
+      {
+        "name": "Jude Flores",
+        "location": "Key Lento · 沿 Sunset Dr 进 Bugners Getaways，找底层 13 号公寓的小露台。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-flamingos-jude-flores-standard"
+      },
+      {
+        "name": "Julian Cruz（铜）",
+        "location": "Port Gellhorn · Gellhorn Ave 西段附近有红白拖车屋，卡在屋内书架顶部。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-flamingos-julian-cruz-bronze"
+      },
+      {
+        "name": "Julian Cruz（金）",
+        "location": "Little Cuba · 从 Northbrook Dr 进 Spire Theater，到后侧办公室找公告板角落。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-flamingos-julian-cruz-gold",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-vice-city-flamingos-julian-cruz-gold.webp",
+            "alt": "Julian Cruz 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Julian Cruz（银）",
+        "location": "Watson Bay · Sweetbay Rd 南段商铺大楼的背面，找顶层靠左的阳台。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-flamingos-julian-cruz-silver"
+      },
+      {
+        "name": "Julian Hall",
+        "location": "Balsero · Omega Pkwy 西边的 RON 加油站，进员工休息室看微波炉顶。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-flamingos-julian-hall-standard"
+      },
+      {
+        "name": "Mateo Caballero（铜）",
+        "location": "Frogswater · Dino Golf Challenge 旁的棒球打击练习区，进 2 号笼找角落。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-flamingos-mateo-caballero-bronze"
+      },
+      {
+        "name": "Mateo Caballero（金）",
+        "location": "Watson Bay · 爬上市中心水塔，在塔顶的大鸟巢里找。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-flamingos-mateo-caballero-gold"
+      },
+      {
+        "name": "Mateo Caballero（银）",
+        "location": "La Perle · NW 11th Pl 有一户绿白相间的房子，查看卧室窗台。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-flamingos-mateo-caballero-silver",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-vice-city-flamingos-mateo-caballero-silver.webp",
+            "alt": "Mateo Caballero 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Sammy Woodsworth",
+        "location": "Port Gellhorn · Glenwood Ave 的白房子有独立车库，找角落柜子的底层。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-flamingos-sammy-woodsworth-standard"
+      },
+      {
+        "name": "Thunder Lee",
+        "location": "Belville · Grace Ave 和 Harmony Dr 街角是棒球场，找球员席的长椅末端。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-flamingos-thunder-lee-standard"
+      },
+      {
+        "name": "Ulysses Whitlock（铜）",
+        "location": "Capri · Beacon Cir 的 Nola 与 Oscar’s Seafood 中间有一间储物室，卡别在公告板侧边。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-flamingos-ulysses-whitlock-bronze"
+      },
+      {
+        "name": "Ulysses Whitlock（金）",
+        "location": "Ambrosia · 在 Crystal 棒球场西边的小围栏内，爬无线电天线到顶。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-flamingos-ulysses-whitlock-gold"
+      },
+      {
+        "name": "Ulysses Whitlock（银）",
+        "location": "Tequesta · 乘 Penny Haus 电梯到楼顶，再沿旋梯上去，查看椅子下方。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-flamingos-ulysses-whitlock-silver",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-vice-city-flamingos-ulysses-whitlock-silver.webp",
+            "alt": "Ulysses Whitlock 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cards-vice-city-narcos",
+    "title": "罪城 Narcos · Vice City Narcos",
+    "total": 24,
+    "unit": "张",
+    "description": "本组收录篮球球员卡。按区域和现场标志查找，卡名保留英文，方便对照游戏的收藏菜单。",
+    "sourceName": "GTA6.fr 地区图鉴",
+    "sourceUrl": "https://www.gta6.fr/guide/cartes-a-collectionner.html#vice-city-narcos",
+    "items": [
+      {
+        "name": "Andre Stevenson",
+        "location": "Waning Sands · 露天购物区的 Baller World 店前，查看人形模特下方。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-narcos-andre-stevenson-standard"
+      },
+      {
+        "name": "Antoine Bello",
+        "location": "Salton · I-97 桥下的两片篮球场之间，检查靠长椅的背包旁。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-narcos-antoine-bello-standard"
+      },
+      {
+        "name": "Beck R. Heffer（橙）",
+        "location": "Port Gellhorn · 沿 I-404 到 Powell’s Construction & Lumber Supply，办公室屏幕后有公告板。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-narcos-beck-r-heffer-orange"
+      },
+      {
+        "name": "Beck R. Heffer（银）",
+        "location": "Hamlet · 在 Palmetto Ave 与 Cicada Ave 街角找 Te Invito，卡在入口塔楼的拱门边。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-narcos-beck-r-heffer-silver"
+      },
+      {
+        "name": "Beck R. Heffer（蓝绿）",
+        "location": "Downtown · Courthouse 车站西侧长椅的尽头。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-narcos-beck-r-heffer-teal"
+      },
+      {
+        "name": "Branko Roncevic",
+        "location": "La Perle · NW 9th Ave 公交站对面的红房子，卡在门廊的横栏上。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-narcos-branko-roncevic-standard"
+      },
+      {
+        "name": "Bryson Powers",
+        "location": "Washington Beach · 去南面海滩的救生屋，卡夹在窗沿上的杂志里。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-narcos-bryson-powers-standard"
+      },
+      {
+        "name": "Carl Kasey",
+        "location": "Key Lento · Key Lento Public Park 靠东岸，检查长椅和篮球场之间。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-narcos-carl-kasey-standard"
+      },
+      {
+        "name": "Christoph Schulz",
+        "location": "Downtown · 进 Sahara Arena 内的 Eris 店，由试衣间柜台去员工室，找柜子的中层。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-narcos-christoph-schulz-standard"
+      },
+      {
+        "name": "Dylan Ezequiel Mack Jr.（铜）",
+        "location": "Downtown · 到 Sahara Arena 中央，查看大型篮球架雕塑的底座。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-narcos-dylan-ezequiel-mack-jr-bronze"
+      },
+      {
+        "name": "Dylan Ezequiel Mack Jr.（金）",
+        "location": "Washington Beach · 到 Amphitrite 大楼最高的屋顶，在配电箱边的书里找。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-narcos-dylan-ezequiel-mack-jr-gold"
+      },
+      {
+        "name": "Dylan Ezequiel Mack Jr.（银）",
+        "location": "Capri · Azalea St 东南段找罩着除虫帆布的房子，查看电视柜。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-narcos-dylan-ezequiel-mack-jr-silver"
+      },
+      {
+        "name": "Kyle Lewicki（橙）",
+        "location": "Capri · West Mariana Ave 附近，找 This Grace 与 Antheia 之间最里侧的桌子。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-narcos-kyle-lewicki-orange"
+      },
+      {
+        "name": "Kyle Lewicki（银）",
+        "location": "Port Gellhorn · Washburn Ave 附近的篮球场，爬上最南侧看台，查看顶排。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-narcos-kyle-lewicki-silver"
+      },
+      {
+        "name": "Kyle Lewicki（蓝绿）",
+        "location": "Bayside · 到海边 Dynamix Fitness，找淋浴区入口旁的紫色软垫长椅。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-narcos-kyle-lewicki-teal",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-vice-city-narcos-kyle-lewicki-teal.webp",
+            "alt": "Kyle Lewicki 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-vice-city-narcos-collectible-card-set-locations/"
+          }
+        ],
+        "note": "不同图鉴尚未统一这张卡的颜色标注。"
+      },
+      {
+        "name": "Leroy Rook（铜）",
+        "location": "Watson Bay · Royal Bay Marina 河边建筑楼上有办公室，打开里面的保险柜。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-narcos-leroy-rook-bronze"
+      },
+      {
+        "name": "Leroy Rook（金）",
+        "location": "Belville · Harmony Dr 南段的奶油色大宅，卧室壁橱里的保险柜藏着卡。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-narcos-leroy-rook-gold"
+      },
+      {
+        "name": "Leroy Rook（银）",
+        "location": "Vice-Dale 县南部 · 到 Calderone Ave 附近的 Apollo Aggregates 仓库，开文件柜上的保险柜。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-narcos-leroy-rook-silver"
+      },
+      {
+        "name": "Nicky McVee（铜）",
+        "location": "Peacock Bay · SW 9th St 的 The Ortega Rooms 酒店后侧屋顶，检查折叠椅下方。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-narcos-nicky-mcvee-bronze"
+      },
+      {
+        "name": "Nicky McVee（金）",
+        "location": "Ocean Beach · Harborside Ave 的 Beach Rose 公寓楼顶，找中间篮筐下的红运动包旁。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-narcos-nicky-mcvee-gold"
+      },
+      {
+        "name": "Nicky McVee（银）",
+        "location": "Watson Bay · Seabell Ave 有一幢蓝色住宅，卡贴在厨房冰箱侧面。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-narcos-nicky-mcvee-silver"
+      },
+      {
+        "name": "Otis Adams（橙）",
+        "location": "Washington Beach · Washington Island 东南的 Bonita Ct，找粉色大楼楼上阳台的栏杆。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-narcos-otis-adams-orange"
+      },
+      {
+        "name": "Otis Adams（银）",
+        "location": "Downtown · CBA Independent 工地位于 NE 1st St 和 SW 1st St 交界，找后屋 13 号柜。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-narcos-otis-adams-silver"
+      },
+      {
+        "name": "Otis Adams（蓝绿）",
+        "location": "VCIA · 到机场中央航站楼，沿墙找黑色椅子。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-narcos-otis-adams-teal"
+      }
+    ]
+  },
+  {
+    "id": "cards-vice-city-manatees",
+    "title": "罪城海牛 · Vice City Manatees",
+    "total": 24,
+    "unit": "张",
+    "description": "本组收录美式足球球员卡。按区域和现场标志查找，卡名保留英文，方便对照游戏的收藏菜单。",
+    "sourceName": "GTA6.fr 地区图鉴",
+    "sourceUrl": "https://www.gta6.fr/guide/cartes-a-collectionner.html#vice-city-manatees",
+    "items": [
+      {
+        "name": "Ali Zeidan",
+        "location": "La Perle · NW 12th St 黄色住宅的客厅里，查看日历旁的墙。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-manatees-ali-zeidan-standard"
+      },
+      {
+        "name": "Anthony Ross（灰粉）",
+        "location": "Vespucci Island · Neptune Cir 西侧水岸的奶油色别墅有粉色车库，找车库柜台。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-manatees-anthony-ross-dusty-rose"
+      },
+      {
+        "name": "Anthony Ross（绿）",
+        "location": "Pelican Valley · 西侧沼泽哨所的厕具旁放着杂志，卡夹在里面。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-manatees-anthony-ross-green"
+      },
+      {
+        "name": "Anthony Ross（银）",
+        "location": "Crosstown · 在 NE 10th St 的 New Avalon Apartments 找门口有洗衣篮的住户，卡在冰箱侧面。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-manatees-anthony-ross-silver"
+      },
+      {
+        "name": "Delord Nathan Alford",
+        "location": "Belville · SR-27 西北的 Wash House 从屋顶破口进入，去储藏室找货架角落。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-manatees-delord-nathan-alford-standard",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-vice-city-manatees-delord-nathan-alford-standard.webp",
+            "alt": "Delord Nathan Alford 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Dominic Brizzolato（铜）",
+        "location": "Ocean Beach · Indigo St 与 Atlantic Ave 转角的 24/7 店，后屋保险柜里有卡。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-manatees-dominic-brizzolato-bronze"
+      },
+      {
+        "name": "Dominic Brizzolato（金）",
+        "location": "Catalan Key · 前往 Vice City Oceanarium 的活体展区，在鲨鱼嘴造型墙上海龟牌的下方找。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-manatees-dominic-brizzolato-gold"
+      },
+      {
+        "name": "Dominic Brizzolato（银）",
+        "location": "马里亚纳县北部 · Nehrling 河畔的工地板房内，顺走廊到尽头找办公桌。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-manatees-dominic-brizzolato-silver"
+      },
+      {
+        "name": "Georgie Macklerath（铜）",
+        "location": "Corsair Key · 东北海湾中央的栈桥房屋，上层露台的两把躺椅之间。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-manatees-georgie-macklerath-bronze"
+      },
+      {
+        "name": "Georgie Macklerath（金）",
+        "location": "Ambrosia · 镇西的浅蓝住宅配有独立车库，找墙上的木板。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-manatees-georgie-macklerath-gold"
+      },
+      {
+        "name": "Georgie Macklerath（银）",
+        "location": "Key Lento · Surfside Dr 东侧的黄色水岸住宅，检查厨房冰箱侧面。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-manatees-georgie-macklerath-silver"
+      },
+      {
+        "name": "Gouwan Marcus",
+        "location": "Capri · 在 Capri City Jackals 球场边上大水罐，卡在顶部靠边的栏杆下。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-manatees-gouwan-marcus-standard"
+      },
+      {
+        "name": "Jacob Schneeman",
+        "location": "Rockridge · 登上 Fleeca Field 旁的停车楼屋顶，绕到西南角看栏杆。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-manatees-jacob-schneeman-standard"
+      },
+      {
+        "name": "John Morgan（灰粉）",
+        "location": "Casanova Island · Rialto Cswy 的奶油色大宅有独立车库，查看里面地上海报的边角。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-manatees-john-morgan-dusty-rose"
+      },
+      {
+        "name": "John Morgan（绿）",
+        "location": "Casanova Island · 在 Rialto Cswy 的奶油色大宅车库，找地上海报的边角；灰粉版也在这里。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-manatees-john-morgan-green"
+      },
+      {
+        "name": "John Morgan（银）",
+        "location": "Waning Sands · Mamey Cir 南段的公寓侧面露台，查看滑动门旁边。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-manatees-john-morgan-silver"
+      },
+      {
+        "name": "Junior Taufua（灰粉）",
+        "location": "Tequesta · Grand Majestic Aparthotel 大厅旁，找健身房对面的小厨房和书架。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-manatees-junior-taufua-dusty-rose",
+        "note": "酒店这张在 PowerPyx 记作 Tusi Taufua，按地名和卡片外观核对。"
+      },
+      {
+        "name": "Junior Taufua（绿）",
+        "location": "Grayson · 找 SR-45 旁的老宅雨棚，数置物架从下往上第二层。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-manatees-junior-taufua-green"
+      },
+      {
+        "name": "Junior Taufua（银）",
+        "location": "卢默克斯县东部 · 东岸 Overkeel Boatyard & Marina 的入口，检查软木公告板侧面。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-manatees-junior-taufua-silver"
+      },
+      {
+        "name": "Maleek Rivers（铜）",
+        "location": "Ambrosia · Reservoir St 东北侧的白色湖边住宅，去后侧办公室，查看角落置物架中层。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-manatees-maleek-rivers-bronze"
+      },
+      {
+        "name": "Maleek Rivers（金）",
+        "location": "Ocean Beach · 海滩南端的仓储区，打开最南边储藏间文件柜上的保险柜。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-manatees-maleek-rivers-gold"
+      },
+      {
+        "name": "Maleek Rivers（银）",
+        "location": "Ambrosia · 从 Reservoir St 找 Vital Lines Telecommunications，爬上天线找配电箱。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-manatees-maleek-rivers-silver"
+      },
+      {
+        "name": "Manniken Stills",
+        "location": "Vice-Dale 县西部 · Riverbend Rd 的 Pay ’n’ Spray 工地，去板房内找公告板侧面。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-manatees-manniken-stills-standard"
+      },
+      {
+        "name": "Reggie Pierce",
+        "location": "Rockridge · Fleeca Field 到 Manatees Stadium 站之间的步行天桥上，查看长椅下面。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-manatees-reggie-pierce-standard"
+      }
+    ]
+  },
+  {
+    "id": "cards-vice-city-club-de-futbol",
+    "title": "罪城足球俱乐部 · Vice City Club De Fútbol",
+    "total": 30,
+    "unit": "张",
+    "description": "本组收录足球俱乐部球员与队徽卡。按区域和现场标志查找，卡名保留英文，方便对照游戏的收藏菜单。",
+    "sourceName": "GTA6.fr 地区图鉴",
+    "sourceUrl": "https://www.gta6.fr/guide/cartes-a-collectionner.html#vice-city-club-de-futbol",
+    "items": [
+      {
+        "name": "Anne Florence（灰粉）",
+        "location": "Downtown · Shoreline Market 东边有水上出租车售票亭，在亭上找。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-club-de-futbol-anne-florence-dusty-rose"
+      },
+      {
+        "name": "Anne Florence（银）",
+        "location": "Gloriana Key · 东岸沙滩上搁着一艘救生艇，查看艇内最高一层的架子。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-club-de-futbol-anne-florence-silver"
+      },
+      {
+        "name": "Anne Florence（蓝绿）",
+        "location": "Downtown · Zenith 健身房的女更衣室，检查角落的长椅。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-club-de-futbol-anne-florence-teal"
+      },
+      {
+        "name": "Ayokunumi Kasimu",
+        "location": "Decor District · 从 Roval Jewelry 往西到可进入的大楼，北侧有印着 SCOOP 的黄色集装箱；另一个拾取点在Port Gellhorn · 西部破旧球场的东看台最高排，卡在背包旁边。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-club-de-futbol-ayokunumi-kasimu-standard",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-vice-city-club-de-futbol-ayokunumi-kasimu-standard.webp",
+            "alt": "Ayokunumi Kasimu 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/"
+          }
+        ],
+        "note": "这是同一卡款的多个位置，集齐进度只增加一次。"
+      },
+      {
+        "name": "Badge（铜）",
+        "location": "Tequesta · 爬到 The Place 楼顶足球场，卡在长椅与背包旁。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-club-de-futbol-badge-bronze"
+      },
+      {
+        "name": "Badge（灰粉）",
+        "location": "Balsero · NW 25th Pl 与 NW 26th St 转角的蓝住宅，查看卧室床头柜。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-club-de-futbol-badge-dusty-rose"
+      },
+      {
+        "name": "Badge（金）",
+        "location": "Tallaloko · 到 Tallaloko 湖西边的露营地，找小木屋客厅书架最下层。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-club-de-futbol-badge-gold"
+      },
+      {
+        "name": "Badge（银）",
+        "location": "卡拉加山国家公园 · 沿登顶步道找敞开的建筑，爬梯上楼检查墙脚。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-club-de-futbol-badge-silver",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-vice-city-club-de-futbol-badge-silver.webp",
+            "alt": "Badge 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Badge（蓝绿）",
+        "location": "La Perle · NW 10th Ave 的白房子，找卧室书架顶层。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-club-de-futbol-badge-teal"
+      },
+      {
+        "name": "Ellie Burke（灰粉）",
+        "location": "Belville · Caledonia Blvd 西侧的黄色住宅，从后露台下去时留意台阶。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-club-de-futbol-ellie-burke-dusty-rose"
+      },
+      {
+        "name": "Ellie Burke（银）",
+        "location": "Ambrosia · Maple Ln 西段的红房子，数书架从下往上第二层。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-club-de-futbol-ellie-burke-silver"
+      },
+      {
+        "name": "Ellie Burke（蓝绿）",
+        "location": "Little Cuba · NW 4th Ave 南段红色公寓楼，查看楼上住房的冰箱侧面。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-club-de-futbol-ellie-burke-teal"
+      },
+      {
+        "name": "Emma Croydon（灰粉）",
+        "location": "Ocean Beach · Indigo St 的 Venus Fitness，走到场馆最里面找长椅。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-club-de-futbol-emma-croydon-dusty-rose"
+      },
+      {
+        "name": "Emma Croydon（金）",
+        "location": "Downtown · 登上 NW 6th St 的 Badger 大楼，找白色球体下方的屋顶出口。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-club-de-futbol-emma-croydon-gold"
+      },
+      {
+        "name": "Emma Croydon（银）",
+        "location": "Waning Sands · Mamey Cir 南侧住宅车库里有工具箱，卡就在箱上。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-club-de-futbol-emma-croydon-silver"
+      },
+      {
+        "name": "Gerry Northgate",
+        "location": "Ocean Beach · 南海滩救生站窗沿上有一本杂志，卡夹在里面。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-club-de-futbol-gerry-northgate-standard"
+      },
+      {
+        "name": "Ian Harris（灰粉）",
+        "location": "Ocean Beach · Cabega St 的 Adella Whittaker Condominium，进五楼公寓找小隔间的桌子。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-club-de-futbol-ian-harris-dusty-rose",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-vice-city-club-de-futbol-ian-harris-dusty-rose.webp",
+            "alt": "Ian Harris 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Ian Harris（金）",
+        "location": "Leaf Links · Delamore Dr 西侧别墅的车库，查看柜子第二层。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-club-de-futbol-ian-harris-gold"
+      },
+      {
+        "name": "Ian Harris（银）",
+        "location": "Ocean Beach · 海滩中段有救生屋，检查墙上置物架的最上层。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-club-de-futbol-ian-harris-silver",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-vice-city-club-de-futbol-ian-harris-silver.webp",
+            "alt": "Ian Harris 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Leon Correo（灰粉）",
+        "location": "Washington Beach · Washington Island 北部的 Waterfront Suites，找底层角房内电视边的架子。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-club-de-futbol-leon-correo-dusty-rose"
+      },
+      {
+        "name": "Leon Correo（金）",
+        "location": "Capri · Ravella Dr 南侧别墅楼上，找大理石电视柜。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-club-de-futbol-leon-correo-gold"
+      },
+      {
+        "name": "Leon Correo（银）",
+        "location": "Peacock Bay · 进 Emory Ave 的公寓楼，往里走到 017 室找门外公告板。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-club-de-futbol-leon-correo-silver"
+      },
+      {
+        "name": "Lupin Juarez",
+        "location": "Key Lento · Rusty Anchor 对面有红灰色拖车屋，卡在客厅电视柜。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-club-de-futbol-lupin-juarez-standard"
+      },
+      {
+        "name": "Oskar Wolff（灰粉）",
+        "location": "Capri · 北部临水仓库的楼上办公室内，查看软木公告板。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-club-de-futbol-oskar-wolff-dusty-rose"
+      },
+      {
+        "name": "Oskar Wolff（银）",
+        "location": "Washington Beach (Oldby Island) · Oleander Blvd 的 Hadley 公寓，底层住宅露台的第二级台阶。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-club-de-futbol-oskar-wolff-silver"
+      },
+      {
+        "name": "Oskar Wolff（蓝绿）",
+        "location": "Belville · Caravel Ct 别墅花园里的球门旁，检查铁格栅。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-club-de-futbol-oskar-wolff-teal"
+      },
+      {
+        "name": "Renata Vasquez（灰粉）",
+        "location": "Decor District · NE 19th St 上的 Vangelico 店楼顶长着草，检查屋顶边缘。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-club-de-futbol-renata-vasquez-dusty-rose"
+      },
+      {
+        "name": "Renata Vasquez（银）",
+        "location": "Bluegrass · Cicada Ave 附近有 Strall Randy 的墓，卡在花盆和足球旁。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-club-de-futbol-renata-vasquez-silver"
+      },
+      {
+        "name": "Renata Vasquez（蓝绿）",
+        "location": "马里亚纳县北部 · Pigeon Plum Rd 农场的破棚里，在折叠椅旁的角落找。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-club-de-futbol-renata-vasquez-teal"
+      },
+      {
+        "name": "Sue Prettyman",
+        "location": "Southside · SW 13th St 北侧的蓝房子，查看入口边上的蓝色矮墙。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-vice-city-club-de-futbol-sue-prettyman-standard"
+      }
+    ]
+  },
+  {
+    "id": "cards-liberty-city-swingers",
+    "title": "自由城 Swingers · Liberty City Swingers",
+    "total": 24,
+    "unit": "张",
+    "description": "本组收录球员卡。按区域和现场标志查找，卡名保留英文，方便对照游戏的收藏菜单。",
+    "sourceName": "GTA6.fr 地区图鉴",
+    "sourceUrl": "https://www.gta6.fr/guide/cartes-a-collectionner.html#liberty-city-swingers",
+    "items": [
+      {
+        "name": "Blake Balls（铜）",
+        "location": "卢默克斯县东部 · Tallaloko 湖东的灰房子，绕到后门找鞋柜。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-swingers-blake-balls-bronze"
+      },
+      {
+        "name": "Blake Balls（金）",
+        "location": "Ambrosia · Maple Ln 西段蓝白住宅的卧室，检查行李箱旁的抽屉柜。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-swingers-blake-balls-gold"
+      },
+      {
+        "name": "Blake Balls（银）",
+        "location": "Capri · Clovis Way 西北的粉色住宅，检查车库墙上柜子的第二层。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-swingers-blake-balls-silver"
+      },
+      {
+        "name": "Christian Delgado",
+        "location": "Shoeless Keys · 海岸码头边有袖珍活动区，卡在成摞的储物柜顶部。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-swingers-christian-delgado-standard"
+      },
+      {
+        "name": "Christian Freeman（深红）",
+        "location": "Downtown · 进 Vice Civic Center 车站，找南侧长椅的一端。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-swingers-christian-freeman-dark-red"
+      },
+      {
+        "name": "Christian Freeman（藏蓝）",
+        "location": "Watson Bay · Longship Dr 西南侧蓝色楼房背面，查看挡视线的围墙下方凸沿。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-swingers-christian-freeman-navy"
+      },
+      {
+        "name": "Christian Freeman（银）",
+        "location": "Port Gellhorn · I-404 与 Gellhorn Ave 路口的露天影院招牌，爬到最高一层走道。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-swingers-christian-freeman-silver"
+      },
+      {
+        "name": "Duke King（深红）",
+        "location": "Ambrosia · Lakewood Way 有砖砌的摩托帮房屋，查看车库靠墙的台面。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-swingers-duke-king-dark-red"
+      },
+      {
+        "name": "Duke King（藏蓝）",
+        "location": "Hamlet · 到 Palmetto Ave 附近 Pollo Diablo 的屋顶，查看配电箱。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-swingers-duke-king-navy"
+      },
+      {
+        "name": "Duke King（银）",
+        "location": "马里亚纳县北部 · Breakwater 采石场正中央有板房，卡放在里面的文件柜上。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-swingers-duke-king-silver"
+      },
+      {
+        "name": "Garth Buxton",
+        "location": "Belville · 从 Brilliant Cuts 珠宝店往东到 Cellerica 仓库，绕后找黄色电话箱；另一个拾取点在Watson Bay · Seabell Ave 的红白色水岸拖车屋，卡在门廊椅子下。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-swingers-garth-buxton-standard",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-liberty-city-swingers-garth-buxton-standard.webp",
+            "alt": "Garth Buxton 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-liberty-city-swingers-collectible-card-set-locations/"
+          }
+        ],
+        "note": "这是同一卡款的多个位置，集齐进度只增加一次。"
+      },
+      {
+        "name": "Ichiro Yamada（铜）",
+        "location": "Vespucci Island · Neptune Cir 南侧的奶油色水岸别墅，找车库里的塑料抽屉柜。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-swingers-ichiro-yamada-bronze"
+      },
+      {
+        "name": "Ichiro Yamada（金）",
+        "location": "Waning Sands · Mamey Cir 南侧转角的大住宅，进车库寻找沙发。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-swingers-ichiro-yamada-gold"
+      },
+      {
+        "name": "Ichiro Yamada（银）",
+        "location": "Port of Vice City · 岛西北的 E 航站楼内，找行李房中央的桌子。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-swingers-ichiro-yamada-silver"
+      },
+      {
+        "name": "Juan Carlos Garcia",
+        "location": "Downtown · North Vice Ave 的 A 号公交站，查看长椅旁的地面。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-swingers-juan-carlos-garcia-standard"
+      },
+      {
+        "name": "Lalo Velasco（铜）",
+        "location": "Ambrosia · Spruce Ln 西段红白拖车屋，开客厅电视柜上的文件夹。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-swingers-lalo-velasco-bronze"
+      },
+      {
+        "name": "Lalo Velasco（金）",
+        "location": "Capri · Ravella Dr 南部的水岸别墅，进车库深处找柜子第二层。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-swingers-lalo-velasco-gold",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-liberty-city-swingers-lalo-velasco-gold.webp",
+            "alt": "Lalo Velasco 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-liberty-city-swingers-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Lalo Velasco（银）",
+        "location": "Ocean Beach · Shore Dr 的 Atlantis Hotel，沿楼上外廊走到矮墙拐角。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-swingers-lalo-velasco-silver"
+      },
+      {
+        "name": "Mario Rugama（深红）",
+        "location": "Washington Beach (Oldby Island) · Vineyard Dr 的 Sole Bros 鞋店后方，上中间那层屋顶，检查通往屋顶的门边椅子。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-swingers-mario-rugama-dark-red"
+      },
+      {
+        "name": "Mario Rugama（藏蓝）",
+        "location": "Belville · Caravel Ct 尽头的白色别墅，卡在车库角落的台面。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-swingers-mario-rugama-navy"
+      },
+      {
+        "name": "Mario Rugama（银）",
+        "location": "Millport · US-628 的 Xero 加油站，找北边的长椅。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-swingers-mario-rugama-silver"
+      },
+      {
+        "name": "Ricardo Zamudio",
+        "location": "Balsero · Tisha-Wocka 跳蚤市场最东端，找靠墙的木桌。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-swingers-ricardo-zamudio-standard"
+      },
+      {
+        "name": "Seo-Jun Kim",
+        "location": "Ocean Beach · Hummingbird Park 西北棒球场，走到看台上方的通道，找椅下的杂志。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-swingers-seo-jun-kim-standard",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-liberty-city-swingers-seo-jun-kim-standard.webp",
+            "alt": "Seo-Jun Kim 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-liberty-city-swingers-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Steven Kendricks",
+        "location": "Ocean Beach · Atlantic Ave 的 Wheeler Apartments，登最高瞭望塔找窗台。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-swingers-steven-kendricks-standard"
+      }
+    ]
+  },
+  {
+    "id": "cards-liberty-city-penetrators",
+    "title": "自由城 Penetrators · Liberty City Penetrators",
+    "total": 24,
+    "unit": "张",
+    "description": "本组收录球员卡。按区域和现场标志查找，卡名保留英文，方便对照游戏的收藏菜单。",
+    "sourceName": "GTA6.fr 地区图鉴",
+    "sourceUrl": "https://www.gta6.fr/guide/cartes-a-collectionner.html#liberty-city-penetrators",
+    "items": [
+      {
+        "name": "Alexander Avain（亮橙）",
+        "location": "Ocean Beach · Harborside Ave 与 Huevo St 街角的蓝白楼，找 16 室门前阳台沙发下方。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-penetrators-alexander-avain-bright-orange"
+      },
+      {
+        "name": "Alexander Avain（藏蓝）",
+        "location": "Hamlet · 进 Cicada Ave 的 LTD 加油站，走到最里面的员工休息室。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-penetrators-alexander-avain-navy",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-liberty-city-penetrators-alexander-avain-navy.webp",
+            "alt": "Alexander Avain 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Alexander Avain（银）",
+        "location": "Crosstown · Mirimar Dr 北段橙白色公寓的顶层 204 室，检查卧室与浴室之间的小壁橱地面。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-penetrators-alexander-avain-silver",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-liberty-city-penetrators-alexander-avain-silver.webp",
+            "alt": "Alexander Avain 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Asher Rodriguez",
+        "location": "Tequesta · SW 4th St 的 Vice Seven 公寓下面有停车楼，顶层缴费机旁的矮墙上。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-penetrators-asher-rodriguez-standard"
+      },
+      {
+        "name": "D'Angelou Miles",
+        "location": "Waning Sands · Catalan Blvd 米色水岸住宅背面，顶楼阳台有 L 形户外沙发。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-penetrators-dangelou-miles-standard"
+      },
+      {
+        "name": "Demario Richardson（铜）",
+        "location": "Salton · SW 7th Ave 南段最东边的储藏集装箱，查看靠墙置物架中层。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-penetrators-demario-richardson-bronze"
+      },
+      {
+        "name": "Demario Richardson（金）",
+        "location": "Port Gellhorn · Orchard Ave 南段 Buck’s 当铺，去后仓找柜子中层。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-penetrators-demario-richardson-gold",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-liberty-city-penetrators-demario-richardson-gold.webp",
+            "alt": "Demario Richardson 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Demario Richardson（银）",
+        "location": "Ocean Beach · Thompson Ave 的大型商业楼顶，卡在屋顶出入口旁的折叠椅下。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-penetrators-demario-richardson-silver"
+      },
+      {
+        "name": "Dimitri Petrov",
+        "location": "Belville · 北部公园有两块篮球场，去最南边看台的最低一排。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-penetrators-dimitri-petrov-standard"
+      },
+      {
+        "name": "Lamont Berry",
+        "location": "Little Cuba · Northbrook Dr 上的蓝白住宅，贴着厨房冰箱侧面。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-penetrators-lamont-berry-standard",
+        "videoUrl": "https://www.youtube.com/watch?v=BGJqDVz-uoA&t=8s"
+      },
+      {
+        "name": "Lev Volkov（铜）",
+        "location": "La Perle · NW 9th Ave 的 Imperial Plaza 中，找朝东南的二层第四户，查电视旁靠下的置物架。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-penetrators-lev-volkov-bronze"
+      },
+      {
+        "name": "Lev Volkov（金）",
+        "location": "Leaf Links · 从 Delamore Dr 高尔夫球场往对面的别墅草坪走，卡在篮球场折叠椅下。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-penetrators-lev-volkov-gold"
+      },
+      {
+        "name": "Lev Volkov（银）",
+        "location": "Capri · Capri 西北半岛大宅前的独立车库有健身区，查看柜台角落。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-penetrators-lev-volkov-silver"
+      },
+      {
+        "name": "Noah Marcus（铜）",
+        "location": "Vespucci Island · 东岸黄色别墅的车库里有台球桌，打开桌上的文件夹。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-penetrators-noah-marcus-bronze",
+        "videoUrl": "https://www.youtube.com/watch?v=Ij5KEopnkVc&t=350s"
+      },
+      {
+        "name": "Noah Marcus（金）",
+        "location": "Riquezas Keys · 最南端岛屿的西海岸有独立塔楼，登顶看蓝色椅子下面。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-penetrators-noah-marcus-gold"
+      },
+      {
+        "name": "Noah Marcus（银）",
+        "location": "Tequesta Retreat · Bayside Dr 北部 Lotus Two 环岛附近，找房间露台凉亭下的桌角。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-penetrators-noah-marcus-silver"
+      },
+      {
+        "name": "Remy Herbert（亮橙）",
+        "location": "Key Lento · Crastenburg Key Lento Resort 后方有小篮球场，看白色背包旁的地面。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-penetrators-remy-herbert-bright-orange"
+      },
+      {
+        "name": "Remy Herbert（藏蓝）",
+        "location": "Capri · Clovis Way 西北的米色别墅，进入带健身区的车库找台面。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-penetrators-remy-herbert-navy"
+      },
+      {
+        "name": "Remy Herbert（银）",
+        "location": "Little Cuba · NW 3rd Ave 的 El Lado Soleado 公寓，上楼在左起第二户的游戏机桌上找。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-penetrators-remy-herbert-silver",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-liberty-city-penetrators-remy-herbert-silver.webp",
+            "alt": "Remy Herbert 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Rion Yapa（亮橙）",
+        "location": "Waning Sands · 登上东侧岛屿的南端，在小亭和梯子旁找临水石沿。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-penetrators-rion-yapa-bright-orange"
+      },
+      {
+        "name": "Rion Yapa（藏蓝）",
+        "location": "Penmarch Isle · 到 St. Vitus Medical Center 的 Hawthorne 楼后门，查看蓝椅下方。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-penetrators-rion-yapa-navy"
+      },
+      {
+        "name": "Rion Yapa（银）",
+        "location": "Crosstown · I-97 桥下的 Lock ’N’ Store，自助仓 10 号门后置物架中层、杂志旁。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-penetrators-rion-yapa-silver",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-liberty-city-penetrators-rion-yapa-silver.webp",
+            "alt": "Rion Yapa 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Taylor Blanc",
+        "location": "Southside · SW 3rd Ave 的 Xero 加油站后侧办公室，找屏幕呈紫色的电脑桌。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-penetrators-taylor-blanc-standard"
+      },
+      {
+        "name": "Wenyen Deng",
+        "location": "Watson Bay · 去 Longship Dr 的 Yellow Jack Sports Bar，酒吧与售货机后方小屋之间有水上平台，卡在配电箱上。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-penetrators-wenyen-deng-standard"
+      }
+    ]
+  },
+  {
+    "id": "cards-liberty-city-wrath",
+    "title": "自由城 Wrath · Liberty City Wrath",
+    "total": 24,
+    "unit": "张",
+    "description": "本组收录球员卡。按区域和现场标志查找，卡名保留英文，方便对照游戏的收藏菜单。",
+    "sourceName": "GTA6.fr 地区图鉴",
+    "sourceUrl": "https://www.gta6.fr/guide/cartes-a-collectionner.html#liberty-city-wrath",
+    "items": [
+      {
+        "name": "Alvin Orlowski",
+        "location": "La Perle · Mirimar Dr，书架。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-wrath-alvin-orlowski-standard",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-liberty-city-wrath-alvin-orlowski-standard.webp",
+            "alt": "Alvin Orlowski 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-liberty-city-wrath-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Anthony Poke II（深红）",
+        "location": "Washington Beach (Oldby Island) · Vickery Dr，屋顶。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-wrath-anthony-poke-ii-dark-red",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-liberty-city-wrath-anthony-poke-ii-dark-red.webp",
+            "alt": "Anthony Poke II 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-liberty-city-wrath-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Anthony Poke II（藏蓝）",
+        "location": "Peacock Bay · Emory Ave，有 U 形车道的别墅门阶。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-wrath-anthony-poke-ii-navy"
+      },
+      {
+        "name": "Anthony Poke II（银）",
+        "location": "Washington Beach · 东北海滩，救生站。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-wrath-anthony-poke-ii-silver"
+      },
+      {
+        "name": "Armando Ibarra Jr.",
+        "location": "Gloriana Key · 南海滩，救生站的办公桌。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-wrath-armando-ibarra-jr-standard"
+      },
+      {
+        "name": "Atonga Alaalatoa",
+        "location": "Belville · Discovery St，看台。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-wrath-atonga-alaalatoa-standard"
+      },
+      {
+        "name": "B'ryan Barnett（铜）",
+        "location": "Crosstown · NE 4th Ave，椅子。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-wrath-bryan-barnett-bronze"
+      },
+      {
+        "name": "B'ryan Barnett（金）",
+        "location": "Rockridge · NW 9th St，广告牌。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-wrath-bryan-barnett-gold"
+      },
+      {
+        "name": "B'ryan Barnett（银）",
+        "location": "Bobcat Key · Loggerhead Rd，停车区。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-wrath-bryan-barnett-silver"
+      },
+      {
+        "name": "Bruce Goosen",
+        "location": "Port of Vice City · Gulf St，消防站。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-wrath-bruce-goosen-standard"
+      },
+      {
+        "name": "Christian Yee（深红）",
+        "location": "Hamlet · Emory Ave 的 24/7 店，公告板。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-wrath-christian-yee-dark-red"
+      },
+      {
+        "name": "Christian Yee（藏蓝）",
+        "location": "Ocean Beach · Spirea Ln，楼梯。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-wrath-christian-yee-navy"
+      },
+      {
+        "name": "Christian Yee（银）",
+        "location": "Capri · US-183，美式足球场。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-wrath-christian-yee-silver"
+      },
+      {
+        "name": "Dartanyon Pearson",
+        "location": "Key Lento · Sunset Dr，置物架。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-wrath-dartanyon-pearson-standard",
+        "videoUrl": "https://www.youtube.com/watch?v=FGRqUZ5-Nuk&t=5s"
+      },
+      {
+        "name": "James Bowery（深红）",
+        "location": "Southside · El Joven Blvd，长椅。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-wrath-james-bowery-dark-red"
+      },
+      {
+        "name": "James Bowery（藏蓝）",
+        "location": "Waning Sands · Mamey Cir，露台。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-wrath-james-bowery-navy"
+      },
+      {
+        "name": "James Bowery（银）",
+        "location": "Ocean Beach · Shore Ct，椅子。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-wrath-james-bowery-silver"
+      },
+      {
+        "name": "Robbie Stine（铜）",
+        "location": "Catalan Key · Ocean Sound Rd，车库。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-wrath-robbie-stine-bronze"
+      },
+      {
+        "name": "Robbie Stine（金）",
+        "location": "Crosstown · I-97，保险柜。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-wrath-robbie-stine-gold"
+      },
+      {
+        "name": "Robbie Stine（银）",
+        "location": "卡拉加山国家公园 · Forest Mill Rd，书桌。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-wrath-robbie-stine-silver",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-liberty-city-wrath-robbie-stine-silver.webp",
+            "alt": "Robbie Stine 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-liberty-city-wrath-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Tayson Briggs",
+        "location": "Salton · SW 17th St，露台。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-wrath-tayson-briggs-standard"
+      },
+      {
+        "name": "Thien Trinh（铜）",
+        "location": "Grayson · SR-45，墓园。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-wrath-thien-trinh-bronze"
+      },
+      {
+        "name": "Thien Trinh（金）",
+        "location": "Watson Bay · Longship Dr，餐厅。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-wrath-thien-trinh-gold"
+      },
+      {
+        "name": "Thien Trinh（银）",
+        "location": "Gellhorn · US-183，蓝色农舍的门廊。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-liberty-city-wrath-thien-trinh-silver"
+      }
+    ]
+  },
+  {
+    "id": "cards-los-santos-corkers",
+    "title": "洛圣都 Corkers · Los Santos Corkers",
+    "total": 24,
+    "unit": "张",
+    "description": "本组收录球员卡。按区域和现场标志查找，卡名保留英文，方便对照游戏的收藏菜单。",
+    "sourceName": "GTA6.fr 地区图鉴",
+    "sourceUrl": "https://www.gta6.fr/guide/cartes-a-collectionner.html#los-santos-corkers",
+    "items": [
+      {
+        "name": "Anthony Herndon（铜）",
+        "location": "Frogswater · US-70，车库。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-corkers-anthony-herndon-bronze"
+      },
+      {
+        "name": "Anthony Herndon（金）",
+        "location": "Tequesta · Bayside Dr，保险柜。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-corkers-anthony-herndon-gold"
+      },
+      {
+        "name": "Anthony Herndon（银）",
+        "location": "VCIA · 机场，航站楼的失物招领处。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-corkers-anthony-herndon-silver"
+      },
+      {
+        "name": "Aoi Watanabe",
+        "location": "Peacock Bay · Aurora Theaters，塔楼。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-corkers-aoi-watanabe-standard",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-los-santos-corkers-aoi-watanabe-standard.webp",
+            "alt": "Aoi Watanabe 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Carlos Larios（铜）",
+        "location": "Ocean Beach · 大公园，棒球场球员休息区。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-corkers-carlos-larios-bronze",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-los-santos-corkers-carlos-larios-bronze.webp",
+            "alt": "Carlos Larios 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Carlos Larios（金）",
+        "location": "Rockridge · NW 9th St，躺椅。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-corkers-carlos-larios-gold"
+      },
+      {
+        "name": "Carlos Larios（银）",
+        "location": "Balsero · NW 17th St，书桌。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-corkers-carlos-larios-silver"
+      },
+      {
+        "name": "Franklin Turner（铜）",
+        "location": "Belville · 西侧白色房屋，车库柜台。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-corkers-franklin-turner-bronze",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-los-santos-corkers-franklin-turner-bronze.webp",
+            "alt": "Franklin Turner 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Franklin Turner（金）",
+        "location": "Capri · Coconut Cove Ct，楼梯。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-corkers-franklin-turner-gold"
+      },
+      {
+        "name": "Franklin Turner（银）",
+        "location": "Waning Sands · Catalan Blvd，车库。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-corkers-franklin-turner-silver"
+      },
+      {
+        "name": "Jesus De Fuente",
+        "location": "Hamlet · Galerina St，阳台。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-corkers-jesus-de-fuente-standard"
+      },
+      {
+        "name": "Jonah Clemmons（深红）",
+        "location": "Salton · SW 4th St，棋盘。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-corkers-jonah-clemmons-dark-red"
+      },
+      {
+        "name": "Jonah Clemmons（藏蓝）",
+        "location": "Southside · SW 10th Ave，椅子。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-corkers-jonah-clemmons-navy"
+      },
+      {
+        "name": "Jonah Clemmons（银）",
+        "location": "Watson Bay · 北侧岛屿，河边住宅。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-corkers-jonah-clemmons-silver"
+      },
+      {
+        "name": "Miguel Ayala",
+        "location": "Moreau · Moreau Pass State Park，露台。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-corkers-miguel-ayala-standard"
+      },
+      {
+        "name": "Samuel Buono（深红）",
+        "location": "Tequesta · 车站，西侧靠北的长椅。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-corkers-samuel-buono-dark-red"
+      },
+      {
+        "name": "Samuel Buono（藏蓝）",
+        "location": "Watson Bay · Seabell Ave，长椅。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-corkers-samuel-buono-navy"
+      },
+      {
+        "name": "Samuel Buono（银）",
+        "location": "Grassrivers · US-82，书桌。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-corkers-samuel-buono-silver"
+      },
+      {
+        "name": "Si-Woo Choo",
+        "location": "Washington Beach · Sandy Snacks，小亭。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-corkers-si-woo-choo-standard"
+      },
+      {
+        "name": "Terrence Jackson（深红）",
+        "location": "Belville · 东侧的粉色房屋，游泳池。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-corkers-terrence-jackson-dark-red"
+      },
+      {
+        "name": "Terrence Jackson（藏蓝）",
+        "location": "Grassrivers · 通往马里亚纳县北部的车站，长椅。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-corkers-terrence-jackson-navy"
+      },
+      {
+        "name": "Terrence Jackson（银）",
+        "location": "卢默克斯县东部 · Tallaloko Lake Rd，集装箱。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-corkers-terrence-jackson-silver"
+      },
+      {
+        "name": "Victor Maravilla",
+        "location": "Ambrosia · 西部棒球场，球员休息区的长椅；另一个拾取点在Gellhorn · 第二章可在 Starlet Motel 厨房的冰箱找到；另有 Ambrosia 的室外拾取点。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-corkers-victor-maravilla-standard",
+        "videoUrl": "https://www.youtube.com/watch?v=KHkdHw1d0Ok&t=24s",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-los-santos-corkers-victor-maravilla-standard.webp",
+            "alt": "Victor Maravilla 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/"
+          }
+        ],
+        "note": "这是同一卡款的多个位置，集齐进度只增加一次。"
+      },
+      {
+        "name": "Xavier Gomez",
+        "location": "Hamlet · Vine St，冰箱。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-corkers-xavier-gomez-standard"
+      }
+    ]
+  },
+  {
+    "id": "cards-los-santos-panic",
+    "title": "洛圣都 Panic · Los Santos Panic",
+    "total": 24,
+    "unit": "张",
+    "description": "本组收录篮球球员卡。按区域和现场标志查找，卡名保留英文，方便对照游戏的收藏菜单。",
+    "sourceName": "GTA6.fr 地区图鉴",
+    "sourceUrl": "https://www.gta6.fr/guide/cartes-a-collectionner.html#los-santos-panic",
+    "items": [
+      {
+        "name": "Carl Camp",
+        "location": "Ambrosia · Willow Ave，篮球场。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-panic-carl-camp-standard"
+      },
+      {
+        "name": "Chibuike Bello（铜）",
+        "location": "Ambrosia · Meadowlark Rd，冰箱。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-panic-chibuike-bello-bronze"
+      },
+      {
+        "name": "Chibuike Bello（金）",
+        "location": "Waning Sands · Flamingo Pkwy，车库。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-panic-chibuike-bello-gold"
+      },
+      {
+        "name": "Chibuike Bello（银）",
+        "location": "Little Cuba · NW 4th Ave，屋顶。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-panic-chibuike-bello-silver"
+      },
+      {
+        "name": "Damarion Carter（紫）",
+        "location": "Ocean Beach · Grape St，阳台。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-panic-damarion-carter-purple"
+      },
+      {
+        "name": "Damarion Carter（银）",
+        "location": "Washington Beach · Atlantic Ave，柜子。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-panic-damarion-carter-silver"
+      },
+      {
+        "name": "Damarion Carter（黄）",
+        "location": "Waning Sands · I-97，广告牌。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-panic-damarion-carter-yellow"
+      },
+      {
+        "name": "Jackson Belton",
+        "location": "Little Cuba · NW 3rd Ave，住宅。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-panic-jackson-belton-standard"
+      },
+      {
+        "name": "Jakob Markic（紫）",
+        "location": "Tequesta · South Vice Ave，长椅。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-panic-jakob-markic-purple"
+      },
+      {
+        "name": "Jakob Markic（银）",
+        "location": "Little Cuba · Northbrook Dr，楼梯。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-panic-jakob-markic-silver"
+      },
+      {
+        "name": "Jakob Markic（黄）",
+        "location": "卢默克斯县东部 · Tallaloko 湖以东，灰色房子旁的篮筐。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-panic-jakob-markic-yellow"
+      },
+      {
+        "name": "Lloyd Robinson",
+        "location": "Downtown · Catalan Blvd，书桌。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-panic-lloyd-robinson-standard"
+      },
+      {
+        "name": "Marquise Bernard",
+        "location": "Key Lento · Dolphin Dr 的 Kenton 潜水店门外，查看紧挨入口的木桶。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-panic-marquise-bernard-standard",
+        "videoUrl": "https://www.youtube.com/watch?v=UYER0RmxtZE&t=25s",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-los-santos-panic-marquise-bernard-standard.webp",
+            "alt": "Marquise Bernard 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Nikkander Orlov（紫）",
+        "location": "Waning Sands · Mamey Cir，车库。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-panic-nikkander-orlov-purple"
+      },
+      {
+        "name": "Nikkander Orlov（银）",
+        "location": "Watson Bay · Seabell Ave，置物架。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-panic-nikkander-orlov-silver",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-los-santos-panic-nikkander-orlov-silver.webp",
+            "alt": "Nikkander Orlov 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Nikkander Orlov（黄）",
+        "location": "Southside · SW 12th St，露台。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-panic-nikkander-orlov-yellow"
+      },
+      {
+        "name": "Oluwa Mohammed",
+        "location": "Rockridge · NW 5th St，书桌。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-panic-oluwa-mohammed-standard"
+      },
+      {
+        "name": "Quinton Allen（铜）",
+        "location": "卢默克斯县东部 · I-297，保险柜。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-panic-quinton-allen-bronze"
+      },
+      {
+        "name": "Quinton Allen（金）",
+        "location": "Emerald Springs · Emerald Springs Dr，保险柜。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-panic-quinton-allen-gold"
+      },
+      {
+        "name": "Quinton Allen（银）",
+        "location": "Ambrosia · US-35，保险柜。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-panic-quinton-allen-silver"
+      },
+      {
+        "name": "Santiago Lopez",
+        "location": "Key Lento · Peach Palm Dr，桌子。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-panic-santiago-lopez-standard",
+        "videoUrl": "https://www.youtube.com/watch?v=vhC73GXoiYA&t=66s"
+      },
+      {
+        "name": "Terrance Ericks（铜）",
+        "location": "La Perle · Del Rio Blvd，置物架。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-panic-terrance-ericks-bronze",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-los-santos-panic-terrance-ericks-bronze.webp",
+            "alt": "Terrance Ericks 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Terrance Ericks（金）",
+        "location": "Salton · SW 6th Ave，屋顶。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-panic-terrance-ericks-gold"
+      },
+      {
+        "name": "Terrance Ericks（银）",
+        "location": "Decor District · Brock’s Antiques，员工室。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-panic-terrance-ericks-silver",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-los-santos-panic-terrance-ericks-silver.webp",
+            "alt": "Terrance Ericks 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cards-los-santos-pounders",
+    "title": "洛圣都 Pounders · Los Santos Pounders",
+    "total": 24,
+    "unit": "张",
+    "description": "本组收录球员卡。按区域和现场标志查找，卡名保留英文，方便对照游戏的收藏菜单。",
+    "sourceName": "GTA6.fr 地区图鉴",
+    "sourceUrl": "https://www.gta6.fr/guide/cartes-a-collectionner.html#los-santos-pounders",
+    "items": [
+      {
+        "name": "Benjamin Quintana",
+        "location": "Ambrosia · Reservoir St，运动场。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-pounders-benjamin-quintana-standard"
+      },
+      {
+        "name": "Bingo Johnson",
+        "location": "Port Gellhorn · Gellhorn Ave，冰箱。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-pounders-bingo-johnson-standard"
+      },
+      {
+        "name": "Dravy Mease（深红）",
+        "location": "Hamlet · Aminita Rd，露台。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-pounders-dravy-mease-dark-red"
+      },
+      {
+        "name": "Dravy Mease（银）",
+        "location": "Washington Beach · Cubera Ln，阳台。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-pounders-dravy-mease-silver"
+      },
+      {
+        "name": "Dravy Mease（黄）",
+        "location": "Ocean Beach · 海滩健身区，集装箱内的储物柜。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-pounders-dravy-mease-yellow"
+      },
+      {
+        "name": "Granian Beach",
+        "location": "Watson Bay · Kingston Rd，卧室。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-pounders-granian-beach-standard"
+      },
+      {
+        "name": "Laki Maivia（铜）",
+        "location": "Cottonmouth Lake · Old Fort Rd，保险柜。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-pounders-laki-maivia-bronze",
+        "videoUrl": "https://www.youtube.com/watch?v=yzP6SO0Rys8&t=24s",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-los-santos-pounders-laki-maivia-bronze.webp",
+            "alt": "Laki Maivia 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Laki Maivia（金）",
+        "location": "Casanova Island · Rialto Cswy，白色别墅内的健身房。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-pounders-laki-maivia-gold"
+      },
+      {
+        "name": "Laki Maivia（银）",
+        "location": "Ocean Beach · Atlantic Ave，屋顶。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-pounders-laki-maivia-silver"
+      },
+      {
+        "name": "Lionel Taber",
+        "location": "Key Lento · 进 Dolphin Dr 的派对屋，上楼找浴室。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-pounders-lionel-taber-standard"
+      },
+      {
+        "name": "Maximus Goldbart（深红）",
+        "location": "Salton · SW 7th Ave，棋盘。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-pounders-maximus-goldbart-dark-red"
+      },
+      {
+        "name": "Maximus Goldbart（银）",
+        "location": "Southwind · Cangrejo St，住宅。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-pounders-maximus-goldbart-silver"
+      },
+      {
+        "name": "Maximus Goldbart（黄）",
+        "location": "Waning Sands · Flamingo Pkwy，车库。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-pounders-maximus-goldbart-yellow",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-los-santos-pounders-maximus-goldbart-yellow.webp",
+            "alt": "Maximus Goldbart 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Randolph Topolski（铜）",
+        "location": "Bluegrass · Farmers Walk，椅子。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-pounders-randolph-topolski-bronze"
+      },
+      {
+        "name": "Randolph Topolski（金）",
+        "location": "Tequesta · SE 2nd Ave，屋顶。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-pounders-randolph-topolski-gold"
+      },
+      {
+        "name": "Randolph Topolski（银）",
+        "location": "Manifest Canyon · SR-73，板条箱。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-pounders-randolph-topolski-silver"
+      },
+      {
+        "name": "Rider Butler（铜）",
+        "location": "Balsero · NW 22nd Pl，书架。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-pounders-rider-butler-bronze"
+      },
+      {
+        "name": "Rider Butler（金）",
+        "location": "Ocean Beach · Hummingbird Park，游泳池。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-pounders-rider-butler-gold"
+      },
+      {
+        "name": "Rider Butler（银）",
+        "location": "Millport · Millport 站，电话亭。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-pounders-rider-butler-silver"
+      },
+      {
+        "name": "Sione Apa（深红）",
+        "location": "Tequesta · Vice Seven Condominiums，更衣室。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-pounders-sione-apa-dark-red",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-los-santos-pounders-sione-apa-dark-red.webp",
+            "alt": "Sione Apa 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Sione Apa（银）",
+        "location": "Rockridge · Rialto Cswy，桌子。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-pounders-sione-apa-silver"
+      },
+      {
+        "name": "Sione Apa（黄）",
+        "location": "Grayson · SR-45，露台。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-pounders-sione-apa-yellow"
+      },
+      {
+        "name": "Tyson Brooks",
+        "location": "Waning Sands · I-297，车库。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-pounders-tyson-brooks-standard"
+      },
+      {
+        "name": "Zander Paton",
+        "location": "Waning Sands · 东侧岛屿，北岸凉亭的栏杆。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-los-santos-pounders-zander-paton-standard"
+      }
+    ]
+  },
+  {
+    "id": "cards-backyard-wrestling",
+    "title": "后院摔角 · Backyard Wrestling",
+    "total": 12,
+    "unit": "张",
+    "description": "本组收录摔角选手卡。按区域和现场标志查找，卡名保留英文，方便对照游戏的收藏菜单。",
+    "sourceName": "GTA6.fr 地区图鉴",
+    "sourceUrl": "https://www.gta6.fr/guide/cartes-a-collectionner.html#backyard-wrestling",
+    "items": [
+      {
+        "name": "Axel Hughes",
+        "location": "Ambrosia · 西侧绿白色拖车屋，后院的沙发。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-backyard-wrestling-axel-hughes-standard"
+      },
+      {
+        "name": "Blood Smith",
+        "location": "Manifest Canyon · 南部树屋，红色篷布。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-backyard-wrestling-blood-smith-standard"
+      },
+      {
+        "name": "Cherry O'Glade",
+        "location": "马里亚纳县北部 · Breakwater 采石场，南侧的铁路车厢。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-backyard-wrestling-cherry-oglade-standard"
+      },
+      {
+        "name": "Chico Bonez",
+        "location": "Hamlet · Grisette Ave，看台。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-backyard-wrestling-chico-bonez-standard"
+      },
+      {
+        "name": "Chrissy Deangelo",
+        "location": "卡拉加山国家公园 · Boulder Cabin，门廊。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-backyard-wrestling-chrissy-deangelo-standard"
+      },
+      {
+        "name": "Danny McLean",
+        "location": "Watson Bay · 北岛的红房子，拳击沙袋。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-backyard-wrestling-danny-mclean-standard"
+      },
+      {
+        "name": "J.D. Wild",
+        "location": "Grayson · Pay ’n’ Spray 改装店北侧，黄色箱子；另一个拾取点在Pelican Valley · Aminita Rd，小棚屋。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-backyard-wrestling-j-d-wild-standard",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-backyard-wrestling-j-d-wild-standard.webp",
+            "alt": "J.D. Wild 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-backyard-wrestling-collectible-card-set-locations/"
+          }
+        ],
+        "note": "这是同一卡款的多个位置，集齐进度只增加一次。"
+      },
+      {
+        "name": "Judas Sterling",
+        "location": "Gloriana Key · Bayside 看台，有花园小矮人摆件的雨棚。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-backyard-wrestling-judas-sterling-standard",
+        "videoUrl": "https://www.youtube.com/watch?v=NKUGAxUHZXY&t=43s"
+      },
+      {
+        "name": "Katie K",
+        "location": "Rockridge · Harper Simmons Legal Services，屋顶。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-backyard-wrestling-katie-k-standard"
+      },
+      {
+        "name": "L.Heavy",
+        "location": "Watson Bay · 西北部的起重机，水边的梯子。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-backyard-wrestling-l-heavy-standard"
+      },
+      {
+        "name": "Luke X",
+        "location": "卢默克斯县西南部 · SR-73，拖车屋内的抽屉柜。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-backyard-wrestling-luke-x-standard"
+      },
+      {
+        "name": "Shovel",
+        "location": "Wild Hog Point · 海滩岬角，活动房屋。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-backyard-wrestling-shovel-standard"
+      }
+    ]
+  },
+  {
+    "id": "cards-americas-next-top-hooker",
+    "title": "America’s Next Top Hooker · America's Next Top Hooker",
+    "total": 24,
+    "unit": "张",
+    "description": "本组收录选秀角色卡。按区域和现场标志查找，卡名保留英文，方便对照游戏的收藏菜单。",
+    "sourceName": "GTA6.fr 地区图鉴",
+    "sourceUrl": "https://www.gta6.fr/guide/cartes-a-collectionner.html#americas-next-top-hooker",
+    "items": [
+      {
+        "name": "Angel（铜）",
+        "location": "Sandbars · Blue Shell Oyster Farms，小亭。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-americas-next-top-hooker-angel-bronze"
+      },
+      {
+        "name": "Angel（金）",
+        "location": "Catalan Key · 岛中央的别墅，屋顶栏杆。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-americas-next-top-hooker-angel-gold"
+      },
+      {
+        "name": "Angel（银）",
+        "location": "Big Pine · Dome Depot，椅子。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-americas-next-top-hooker-angel-silver"
+      },
+      {
+        "name": "Bambi",
+        "location": "Ocean Beach · Harborside Ave，餐厅。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-americas-next-top-hooker-bambi-standard"
+      },
+      {
+        "name": "Beverly（铜）",
+        "location": "Belville · 西侧燃烧的田地，通信塔。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-americas-next-top-hooker-beverly-bronze"
+      },
+      {
+        "name": "Beverly（金）",
+        "location": "Riquezas Keys · 北侧小岛，沙地上的椅子。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-americas-next-top-hooker-beverly-gold"
+      },
+      {
+        "name": "Beverly（银）",
+        "location": "Bluegrass · Farmers Walk，车库。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-americas-next-top-hooker-beverly-silver"
+      },
+      {
+        "name": "Boris（铜）",
+        "location": "Washington Beach · Atlantic Ave，床垫。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-americas-next-top-hooker-boris-bronze"
+      },
+      {
+        "name": "Boris（金）",
+        "location": "马里亚纳县北部 · NW 3rd Ave，运动场。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-americas-next-top-hooker-boris-gold"
+      },
+      {
+        "name": "Boris（银）",
+        "location": "Millport · Chestnut Dr，空蓄水池。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-americas-next-top-hooker-boris-silver"
+      },
+      {
+        "name": "Chastity",
+        "location": "Decor District · Stockyard Speedshop，车库；另一个拾取点在Salton · Westbrook Dr，展示模特。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-americas-next-top-hooker-chastity-standard",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-americas-next-top-hooker-chastity-standard.webp",
+            "alt": "Chastity 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-americas-next-top-hooker-collectible-card-set-locations/"
+          }
+        ],
+        "note": "这是同一卡款的多个位置，集齐进度只增加一次。"
+      },
+      {
+        "name": "Crystal",
+        "location": "凯利县北部 · SR-27，卫生间。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-americas-next-top-hooker-crystal-standard"
+      },
+      {
+        "name": "Diego",
+        "location": "Tequesta · South Vice Ave，塔楼。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-americas-next-top-hooker-diego-standard"
+      },
+      {
+        "name": "Drake（铜）",
+        "location": "Manifest Canyon · Moonstone Hwy，卫生间。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-americas-next-top-hooker-drake-bronze"
+      },
+      {
+        "name": "Drake（金）",
+        "location": "Moreau · MacAlister 矿场，废屋里的工作台。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-americas-next-top-hooker-drake-gold"
+      },
+      {
+        "name": "Drake（银）",
+        "location": "Key Lento · Key Lento，椅子。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-americas-next-top-hooker-drake-silver"
+      },
+      {
+        "name": "Kalisha（铜）",
+        "location": "卡拉加山国家公园 · Forest Mill Rd，林地营地。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-americas-next-top-hooker-kalisha-bronze"
+      },
+      {
+        "name": "Kalisha（金）",
+        "location": "Capri · 东南部，水塔顶部。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-americas-next-top-hooker-kalisha-gold"
+      },
+      {
+        "name": "Kalisha（银）",
+        "location": "Bonanza · 西海岸，混凝土码头的系船桩。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-americas-next-top-hooker-kalisha-silver",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-americas-next-top-hooker-kalisha-silver.webp",
+            "alt": "Kalisha 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-americas-next-top-hooker-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Kalvyn",
+        "location": "Crosstown · Big House Storage Inc，屋顶；另一个拾取点在Decor District · Roval 珠宝店以西，黄色箱子；另一个拾取点在Ocean Beach · Atlantic Ave，屋顶。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-americas-next-top-hooker-kalvyn-standard",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-americas-next-top-hooker-kalvyn-standard.webp",
+            "alt": "Kalvyn 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-americas-next-top-hooker-collectible-card-set-locations/"
+          }
+        ],
+        "note": "这是同一卡款的多个位置，集齐进度只增加一次。"
+      },
+      {
+        "name": "Sapphire（铜）",
+        "location": "Ambrosia · Sycamore Ave，桌子。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-americas-next-top-hooker-sapphire-bronze"
+      },
+      {
+        "name": "Sapphire（金）",
+        "location": "Grassrivers · 中央道路，石塔。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-americas-next-top-hooker-sapphire-gold"
+      },
+      {
+        "name": "Sapphire（银）",
+        "location": "Moreau · MacAlister 矿场，压扁的汽车后备箱。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-americas-next-top-hooker-sapphire-silver"
+      },
+      {
+        "name": "Skyla",
+        "location": "Tequesta · SW 4th Ave，椅子。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-americas-next-top-hooker-skyla-standard"
+      }
+    ]
+  },
+  {
+    "id": "cards-delights-dancers",
+    "title": "Delights 舞者 · Delights Dancers",
+    "total": 18,
+    "unit": "张",
+    "description": "本组收录Delights 夜总会的舞者卡。按区域和现场标志查找，卡名保留英文，方便对照游戏的收藏菜单。",
+    "sourceName": "GTA6.fr 地区图鉴",
+    "sourceUrl": "https://www.gta6.fr/guide/cartes-a-collectionner.html#delights-dancers",
+    "items": [
+      {
+        "name": "Amber",
+        "location": "伦纳德县南部 · Agricore 矿场，塔楼；另一个拾取点在Draper Island · 南侧的岛上道路，岗亭旁的黄色电话亭。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091898",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-delights-dancers-amber-standard",
+        "videoUrl": "https://www.youtube.com/watch?v=dNvl2L4EH4Y&t=88s",
+        "videoCredit": "JFL VIDEOS",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-delights-dancers-amber-standard.webp",
+            "alt": "Amber 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/"
+          }
+        ],
+        "note": "GTA Six Map 把此图钉划入 Belville，可用街名、现场物件和录像比对。 这是同一卡款的多个位置，集齐进度只增加一次。"
+      },
+      {
+        "name": "Chip",
+        "location": "Watson Bay · Kingston Rd，卫生间。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091899",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-delights-dancers-chip-standard",
+        "videoUrl": "https://www.youtube.com/watch?v=dNvl2L4EH4Y&t=76s",
+        "videoCredit": "JFL VIDEOS"
+      },
+      {
+        "name": "Cleo",
+        "location": "Kalaga Reservoir · 水库南端，蓄电池。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091900",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-delights-dancers-cleo-standard",
+        "videoUrl": "https://www.youtube.com/watch?v=dNvl2L4EH4Y&t=108s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Fairyland Forest，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Crystal",
+        "location": "Downtown · East Royale St，椅子。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091901",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-delights-dancers-crystal-standard",
+        "videoUrl": "https://www.youtube.com/watch?v=dNvl2L4EH4Y&t=4s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Shoreline，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Cyrus",
+        "location": "VCIA · Park Apartments，冰箱。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091902",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-delights-dancers-cyrus-standard",
+        "videoUrl": "https://www.youtube.com/watch?v=dNvl2L4EH4Y&t=10s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Little Cuba，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Daisy",
+        "location": "La Perle · 北部的 Xero 加油站，小厨房的公告板。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091903",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-delights-dancers-daisy-standard",
+        "videoUrl": "https://www.youtube.com/watch?v=dNvl2L4EH4Y&t=16s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Bohemia，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Harley",
+        "location": "Port Gellhorn · Delights Cabaret，卡座。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091904",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-delights-dancers-harley-standard",
+        "videoUrl": "https://www.youtube.com/watch?v=dNvl2L4EH4Y&t=94s",
+        "videoCredit": "JFL VIDEOS",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-delights-dancers-harley-standard.webp",
+            "alt": "Harley 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Jason",
+        "location": "Port Gellhorn · Delights Cabaret，卫生间。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091905",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-delights-dancers-jason-standard",
+        "videoUrl": "https://www.youtube.com/watch?v=dNvl2L4EH4Y&t=102s",
+        "videoCredit": "JFL VIDEOS"
+      },
+      {
+        "name": "Kandi",
+        "location": "Little Cuba · Northbrook Dr，卫生间。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091906",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-delights-dancers-kandi-standard",
+        "videoUrl": "https://www.youtube.com/watch?v=dNvl2L4EH4Y&t=24s",
+        "videoCredit": "JFL VIDEOS"
+      },
+      {
+        "name": "Lance",
+        "location": "Vice Beach · 南海岸，救生站的办公桌。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091907",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-delights-dancers-lance-standard",
+        "videoUrl": "https://www.youtube.com/watch?v=dNvl2L4EH4Y&t=30s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Dalton Island，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Lucky",
+        "location": "La Perle · Caldonia Blvd，卧室。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091908",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-delights-dancers-lucky-standard",
+        "videoUrl": "https://www.youtube.com/watch?v=dNvl2L4EH4Y&t=36s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Bohemia，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Mario",
+        "location": "VCIA · Vice-Dale County Water and Sewage，屋顶。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091909",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-delights-dancers-mario-standard",
+        "videoUrl": "https://www.youtube.com/watch?v=dNvl2L4EH4Y&t=42s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Peacock Bay，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Nevaeh",
+        "location": "Bonanza · 山坡，破旧谷仓内的工作台。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091910",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-delights-dancers-nevaeh-standard",
+        "videoUrl": "https://www.youtube.com/watch?v=dNvl2L4EH4Y&t=114s",
+        "videoCredit": "JFL VIDEOS",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-delights-dancers-nevaeh-standard.webp",
+            "alt": "Nevaeh 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/"
+          }
+        ],
+        "note": "GTA Six Map 把此图钉划入 Redhill，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Nicole",
+        "location": "Hamlet · Formosa Ave，桌子。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091911",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-delights-dancers-nicole-standard",
+        "videoUrl": "https://www.youtube.com/watch?v=dNvl2L4EH4Y&t=50s",
+        "videoCredit": "JFL VIDEOS"
+      },
+      {
+        "name": "Perla",
+        "location": "Balsero · 铁路编组场，控制楼的配电箱。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091912",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-delights-dancers-perla-standard",
+        "videoUrl": "https://www.youtube.com/watch?v=dNvl2L4EH4Y&t=56s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Belville，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Thelma",
+        "location": "Key Lento · 从 Donnie 的拖车向东北走，登塔后寻找控制室里的办公桌。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091913",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-delights-dancers-thelma-standard",
+        "videoUrl": "https://www.youtube.com/watch?v=dNvl2L4EH4Y&t=82s",
+        "videoCredit": "JFL VIDEOS"
+      },
+      {
+        "name": "Tracy",
+        "location": "Salton · 沿 Westbrook Dr 到水务局，绕到临河一侧，爬外梯进楼上储藏室。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091914",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-delights-dancers-tracy-standard",
+        "videoUrl": "https://www.youtube.com/watch?v=dNvl2L4EH4Y&t=62s",
+        "videoCredit": "JFL VIDEOS",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-delights-dancers-tracy-standard.webp",
+            "alt": "Tracy 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/"
+          }
+        ],
+        "note": "GTA Six Map 把此图钉划入 Little Cuba，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Vicki",
+        "location": "Gellhorn · Starlet Motel，卫生间；另一个拾取点在Southside · SW 10th Ave，椅子。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091915",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-delights-dancers-vicki-standard",
+        "videoUrl": "https://www.youtube.com/watch?v=dNvl2L4EH4Y&t=68s",
+        "videoCredit": "JFL VIDEOS",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-delights-dancers-vicki-standard.webp",
+            "alt": "Vicki 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/"
+          }
+        ],
+        "note": "GTA Six Map 把此图钉划入 Peacock Bay，可用街名、现场物件和录像比对。 这是同一卡款的多个位置，集齐进度只增加一次。"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=dNvl2L4EH4Y"
+  },
+  {
+    "id": "cards-jack-of-hearts-dancers",
+    "title": "红心杰克舞者 · Jack of Hearts Dancers",
+    "total": 36,
+    "unit": "张",
+    "description": "本组收录Jack of Hearts 夜总会的舞者卡。按区域和现场标志查找，卡名保留英文，方便对照游戏的收藏菜单。",
+    "sourceName": "GTA6.fr 地区图鉴",
+    "sourceUrl": "https://www.gta6.fr/guide/cartes-a-collectionner.html#jack-of-hearts-dancers",
+    "items": [
+      {
+        "name": "Brianna Blue（深红）",
+        "location": "Pelican Valley · 西北岛屿，棚屋里的架子。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091862",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-brianna-blue-dark-red",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=74s",
+        "videoCredit": "JFL VIDEOS",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-jack-of-hearts-dancers-brianna-blue-dark-red.webp",
+            "alt": "Brianna Blue 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/"
+          }
+        ],
+        "note": "GTA Six Map 把此图钉划入 Grassrivers，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Brianna Blue（粉）",
+        "location": "Moreau · Rockledge Rd，椅子。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091863",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-brianna-blue-pink",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=204s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Redhill，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Brianna Blue（紫）",
+        "location": "Capri · Xero on US-183，员工休息室的公告板。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091864",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-brianna-blue-purple",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=82s",
+        "videoCredit": "JFL VIDEOS"
+      },
+      {
+        "name": "Christel（深红）",
+        "location": "La Perle · NW 9th Ave，屋顶。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091865",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-christel-dark-red",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=4s",
+        "videoCredit": "JFL VIDEOS",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-jack-of-hearts-dancers-christel-dark-red.webp",
+            "alt": "Christel 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/"
+          }
+        ],
+        "note": "GTA Six Map 把此图钉划入 Bohemia，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Christel（粉）",
+        "location": "Salton · NW 15th Ave，卫生间。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091866",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-christel-pink",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=10s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Little Cuba，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Christel（紫）",
+        "location": "Ocean Beach · Shorefront Ave，椅子。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091867",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-christel-purple",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=16s",
+        "videoCredit": "JFL VIDEOS"
+      },
+      {
+        "name": "Jada Watts（铜）",
+        "location": "Port Gellhorn · Pennwort St，桌子。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091868",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-jada-watts-bronze",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=146s",
+        "videoCredit": "JFL VIDEOS"
+      },
+      {
+        "name": "Jada Watts（金）",
+        "location": "Gellhorn · CR 62，天线。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091869",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-jada-watts-gold",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=152s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Lollipop Ridge，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Jada Watts（银）",
+        "location": "Bobcat Key · 南海岸，钓鱼造型的花园小矮人。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091870",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-jada-watts-silver",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=88s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Watson Bay，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Jemila（深红）",
+        "location": "Rockridge · NW 10th Ave，阳台。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091871",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-jemila-dark-red",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=22s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Little Cuba，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Jemila（粉）",
+        "location": "Peacock Bay · SW 5th Ave，屋顶。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091872",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-jemila-pink",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=30s",
+        "videoCredit": "JFL VIDEOS"
+      },
+      {
+        "name": "Jemila（紫）",
+        "location": "Fairbanks Pharmacy · Fairbanks 药店，后楼梯。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091873",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-jemila-purple",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=36s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Vice Beach，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Kadisha（深红）",
+        "location": "马里亚纳县北部 · Breakwater 采石场以南，铁路车厢。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091874",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-kadisha-dark-red",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=94s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Goliath，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Kadisha（粉）",
+        "location": "VCIA · SW 19th St，床垫。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091875",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-kadisha-pink",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=42s",
+        "videoCredit": "JFL VIDEOS",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-jack-of-hearts-dancers-kadisha-pink.webp",
+            "alt": "Kadisha 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/"
+          }
+        ],
+        "note": "GTA Six Map 把此图钉划入 Little Cuba，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Kadisha（紫）",
+        "location": "Gellhorn · Butternut Rd，车库。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091876",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-kadisha-purple",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=160s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Lollipop Ridge，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Kelly（深红）",
+        "location": "Port Gellhorn · Gellhorn Ave，拖车屋内的抽屉柜。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091877",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-kelly-dark-red",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=166s",
+        "videoCredit": "JFL VIDEOS"
+      },
+      {
+        "name": "Kelly（粉）",
+        "location": "Belville · Caledonia Blvd，卫生间。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091878",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-kelly-pink",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=120s",
+        "videoCredit": "JFL VIDEOS"
+      },
+      {
+        "name": "Kelly（紫）",
+        "location": "Tequesta · I-97，椅子。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091879",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-kelly-purple",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=48s",
+        "videoCredit": "JFL VIDEOS",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-jack-of-hearts-dancers-kelly-purple.webp",
+            "alt": "Kelly 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/"
+          }
+        ],
+        "note": "GTA Six Map 把此图钉划入 Tequesta Retreat，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Lexi Campbell（铜）",
+        "location": "伦纳德县北部 · 卡拉加山公园边界，地堡里的床垫。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091880",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-lexi-campbell-bronze",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=212s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Fairyland Forest，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Lexi Campbell（金）",
+        "location": "Port Gellhorn · Gellhorn Ave，保险柜。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091881",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-lexi-campbell-gold",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=172s",
+        "videoCredit": "JFL VIDEOS"
+      },
+      {
+        "name": "Lexi Campbell（银）",
+        "location": "Buckskin Swamp · Cargo Rd，书桌。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091882",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-lexi-campbell-silver",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=178s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Buckskin，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Malena（深红）",
+        "location": "Belville · Prosperity St，工作台。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091883",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-malena-dark-red",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=126s",
+        "videoCredit": "JFL VIDEOS",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-jack-of-hearts-dancers-malena-dark-red.webp",
+            "alt": "Malena 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Malena（粉）",
+        "location": "卡拉加山国家公园 · 东北山地，森林防火瞭望塔。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091884",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-malena-pink",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=218s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Fairyland Forest，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Malena（紫）",
+        "location": "Emerald Springs · Hickory Rd，楼梯。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091885",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-malena-purple",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=186s",
+        "videoCredit": "JFL VIDEOS"
+      },
+      {
+        "name": "MonaLi$a（铜）",
+        "location": "凯利县南部 · 南部徒步道，男厕所。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091886",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-monalisa-bronze",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=192s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Buckskin，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "MonaLi$a（金）",
+        "location": "Abismo Key · Abismo Key，椅子。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091887",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-monalisa-gold",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=100s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Leonida Keys，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "MonaLi$a（银）",
+        "location": "Featherstone Islands · 东南侧岛屿，北岸的货轮残骸。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091888",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-monalisa-silver",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=224s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Alligator Point，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Pricilla Pace（铜）",
+        "location": "卡拉加山国家公园 · Sassafrass Rd，住宅。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091889",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-pricilla-pace-bronze",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=230s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Fairyland Forest，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Pricilla Pace（金）",
+        "location": "Capri · Sweetbay Rd，塔楼。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091890",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-pricilla-pace-gold",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=108s",
+        "videoCredit": "JFL VIDEOS"
+      },
+      {
+        "name": "Pricilla Pace（银）",
+        "location": "Permit Keys · 中间的岛屿，北侧沙滩的换书箱。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091891",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-pricilla-pace-silver",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=114s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Leonida Keys，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Vanessa（铜）",
+        "location": "伦纳德县北部 · 北部农场，独立厕所。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091892",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-vanessa-bronze",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=134s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Fairyland Forest，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Vanessa（金）",
+        "location": "Bayside · Velo Fino Dr，保险柜。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091893",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-vanessa-gold",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=56s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Bohemia，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Vanessa（银）",
+        "location": "Salton · SW 8th Ave，屋顶。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091894",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-vanessa-silver",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=62s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Peacock Bay，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Zaria RI RI Luckett（铜）",
+        "location": "Balsero · SR-25，广告牌。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091895",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-zaria-ri-ri-luckett-bronze",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=68s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Little Cuba，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Zaria RI RI Luckett（金）",
+        "location": "Little Hardin Island · 南部半岛，沙地上的椅子。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091896",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-zaria-ri-ri-luckett-gold",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=140s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Peanut Island，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Zaria RI RI Luckett（银）",
+        "location": "Port Gellhorn · 南部，废弃的黄色火车车厢。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091897",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-jack-of-hearts-dancers-zaria-ri-ri-luckett-silver",
+        "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U&t=198s",
+        "videoCredit": "JFL VIDEOS"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=deway4CZA1U"
+  },
+  {
+    "id": "cards-nine1nine-dancers",
+    "title": "Nine1Nine 舞者 · Nine1Nine Dancers",
+    "total": 36,
+    "unit": "张",
+    "description": "本组收录Nine1Nine 夜总会的舞者卡。按区域和现场标志查找，卡名保留英文，方便对照游戏的收藏菜单。",
+    "sourceName": "GTA6.fr 地区图鉴",
+    "sourceUrl": "https://www.gta6.fr/guide/cartes-a-collectionner.html#nine1nine-dancers",
+    "items": [
+      {
+        "name": "Aimie（深红）",
+        "location": "Buckskin Swamp · 沼泽地，野餐区的长椅。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091916",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-aimie-dark-red",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=140s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Emerald Springs，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Aimie（粉）",
+        "location": "Key Lento · 酒吧卫生间的隔间内。卡面写作 Aimie，部分地图使用 Amie。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091917",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-aimie-pink",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=88s",
+        "videoCredit": "JFL VIDEOS"
+      },
+      {
+        "name": "Aimie（紫）",
+        "location": "Capri · Vela Rota Dr，住宅。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091918",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-aimie-purple",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=94s",
+        "videoCredit": "JFL VIDEOS"
+      },
+      {
+        "name": "Braelynn（深红）",
+        "location": "凯利县北部 · 土路，天文台顶层。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091919",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-braelynn-dark-red",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=146s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Mount Kalaga，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Braelynn（粉）",
+        "location": "Gellhorn · Gellhorn Raceway，Xero Gas 招牌。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091920",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-braelynn-pink",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=152s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Capri，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Braelynn（紫）",
+        "location": "Millport · Bear Hollow Dr，床垫。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091921",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-braelynn-purple",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=192s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 St. Joseph，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Chrissie（深红）",
+        "location": "Moreau · MacAlister 矿场，洞里的红毛毯。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091922",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-chrissie-dark-red",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=198s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Redhill，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Chrissie（粉）",
+        "location": "Port Gellhorn · Baywood Rd，红色拖车里的扶手椅。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091923",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-chrissie-pink",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=160s",
+        "videoCredit": "JFL VIDEOS"
+      },
+      {
+        "name": "Chrissie（紫）",
+        "location": "Manifest Canyon · 铁路沿线，洞穴营地。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091924",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-chrissie-purple",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=166s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Bridge Ridge，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Clarissa（铜）",
+        "location": "Little Cuba · NW 3rd Ave，椅子。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091925",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-clarissa-bronze",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=4s",
+        "videoCredit": "JFL VIDEOS"
+      },
+      {
+        "name": "Clarissa（金）",
+        "location": "马里亚纳县北部 · Leonida Industrial Services，躺椅。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091926",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-clarissa-gold",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=100s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Goliath，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Clarissa（银）",
+        "location": "Capri · 西北半岛，黄色别墅的车库。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091927",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-clarissa-silver",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=108s",
+        "videoCredit": "JFL VIDEOS"
+      },
+      {
+        "name": "Georgia（深红）",
+        "location": "Millport · Forest Mill Rd，躺椅。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091928",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-georgia-dark-red",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=204s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 St. Joseph，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Georgia（粉）",
+        "location": "La Perle · NW 11th St，床垫。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091929",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-georgia-pink",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=10s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Little Cuba，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Georgia（紫）",
+        "location": "Key Lento · 在 Sunbelt Hwy 找到 Steven Strachan Construction，绕到主楼背后的储藏区检查箱子。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091930",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-georgia-purple",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=114s",
+        "videoCredit": "JFL VIDEOS"
+      },
+      {
+        "name": "Jesenia（铜）",
+        "location": "Balsero · SR-120，躺椅。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091931",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-jesenia-bronze",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=16s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Belville，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Jesenia（金）",
+        "location": "Vespucci Island · 西北海岸，别墅里的电视柜。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091932",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-jesenia-gold",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=22s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Rialto Islands，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Jesenia（银）",
+        "location": "Permit Keys · 北岸外的沙洲，遮阳伞。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091933",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-jesenia-silver",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=120s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Leonida Keys，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Julia（铜）",
+        "location": "Wild Hog Point · 机场跑道区，控制塔上的小屋。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091934",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-julia-bronze",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=172s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Port Gellhorn，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Julia（金）",
+        "location": "Ocean Beach · Huevo St，屋顶。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091935",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-julia-gold",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=30s",
+        "videoCredit": "JFL VIDEOS"
+      },
+      {
+        "name": "Julia（银）",
+        "location": "Peacock Bay · SW 5th Ave，屋顶。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091936",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-julia-silver",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=36s",
+        "videoCredit": "JFL VIDEOS"
+      },
+      {
+        "name": "Lavinia（深红）",
+        "location": "Draper Island · Xero Draper Refinery Engineering Maintenance，书桌。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091937",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-lavinia-dark-red",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=178s",
+        "videoCredit": "JFL VIDEOS"
+      },
+      {
+        "name": "Lavinia（粉）",
+        "location": "Millport · Chestnut Dr，木桶。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091938",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-lavinia-pink",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=212s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 St. Joseph，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Lavinia（紫）",
+        "location": "Moreau · 南部河流，损坏的红色铁路车厢。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091939",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-lavinia-purple",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=218s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Redhill，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Lenora（深红）",
+        "location": "Tequesta Retreat · Bayside Dr，沙发。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091940",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-lenora-dark-red",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=42s",
+        "videoCredit": "JFL VIDEOS"
+      },
+      {
+        "name": "Lenora（粉）",
+        "location": "Rockridge · Rialto Cswy，桌子。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091941",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-lenora-pink",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=48s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Little Cuba，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Lenora（紫）",
+        "location": "Tequesta · SW 4th Ave，楼梯。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091942",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-lenora-purple",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=56s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Little Cuba，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Louise（铜）",
+        "location": "Salton · Westbrook Dr，屋顶。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091943",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-louise-bronze",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=62s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Little Cuba，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Louise（金）",
+        "location": "Balsero · NW 15th Ave，塔楼。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091944",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-louise-gold",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=68s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Little Cuba，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Louise（银）",
+        "location": "Belville · Leonida 湖东南侧，休息区厕所。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091945",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-louise-silver",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=126s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Lake Leonida，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Meghan（铜）",
+        "location": "Crosstown · NE 3rd Ave，置物架。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091946",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-meghan-bronze",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=74s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Bohemia，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Meghan（金）",
+        "location": "US-183 · US-183，塔楼。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091947",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-meghan-gold",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=186s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Buckskin，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Meghan（银）",
+        "location": "Waning Sands · 南侧海堤，床垫旁的花园小矮人摆件。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091948",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-meghan-silver",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=134s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Osborn Reef，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Serena（铜）",
+        "location": "卡拉加山国家公园 · Forest Mill Rd，沙发。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091949",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-serena-bronze",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=224s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Fairyland Forest，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Serena（金）",
+        "location": "Peacock Estates · Palladia Ln，车库。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091950",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-serena-gold",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=82s",
+        "videoCredit": "JFL VIDEOS",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-nine1nine-dancers-serena-gold.webp",
+            "alt": "Serena 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/"
+          }
+        ],
+        "note": "GTA Six Map 把此图钉划入 Peacock Bay，可用街名、现场物件和录像比对。"
+      },
+      {
+        "name": "Serena（银）",
+        "location": "Grayson · Grayson 西南海滩，棕色扶手椅。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091951",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-nine1nine-dancers-serena-silver",
+        "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols&t=230s",
+        "videoCredit": "JFL VIDEOS",
+        "note": "GTA Six Map 把此图钉划入 Redhill，可用街名、现场物件和录像比对。"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=aJ64tOXDols"
+  },
+  {
+    "id": "cards-the-legends-of-ratface",
+    "title": "Ratface 漫画传奇 · The Legends of Ratface",
+    "total": 36,
+    "unit": "张",
+    "description": "本组收录漫画角色卡。按区域和现场标志查找，卡名保留英文，方便对照游戏的收藏菜单。",
+    "sourceName": "GTA6.fr 地区图鉴",
+    "sourceUrl": "https://www.gta6.fr/guide/cartes-a-collectionner.html#the-legends-of-ratface",
+    "items": [
+      {
+        "name": "Captain Krueks（蓝）",
+        "location": "La Perle · Del Rio Blvd，停车区。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-captain-krueks-blue",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-the-legends-of-ratface-captain-krueks-blue.webp",
+            "alt": "Captain Krueks 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/"
+          }
+        ],
+        "note": "PowerPyx 将角色拼为 Captain Kreuks。"
+      },
+      {
+        "name": "Captain Krueks（酒红）",
+        "location": "Corsair Key · Ocean Sound Rd，售货机。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-captain-krueks-burgundy"
+      },
+      {
+        "name": "Captain Krueks（紫）",
+        "location": "La Perle · NW 11th Pl，住宅。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-captain-krueks-purple"
+      },
+      {
+        "name": "Death of Swallow（蓝）",
+        "location": "Key Lento · Surfside Dr，书架。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-death-of-swallow-blue"
+      },
+      {
+        "name": "Death of Swallow（酒红）",
+        "location": "Southside · SW 9th Ave，住宅。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-death-of-swallow-burgundy"
+      },
+      {
+        "name": "Death of Swallow（紫）",
+        "location": "Crosstown · NW 8th St，酒店。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-death-of-swallow-purple"
+      },
+      {
+        "name": "Diddler（蓝）",
+        "location": "Gloriana Key · 海湾，看台下的储物柜。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-diddler-blue"
+      },
+      {
+        "name": "Diddler（酒红）",
+        "location": "Capri · Terrapin Rd，塔楼。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-diddler-burgundy"
+      },
+      {
+        "name": "Diddler（紫）",
+        "location": "Crosstown · NE 2nd Ave，广告牌。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-diddler-purple"
+      },
+      {
+        "name": "Disastrous Duo（蓝）",
+        "location": "Ambrosia · Cedar St，屋顶。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-disastrous-duo-blue"
+      },
+      {
+        "name": "Disastrous Duo（酒红）",
+        "location": "凯利县南部 · 西海滩，沙发和板条箱。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-disastrous-duo-burgundy"
+      },
+      {
+        "name": "Disastrous Duo（紫）",
+        "location": "马里亚纳县北部 · Terrapin Rd，露台。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-disastrous-duo-purple"
+      },
+      {
+        "name": "iFred（蓝）",
+        "location": "Downtown · Tamarro Spritz，码头。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-ifred-blue"
+      },
+      {
+        "name": "iFred（酒红）",
+        "location": "Watson Bay · Kingston Rd，谷仓。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-ifred-burgundy"
+      },
+      {
+        "name": "iFred（紫）",
+        "location": "Balsero · NW 21st Pl，书架。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-ifred-purple"
+      },
+      {
+        "name": "Illuminaughty（蓝）",
+        "location": "Hamlet · Formosa Ave，冰箱。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-illuminaughty-blue"
+      },
+      {
+        "name": "Illuminaughty（酒红）",
+        "location": "Stockyard · NE 5th Ave，屋顶。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-illuminaughty-burgundy"
+      },
+      {
+        "name": "Illuminaughty（紫）",
+        "location": "Belville · Grace Ave，车库。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-illuminaughty-purple",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-the-legends-of-ratface-illuminaughty-purple.webp",
+            "alt": "Illuminaughty 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Ratface（蓝）",
+        "location": "Gullet Marsh · Marshland Animal Park，蟒蛇展区。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-ratface-blue"
+      },
+      {
+        "name": "Ratface（酒红）",
+        "location": "Capri · Coconut Cove Ct，屋顶。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-ratface-burgundy"
+      },
+      {
+        "name": "Ratface（紫）",
+        "location": "卢默克斯县东部 · Tidewater Dr，住宅。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-ratface-purple"
+      },
+      {
+        "name": "Silver Age Betrayal（蓝）",
+        "location": "Ocean Beach · LTD, Seaview Blvd，微波炉。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-silver-age-betrayal-blue"
+      },
+      {
+        "name": "Silver Age Betrayal（酒红）",
+        "location": "Bobcat Key · Loggerhead Rd，卫生间。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-silver-age-betrayal-burgundy"
+      },
+      {
+        "name": "Silver Age Betrayal（紫）",
+        "location": "Watson Bay · Buckeye Rd，住宅。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-silver-age-betrayal-purple"
+      },
+      {
+        "name": "Swallow（蓝）",
+        "location": "Salton · SW 6th St，露台。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-swallow-blue"
+      },
+      {
+        "name": "Swallow（酒红）",
+        "location": "Salton · Vice City Airport Village，车站。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-swallow-burgundy"
+      },
+      {
+        "name": "Swallow（紫）",
+        "location": "Port Gellhorn · Gellhorn Ave，拖车屋内的磁带架。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-swallow-purple"
+      },
+      {
+        "name": "The Ratster（蓝）",
+        "location": "Capri · LTD, Vela Rota Dr，微波炉。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-the-ratster-blue"
+      },
+      {
+        "name": "The Ratster（酒红）",
+        "location": "卢默克斯县东部 · 南部，下水道入口的铁门。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-the-ratster-burgundy"
+      },
+      {
+        "name": "The Ratster（紫）",
+        "location": "Buckskin Swamp · 爬到沼泽瞭望塔顶部，在栏杆上找卡。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-the-ratster-purple",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-the-legends-of-ratface-the-ratster-purple.webp",
+            "alt": "The Ratster 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Todd（蓝）",
+        "location": "Tequesta · Xero, Bayside Dr，杂物柜。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-todd-blue"
+      },
+      {
+        "name": "Todd（酒红）",
+        "location": "Waning Sands · Fairview Dr，桌子。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-todd-burgundy"
+      },
+      {
+        "name": "Todd（紫）",
+        "location": "Richard Barebone State Park · 南海滩，瞭望塔。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-todd-purple"
+      },
+      {
+        "name": "Wokester（蓝）",
+        "location": "Key Lento · Sunbelt Hwy，长椅。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-wokester-blue",
+        "videoUrl": "https://www.youtube.com/watch?v=Eiyp9WgH5uI&t=10s",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-the-legends-of-ratface-wokester-blue.webp",
+            "alt": "Wokester 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Wokester（酒红）",
+        "location": "Watson Bay · Seabell Ave，文件柜。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-wokester-burgundy"
+      },
+      {
+        "name": "Wokester（紫）",
+        "location": "La Perle · Del Rio Blvd，置物架。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-the-legends-of-ratface-wokester-purple"
+      }
+    ]
+  },
+  {
+    "id": "cards-right-wing-americas-hero",
+    "title": "Right Wing 漫画 · Right Wing: America's Hero",
+    "total": 36,
+    "unit": "张",
+    "description": "本组收录漫画角色卡。按区域和现场标志查找，卡名保留英文，方便对照游戏的收藏菜单。",
+    "sourceName": "GTA6.fr 地区图鉴",
+    "sourceUrl": "https://www.gta6.fr/guide/cartes-a-collectionner.html#right-wing-americas-hero",
+    "items": [
+      {
+        "name": "Flamer（蓝）",
+        "location": "Catalan Key · 北部码头，栏杆。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-flamer-blue"
+      },
+      {
+        "name": "Flamer（红）",
+        "location": "Grayson · Williams Guest House，书架。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-flamer-red",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-right-wing-americas-hero-flamer-red.webp",
+            "alt": "Flamer 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-right-wing-americas-hero-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Flamer（白）",
+        "location": "Watson Bay · Paradise RV Park，卫生间。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-flamer-white",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-right-wing-americas-hero-flamer-white.webp",
+            "alt": "Flamer 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-right-wing-americas-hero-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Flamer & Right Wing（蓝）",
+        "location": "Ambrosia · Xero Food Mart，书桌。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-flamer-right-wing-blue"
+      },
+      {
+        "name": "Flamer & Right Wing（红）",
+        "location": "Capri · 北部，废弃办公楼入口上方。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-flamer-right-wing-red"
+      },
+      {
+        "name": "Flamer & Right Wing（白）",
+        "location": "Waning Sands · 南部白色房屋，车库的钥匙挂架。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-flamer-right-wing-white"
+      },
+      {
+        "name": "Great Uncle Sam（蓝）",
+        "location": "伦纳德县北部 · 农场对面，车库工作台。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-great-uncle-sam-blue"
+      },
+      {
+        "name": "Great Uncle Sam（红）",
+        "location": "Washington Beach (Oldby Island) · SW 4th St，卫生间。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-great-uncle-sam-red"
+      },
+      {
+        "name": "Great Uncle Sam（白）",
+        "location": "Ambrosia · Anakala Sam’s，入口栏杆。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-great-uncle-sam-white"
+      },
+      {
+        "name": "Great Uncle Sam & President Blunt（蓝）",
+        "location": "Balsero · Domestic Timbers，椅子。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-great-uncle-sam-president-blunt-blue"
+      },
+      {
+        "name": "Great Uncle Sam & President Blunt（红）",
+        "location": "Emerald Springs · Emerald Springs Dr，卫生间。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-great-uncle-sam-president-blunt-red"
+      },
+      {
+        "name": "Great Uncle Sam & President Blunt（白）",
+        "location": "Port Gellhorn · 北部的拖车屋，洗衣机。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-great-uncle-sam-president-blunt-white"
+      },
+      {
+        "name": "Immigrintasma（蓝）",
+        "location": "Ambrosia · 北部，画有美国国旗的水塔。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-immigrintasma-blue"
+      },
+      {
+        "name": "Immigrintasma（红）",
+        "location": "Abismo Key · Abismo Key，卫生间。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-immigrintasma-red"
+      },
+      {
+        "name": "Immigrintasma（白）",
+        "location": "La Perle · NW 10th Ave，冰箱。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-immigrintasma-white"
+      },
+      {
+        "name": "President Blunt（蓝）",
+        "location": "Port Gellhorn · Port Gellhorn，沙发。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-president-blunt-blue"
+      },
+      {
+        "name": "President Blunt（红）",
+        "location": "Port Gellhorn · I-404，广告牌。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-president-blunt-red"
+      },
+      {
+        "name": "President Blunt（白）",
+        "location": "Capri · Cor Blimey!，餐厅。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-president-blunt-white"
+      },
+      {
+        "name": "President Quinn（蓝）",
+        "location": "卢默克斯县东部 · US-628，广告牌。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-president-quinn-blue"
+      },
+      {
+        "name": "President Quinn（红）",
+        "location": "Hamlet · Vine St，屋顶。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-president-quinn-red"
+      },
+      {
+        "name": "President Quinn（白）",
+        "location": "卡拉加山国家公园 · 西南的猎人仓库，电脑。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-president-quinn-white"
+      },
+      {
+        "name": "Right Wing（蓝）",
+        "location": "Gellhorn · Leonida 州立监狱西边，旧塔。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-right-wing-blue"
+      },
+      {
+        "name": "Right Wing（红）",
+        "location": "Bayside · Bayside Apartments，桌子；另一个拾取点在Grassrivers · US-82，置物架。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-right-wing-red",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-right-wing-americas-hero-right-wing-red.webp",
+            "alt": "Right Wing 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-right-wing-americas-hero-collectible-card-set-locations/"
+          }
+        ],
+        "note": "这是同一卡款的多个位置，集齐进度只增加一次。"
+      },
+      {
+        "name": "Right Wing（白）",
+        "location": "卡拉加山国家公园 · Forest Mill Rd，露台。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-right-wing-white"
+      },
+      {
+        "name": "Right Wing vs Left Wing（蓝）",
+        "location": "Watson Bay · Beachie’s，后露台上的木桶。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-right-wing-vs-left-wing-blue"
+      },
+      {
+        "name": "Right Wing vs Left Wing（红）",
+        "location": "Port Gellhorn · 废弃游乐园，碰碰车。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-right-wing-vs-left-wing-red"
+      },
+      {
+        "name": "Right Wing vs Left Wing（白）",
+        "location": "Millport · 北侧工地，卫生间。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-right-wing-vs-left-wing-white"
+      },
+      {
+        "name": "Right Wing's Truck（蓝）",
+        "location": "Ambrosia · Ambrosia Raceway，置物架。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-right-wings-truck-blue"
+      },
+      {
+        "name": "Right Wing's Truck（红）",
+        "location": "Frogswater · Thrillbilly Mud Club，上层看台。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-right-wings-truck-red"
+      },
+      {
+        "name": "Right Wing's Truck（白）",
+        "location": "Bluegrass · Farmers Walk，露台。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-right-wings-truck-white"
+      },
+      {
+        "name": "The Educated Woman（蓝）",
+        "location": "Crosstown · Globe Oil，书桌。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-the-educated-woman-blue"
+      },
+      {
+        "name": "The Educated Woman（红）",
+        "location": "Stockyard · 东侧屋顶，躺椅。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-the-educated-woman-red"
+      },
+      {
+        "name": "The Educated Woman（白）",
+        "location": "Key Lento · Scuttlebutt Dr，拖车屋的台阶。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-the-educated-woman-white",
+        "videoUrl": "https://www.youtube.com/watch?v=XuPp219DV2g&t=6s"
+      },
+      {
+        "name": "They（蓝）",
+        "location": "Little Cuba · NW 3rd St，冰箱。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-they-blue"
+      },
+      {
+        "name": "They（红）",
+        "location": "Balsero · Tisha-Wocka 市场，广告牌。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-they-red"
+      },
+      {
+        "name": "They（白）",
+        "location": "Peacock Bay · Aralia Court，冰箱。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-right-wing-americas-hero-they-white"
+      }
+    ]
+  },
+  {
+    "id": "cards-ed-comics-universe",
+    "title": "Ed Comics 漫画宇宙 · Ed Comics Universe",
+    "total": 36,
+    "unit": "张",
+    "description": "本组收录漫画角色卡。按区域和现场标志查找，卡名保留英文，方便对照游戏的收藏菜单。",
+    "sourceName": "GTA6.fr 地区图鉴",
+    "sourceUrl": "https://www.gta6.fr/guide/cartes-a-collectionner.html#ed-comics-universe",
+    "items": [
+      {
+        "name": "Capsule（浅蓝）",
+        "location": "Tequesta · SW 4th Ave，棋盘。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-capsule-light-blue"
+      },
+      {
+        "name": "Capsule（橙）",
+        "location": "Belville · 东海滩，停车场围栏。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-capsule-orange"
+      },
+      {
+        "name": "Capsule（粉）",
+        "location": "Ambrosia · Birch St，卫生间。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-capsule-pink"
+      },
+      {
+        "name": "Diagnosis（浅蓝）",
+        "location": "La Perle · I-97，厨房。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-diagnosis-light-blue"
+      },
+      {
+        "name": "Diagnosis（橙）",
+        "location": "Grassrivers · Grassrivers 游客中心，屋顶的鸟巢。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-diagnosis-orange"
+      },
+      {
+        "name": "Diagnosis（粉）",
+        "location": "Bluegrass · I-97，广告牌。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-diagnosis-pink"
+      },
+      {
+        "name": "Dr. Placebo（浅蓝）",
+        "location": "La Perle · NW 8th Ave，置物架。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-dr-placebo-light-blue",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-ed-comics-universe-dr-placebo-light-blue.webp",
+            "alt": "Dr. Placebo 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Dr. Placebo（橙）",
+        "location": "Vice-Dale 县西部 · Sallow Springs Dr，车库。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-dr-placebo-orange"
+      },
+      {
+        "name": "Dr. Placebo（粉）",
+        "location": "Bayside · 北部的 RON 加油站，仓储间的货架。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-dr-placebo-pink"
+      },
+      {
+        "name": "Femi-Nemesis（铜）",
+        "location": "Maroon Key · Aerostat Rd，塔楼。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-femi-nemesis-bronze"
+      },
+      {
+        "name": "Femi-Nemesis（金）",
+        "location": "La Perle · NW 11th St，商铺。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-femi-nemesis-gold"
+      },
+      {
+        "name": "Femi-Nemesis（银）",
+        "location": "VCIA · SW 19th St，拖车屋内的洗衣机。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-femi-nemesis-silver",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-ed-comics-universe-femi-nemesis-silver.webp",
+            "alt": "Femi-Nemesis 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Fornicator（浅蓝）",
+        "location": "King Gator 迷你高尔夫球场 · King Gator Adventure Golf，木桶。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-fornicator-light-blue"
+      },
+      {
+        "name": "Fornicator（橙）",
+        "location": "凯利县南部 · 北部的 Xero 加油站，侧门的垃圾桶。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-fornicator-orange"
+      },
+      {
+        "name": "Fornicator（粉）",
+        "location": "Gellhorn · Pitchpole Rd，沙发。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-fornicator-pink"
+      },
+      {
+        "name": "Funny Bones（浅蓝）",
+        "location": "Balsero · NW 24th Pl，厨房。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-funny-bones-light-blue"
+      },
+      {
+        "name": "Funny Bones（橙）",
+        "location": "Port Gellhorn · Old Post Rd，椅子。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-funny-bones-orange"
+      },
+      {
+        "name": "Funny Bones（粉）",
+        "location": "Hamlet · Globe Oil，卫生间。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-funny-bones-pink"
+      },
+      {
+        "name": "General Surgeon（浅蓝）",
+        "location": "Vice-Dale 县西部 · 24/7 店，车库的公告板。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-general-surgeon-light-blue"
+      },
+      {
+        "name": "General Surgeon（橙）",
+        "location": "Hamlet · Palmetto Ave，书桌。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-general-surgeon-orange"
+      },
+      {
+        "name": "General Surgeon（粉）",
+        "location": "Port Gellhorn · Orchard Ave，冰箱。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-general-surgeon-pink"
+      },
+      {
+        "name": "MR.I（浅蓝）",
+        "location": "Buckskin Swamp · Omega Pkwy，木桶。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-mr-i-light-blue"
+      },
+      {
+        "name": "MR.I（橙）",
+        "location": "Downtown · NE 1st Ave，椅子。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-mr-i-orange"
+      },
+      {
+        "name": "MR.I（粉）",
+        "location": "Decor District · NE 6th Ave，人行通道。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-mr-i-pink"
+      },
+      {
+        "name": "Ratface（铜）",
+        "location": "La Perle · NW 8th Ave，仓库。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-ratface-bronze",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-ed-comics-universe-ratface-bronze.webp",
+            "alt": "Ratface 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Ratface（金）",
+        "location": "Ocean Beach · Harborside Ave，屋顶。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-ratface-gold"
+      },
+      {
+        "name": "Ratface（银）",
+        "location": "Hamlet · Cicada Ave，屋顶。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-ratface-silver"
+      },
+      {
+        "name": "Rightwing（铜）",
+        "location": "Key Lento · Sunbelt Hwy，雕塑。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-rightwing-bronze"
+      },
+      {
+        "name": "Rightwing（金）",
+        "location": "VCIA · El Joven Blvd，长椅。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-rightwing-gold"
+      },
+      {
+        "name": "Rightwing（银）",
+        "location": "Peacock Bay · SW 5th Ave，板条箱。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-rightwing-silver"
+      },
+      {
+        "name": "Side Effect（浅蓝）",
+        "location": "Port Gellhorn · Crescent Ct，卧室。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-side-effect-light-blue",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-ed-comics-universe-side-effect-light-blue.webp",
+            "alt": "Side Effect 在原攻略中的实机画面",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Side Effect（橙）",
+        "location": "Rockridge · Northbrook Dr，卫生间。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-side-effect-orange"
+      },
+      {
+        "name": "Side Effect（粉）",
+        "location": "卢默克斯县东部 · Finn's Diner，加油站。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-side-effect-pink"
+      },
+      {
+        "name": "Vaccerine（浅蓝）",
+        "location": "Hamlet · I-97，广告牌。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-vaccerine-light-blue",
+        "videoUrl": "https://www.youtube.com/watch?v=wNR_U4BiiGI&t=9s"
+      },
+      {
+        "name": "Vaccerine（橙）",
+        "location": "Capri · South Cunningham Dr，屋顶。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-vaccerine-orange"
+      },
+      {
+        "name": "Vaccerine（粉）",
+        "location": "Grassrivers · US-82，置物架。",
+        "sourceUrl": "https://lorenzone.fr/blogs/news/gta-6-collectible-card-checklist-images-locations#card-ed-comics-universe-vaccerine-pink"
+      }
+    ]
+  }
+]

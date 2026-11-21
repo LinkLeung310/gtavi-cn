@@ -1,0 +1,45 @@
+.field-guide { padding: 30px 0 64px; color: #f5f3ff; }
+.field-path, .field-other { display: flex; flex-wrap: wrap; align-items: baseline; gap: .75rem; }
+.field-path { font-size: .875rem; color: #c1bfd2; }
+.field-guide a { color: #95ecf9; text-underline-offset: .19em; }
+.field-guide a:focus-visible { outline: 3px solid #ff86ca; outline-offset: 3px; }
+.field-heading { margin: 2.3rem 0 1.8rem; }
+.field-heading h1 { margin: .45rem 0 .8rem; font-size: clamp(2rem, 4.5vw, 3.5rem); line-height: 1.15; letter-spacing: -.035em; }
+.field-heading > p:last-child { max-width: 58rem; margin: 0; color: #d1cee0; font-size: 1rem; line-height: 1.8; }
+.field-meta { margin: 0; color: #ffa3d1; font-weight: 700; font-size: .875rem; line-height: 1.6; }
+.field-tools { display: flex; justify-content: space-between; align-items: end; flex-wrap: wrap; gap: .8rem; margin-bottom: 1.2rem; }
+.field-tools p { margin: 0; color: #bfbccd; }
+.field-tools label { display: grid; gap: .3rem; color: #d2cfdf; font-size: .875rem; }
+.field-tools input { padding: .72rem 1rem; width: min(100%, 22rem); font: inherit; color: #fff; background: #111827; border: 1px solid #798198; border-radius: 4px; }
+.field-tools input:focus-visible { outline: 2px solid #62e3ee; }
+.field-tools input::placeholder { color: #b3b6c7; }
+.field-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 285px), 1fr)); gap: 1.15rem; }
+.field-grid .field-card { display: flex; flex-direction: column; border: 1px solid #474258; border-radius: 5px; overflow: hidden; background: #121522; color: inherit; text-decoration: none; }
+.field-card:hover { border-color: #77d6e3; }
+.field-cover { width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; background: #121521; }
+.field-card > div { padding: 1rem 1.1rem 1.2rem; }
+.field-card h2 { margin: .25rem 0 .55rem; font-size: 1.27rem; line-height: 1.4; }
+.field-region { margin: 0; font-size: .9rem; color: #c6c3d3; }
+.field-route { display: grid; grid-template-columns: minmax(0,.85fr) minmax(0,1.15fr); gap: clamp(1.1rem,3vw,2.75rem); align-items: start; }
+.field-instructions h2 { margin: 0; padding: .7rem 0; border-top: 2px solid #ff72bb; font-size: 1.35rem; }
+.field-instructions ol { margin: .3rem 0 1.3rem; padding-inline-start: 1.55rem; }
+.field-instructions li { padding-left: .25rem; margin: 0 0 .85rem; color: #e3e1ee; line-height: 1.85; }
+.field-instructions li::marker { color: #93ebf5; font-weight: bold; }
+.field-result { padding: 1rem 1.2rem; border-left: 3px solid #83dce6; background: #14202e; }
+.field-result h3, .field-result p { margin: 0; }
+.field-result h3 { font-size: .95rem; color: #a6eff3; }
+.field-result p { margin-top: .4rem; font-size: 1rem; line-height: 1.75; }
+.field-citation { color: #c6c3d3; font-size: .9rem; }
+.field-photo { margin: 0 0 1.2rem; background: #111421; border: 1px solid #403f55; }
+.field-photo > a, .field-photo img { display: block; }
+.field-photo img { width: auto; height: auto; max-width: 100%; margin: auto; cursor: zoom-in; }
+.field-photo figcaption { display: grid; gap: .28rem; padding: .65rem .95rem; line-height: 1.65; font-size: .9rem; }
+.field-photo figcaption span + span { color: #b9b8c9; font-size: .8rem; }
+.field-other { margin-top: 1.8rem; padding-top: 1.2rem; border-top: 1px solid #424155; justify-content: space-between; }
+@media (max-width: 760px) {
+  .field-guide { padding-top: 20px; }
+  .field-heading { margin: 1.4rem 0; }
+  .field-route { grid-template-columns: minmax(0,1fr); }
+  .field-tools { align-items: start; flex-direction: column-reverse; }
+  .field-tools label, .field-tools input { width: 100%; }
+}

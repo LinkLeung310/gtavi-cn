@@ -1,0 +1,641 @@
+[
+  {
+    "id": "key-lento-killer-prom",
+    "title": "在海龟书箱读到《Killer Prom》",
+    "region": "马里亚纳县 · Key Lento",
+    "series": "街头换书点",
+    "intro": "沿 Dolphin Dr 找海龟造型的小书箱。它挨着住宅前院的马路，站在路边就能打开。",
+    "steps": [
+      "对照地图进入 Key Lento 的 Dolphin Dr 住宅区。看见院子里有剑鱼装饰和篮球架的人家后，沿街再数两栋房子。",
+      "在草坪和马路的交界找海龟。靠近龟壳里的书格，按互动提示查看，翻到《Killer Prom》的封面。"
+    ],
+    "confirmation": "在「进度 → 收藏 → 探索 → Book Swaps」查看已读数量。这个菜单只显示总数，回到书箱可核对书名。",
+    "sourceName": "Push Square",
+    "sourceUrl": "https://www.pushsquare.com/guides/gta-6-key-lento-collectibles-and-secrets-walkthrough",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-books-2-2.jpg",
+        "alt": "Dolphin Dr 道旁书箱在街区地图上的位置",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-book-swap-locations/",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-books-2-3.jpg",
+        "alt": "路边海龟书箱，书格藏在龟壳下",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-book-swap-locations/",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-books-2-4.jpg",
+        "alt": "从书箱取出的《Killer Prom》封面",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-book-swap-locations/",
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/discoveries/collect-books-2-3.jpg"
+  },
+  {
+    "id": "wreck-la-noche",
+    "title": "La Noche 沉船：木桶旁的紫宝石",
+    "region": "Key Lento 东南海域",
+    "series": "Kenton 沉船宝藏",
+    "intro": "这艘沉船有七件宝藏。紫宝石就在船体边缘，水下的网和木桶比地图上的圆圈更好认。",
+    "steps": [
+      "完成 Island Dreams 并收到 Kenton 的寻宝消息后，在地图上选 Nuestra Señora de la Noche。它在 Key Lento 尖端东南，位于 Abismo Key 潜点以北。",
+      "从租船码头带上潜水装备，下潜找到破船和渔网。沿外侧船板游到木桶，跟着探测器的绿色信号找 Treasure 提示。",
+      "拾取 Purple Gemstone 后再沿船体绕一周；这里还有一个使用 Open 提示的独立宝箱。"
+    ],
+    "confirmation": "本次拾取会计入地图上 La Noche 的七件宝藏进度。",
+    "sourceName": "GTA BOOM",
+    "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/discoveries/more-wreck-map.jpg",
+        "alt": "地图上的 La Noche 潜区及七件宝藏计数。",
+        "width": 1920,
+        "height": 1080,
+        "sourceName": "GTA BOOM",
+        "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/",
+        "sourceAssetUrl": "https://media.gtaboom.com/variants/1920/media/images/8b/91/wreck-map-035bfe1849bf27ef.jpg"
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/more-wreck-barrel.jpg",
+        "alt": "潜水灯照着船边木桶，海床上出现 Treasure 提示。",
+        "width": 1600,
+        "height": 900,
+        "sourceName": "GTA BOOM",
+        "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/",
+        "sourceAssetUrl": "https://media.gtaboom.com/variants/1600/media/images/4d/48/wreck-barrel-7b9d06763afbef12.jpg"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/discoveries/more-wreck-barrel.jpg"
+  },
+  {
+    "id": "belpoint-flamingo-dock",
+    "title": "贝尔角东南木栈桥的火烈鸟",
+    "region": "马里亚纳县 · Belpoint",
+    "series": "隐藏火烈鸟",
+    "intro": "图中的木栈桥从岛东南侧的沙滩伸入水面。这只火烈鸟在栈桥上，可以和附近住宅前的另一只分开收集。",
+    "steps": [
+      "沿 Belpoint 东南侧海岸抵达地图上朝东伸出的栈桥，从沙地走上木板。",
+      "沿木板找图中的粉色摆件。看清黑白相间的鸟喙后，在游戏里击碎摆件的躯干。"
+    ],
+    "confirmation": "摆件破碎、里面的包裹露出时即计入。首次找到后可在「进度 → 收藏 → 探索 → Cocaine Flamingos」查看数量。",
+    "sourceName": "PowerPyx",
+    "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-flamingo-6-2.jpg",
+        "alt": "Belpoint 东南侧伸入海面的木栈桥位置",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-flamingo-6-3.jpg",
+        "alt": "木栈桥上的火烈鸟摆件与周围环境",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/discoveries/collect-flamingo-6-3.jpg"
+  },
+  {
+    "id": "la-perle-sniper-playlist",
+    "title": "四张海报解锁 The Sniper of La Perle",
+    "region": "罪城 · La Perle、Crosstown",
+    "series": "隐藏歌单",
+    "intro": "把 La Perle 的三家店连起来走，再到 Crosstown 的俱乐部收尾。四张海报都需要扫描。",
+    "steps": [
+      "在 Aunt Zola’s Soul Food 餐馆扫描收银台旁的海报。",
+      "到 TWA Ponya Tattoo 纹身店，检查进门旁边的桌面，扫描第二张。",
+      "进 Drip Drops 服装店，在店员身边的柜台扫描第三张。",
+      "到 Crosstown 的 Jack of Hearts 俱乐部，上二楼进东侧录音间，扫描箱子上那一张。"
+    ],
+    "confirmation": "打开车载音响或耳机，在 On Demand 点播栏找到 The Sniper of La Perle 即为完成。若还没有出现，可按四张图逐店复查。",
+    "sourceName": "PowerPyx",
+    "sourceUrl": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-playlists-4.jpg",
+        "alt": "Aunt Zola’s 餐馆收银台旁的第一张海报",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-playlists-8.jpg",
+        "alt": "纹身店入口桌边的第二张海报",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-playlists-12.jpg",
+        "alt": "Drip Drops 柜台边的第三张海报",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-playlists-16.jpg",
+        "alt": "Jack of Hearts 二楼东侧录音间箱子上的海报",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/",
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/discoveries/collect-playlists-4.jpg"
+  },
+  {
+    "id": "watson-bay-wizards-ruin",
+    "title": "沃森湾的《The Wizard’s Ruin》在哪里",
+    "region": "马里亚纳县 · Watson Bay",
+    "series": "街头换书点",
+    "intro": "这本奇幻小说在一幢带台阶的小木屋外。书箱立在院子边，天色暗时容易和灌木混在一起。",
+    "steps": [
+      "在 Watson Bay 打开街区地图，按图找到靠近水边的路口。走进图中小屋前的空地，面对通往屋门的台阶。",
+      "观察台阶旁边的独立小书箱。靠近互动，核对封面全名 The Wizard’s Ruin: Loud Clap of the Night。"
+    ],
+    "confirmation": "打开封面后，在「进度 → 收藏 → 探索 → Book Swaps」核对换书点计数。",
+    "sourceName": "PowerPyx",
+    "sourceUrl": "https://www.powerpyx.com/gta-6-all-book-swap-locations/",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-books-1-2.jpg",
+        "alt": "沃森湾小屋附近的十字路口和书箱标记",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-book-swap-locations/",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-books-1-3.jpg",
+        "alt": "屋前台阶旁的小书箱",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-book-swap-locations/",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-books-1-4.jpg",
+        "alt": "《The Wizard’s Ruin》封面特写",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-book-swap-locations/",
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/discoveries/collect-books-1-3.jpg"
+  },
+  {
+    "id": "southside-thighlander",
+    "title": "Southside 黄顶书箱里的《Thighlander》",
+    "region": "怀斯戴尔县 · Southside",
+    "series": "街头换书点",
+    "intro": "这处书箱可以靠屋顶颜色辨认。小箱子有黄色尖顶，立在红褐色平房与人行道之间。",
+    "steps": [
+      "到 Southside，按地图标记走到路口附近的住宅。顺着临街一侧找低矮的红褐色房子。",
+      "走到黄色屋顶的书箱前，取出里面的书。副标题 A Tale of True Scotsmen 可以帮你确认读到了这一册。"
+    ],
+    "confirmation": "翻阅后查看「进度 → 收藏 → 探索 → Book Swaps」的已读数量。",
+    "sourceName": "PowerPyx",
+    "sourceUrl": "https://www.powerpyx.com/gta-6-all-book-swap-locations/",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-books-3-2.jpg",
+        "alt": "Southside 路口附近的书箱地图",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-book-swap-locations/",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-books-3-3.jpg",
+        "alt": "住宅前带黄色尖顶的换书箱",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-book-swap-locations/",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-books-3-4.jpg",
+        "alt": "从黄顶书箱取出的《Thighlander》",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-book-swap-locations/",
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/discoveries/collect-books-3-3.jpg"
+  },
+  {
+    "id": "key-lento-ashes-of-glory",
+    "title": "第一章在杰森卧室翻到《Ashes of Glory》",
+    "region": "马里亚纳县 · Key Lento",
+    "series": "书刊与漫画",
+    "intro": "在第一章还能回到杰森家时，可以顺手读到这本书。此处的位置与主线进度有关。",
+    "steps": [
+      "第一章前往 Key Lento 的杰森住处。进屋后按室内地图找到卧室，走到贴着窗户的一侧床边。",
+      "看窗下的床边小桌，按书本上方的查看提示翻阅《Ashes of Glory》。"
+    ],
+    "confirmation": "在「进度 → 收藏 → 探索 → Magazines, Books & Comics」核对总进度。第一章结束后，此住处的取阅点将无法进入。",
+    "sourceName": "PowerPyx",
+    "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-mag-41.jpg",
+        "alt": "杰森住处的卧室在建筑平面图中的位置",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-mag-42.jpg",
+        "alt": "卧室窗下小桌上的书，红圈标出互动点",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/discoveries/collect-mag-42.jpg"
+  },
+  {
+    "id": "belpoint-flamingo-white-house",
+    "title": "贝尔角白色大屋门前的火烈鸟",
+    "region": "马里亚纳县 · Belpoint",
+    "series": "隐藏火烈鸟",
+    "intro": "从东南栈桥上岸后，附近住宅前还有一个独立点位。对准图中带外廊的白色大屋寻找。",
+    "steps": [
+      "从岛东南岸的栈桥往内陆走，在地图标记附近找到那排房子。停在有外廊的大屋前。",
+      "沿屋前的沙地和杂草找摆件。核对图中位置与黑白鸟喙后，击碎这只火烈鸟。"
+    ],
+    "confirmation": "这只与栈桥上的摆件分别计数。可以在探索收藏的 Cocaine Flamingos 一栏核对。",
+    "sourceName": "PowerPyx",
+    "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-flamingo-8-2.jpg",
+        "alt": "火烈鸟所在住宅与东侧栈桥的相对位置",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-flamingo-8-3.jpg",
+        "alt": "大屋外廊前方的火烈鸟现场",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/discoveries/collect-flamingo-8-3.jpg"
+  },
+  {
+    "id": "watson-bay-flamingo-motel",
+    "title": "沃森湾汽车旅馆墙角的火烈鸟",
+    "region": "马里亚纳县 · Watson Bay",
+    "series": "隐藏火烈鸟",
+    "intro": "沃森湾东端的汽车旅馆有一只粉色摆件。入口不容易看见它，要绕到楼的西南角。",
+    "steps": [
+      "沿地图找到 Watson Bay 东侧的汽车旅馆。贴着旅馆外墙走到西南角，留意堆着纸箱和垃圾的地方。",
+      "从杂物旁向墙脚看，找到图中黑白喙的粉色火烈鸟，击碎它的身体。"
+    ],
+    "confirmation": "破碎后查看「进度 → 收藏 → 探索 → Cocaine Flamingos」。收集计数在击碎时触发。",
+    "sourceName": "PowerPyx",
+    "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-flamingo-5-2.jpg",
+        "alt": "沃森湾汽车旅馆楼体与摆件所在拐角",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-flamingo-5-3.jpg",
+        "alt": "墙根的摆件藏在旅馆外的杂物旁",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/discoveries/collect-flamingo-5-3.jpg"
+  },
+  {
+    "id": "la-perle-flamingo-courtyard",
+    "title": "La Perle 内院一层的火烈鸟",
+    "region": "罪城 · La Perle",
+    "series": "隐藏火烈鸟",
+    "intro": "以泰隆所在的公寓为参照，往西北能找到一栋近似 C 形的建筑。目标在建筑中央的一层。",
+    "steps": [
+      "从泰隆的公寓向西北走。放大地图，对照图中的建筑轮廓，找到围出内院的那座楼。",
+      "从地面一层进到建筑中央。对照现场图，在门边的杂物之间找出黑白喙的摆件并击碎。"
+    ],
+    "confirmation": "击碎摆件后，打开「进度 → 收藏 → 探索 → Cocaine Flamingos」核对累计数量。",
+    "sourceName": "PowerPyx",
+    "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-flamingo-4-2.jpg",
+        "alt": "La Perle 火烈鸟所在建筑的街区近图",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-flamingo-4-3.jpg",
+        "alt": "一层门边杂物中的粉色火烈鸟",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/discoveries/collect-flamingo-4-3.jpg"
+  },
+  {
+    "id": "downtown-vault-radio",
+    "title": "在夜店门口解锁 The Vault Radio",
+    "region": "罪城 · Downtown",
+    "series": "隐藏歌单",
+    "intro": "这组收集只需扫一张海报。目标就在 The Vault 的门厅里，进场后先留意左右墙面。",
+    "steps": [
+      "到 Downtown，按地图找到 The Vault 夜店。走过入口后，沿门厅墙面找一张带有 VAULT 字样的红海报。",
+      "靠近正对海报并扫描。截图中海报有浅色边框，可以用旁边的机器作参照。"
+    ],
+    "confirmation": "打开车载音响或耳机的 Radio 电台列表，选择 The Vault。探索收藏中的 Unique Playlists 也会记录进度。",
+    "sourceName": "PowerPyx",
+    "sourceUrl": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-playlists-18.jpg",
+        "alt": "Downtown 夜店 The Vault 的街区位置",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-playlists-20.jpg",
+        "alt": "门厅墙上的红色 VAULT 海报和旁边的机器",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/",
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/discoveries/collect-playlists-20.jpg"
+  },
+  {
+    "id": "key-lento-marquise-bernard",
+    "title": "在码头木桶上找到 Marquise Bernard 球员卡",
+    "region": "马里亚纳县 · Key Lento",
+    "series": "收藏卡",
+    "intro": "沿 Dolphin Dr 到东南岸的 Island Dreams 渔具店。这张洛圣都 Panic 队球员卡就在店外，可以从木栈道直接拿到。",
+    "steps": [
+      "沿码头走向黄色店铺，入口处能看到 ISLAND DREAMS 招牌。",
+      "经过店外的蓝色长椅，找靠墙的木桶。把视线移到桶盖上，出现 Collectible Card 互动提示后拾取。"
+    ],
+    "confirmation": "翻看卡面，核对球员姓名 Marquise Bernard 和所属系列 Los Santos Panic。选 Put Away 收起，随后可以在收藏卡进度里查看。",
+    "sourceName": "NerdsChalk",
+    "sourceUrl": "https://nerdschalk.com/marquise-bernard-card-location-gta-6/",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-card-pier.jpg",
+        "alt": "Island Dreams 码头入口与渔具店招牌",
+        "sourceName": "NerdsChalk",
+        "sourceUrl": "https://nerdschalk.com/marquise-bernard-card-location-gta-6/",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-card-barrel.jpg",
+        "alt": "蓝色长椅边的木桶，箭头指向可拾取的卡片",
+        "sourceName": "NerdsChalk",
+        "sourceUrl": "https://nerdschalk.com/marquise-bernard-card-location-gta-6/",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-card-front.jpg",
+        "alt": "拾取后显示的 Marquise Bernard 卡面和球队名称",
+        "sourceName": "NerdsChalk",
+        "sourceUrl": "https://nerdschalk.com/marquise-bernard-card-location-gta-6/",
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/discoveries/collect-card-barrel.jpg"
+  },
+  {
+    "id": "key-lento-badger-tower",
+    "title": "在 Sunset Dr 扫描 Badger 研发塔",
+    "region": "马里亚纳县 · Key Lento",
+    "series": "WAiNK 地标",
+    "intro": "从布莱恩的码头向南走，留意 Sunset Dr 上架着多组天线的混凝土高塔。这座塔可以直接从路边收录。",
+    "steps": [
+      "按街区地图寻找 Nifty Threads Islandwear 衣服图标旁的灰色高塔。抵达后，站到能同时看见房车、广告牌和塔身的路边。",
+      "打开手机 WAiNK，把镜头抬到塔身。出现扫描标记后，按住屏幕提示的扫描键完成识别。"
+    ],
+    "confirmation": "进入「进度 → 收藏 → WAiNK Locations → Landmarks」，核对 Badger R&D Tower 条目。",
+    "sourceName": "GameSpot",
+    "sourceUrl": "https://www.gamespot.com/articles/all-waink-landmarks-in-gta-6/",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-badger-map.jpg",
+        "alt": "街区地图上的灰色塔身，旁边是海岸与服装店",
+        "sourceName": "GTA BOOM",
+        "sourceUrl": "https://www.gtaboom.com/gta-6-sm-69-sniper-location-504f",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-badger-scan.jpg",
+        "alt": "从房车和广告牌之间看向 Badger 研发塔，右下角已出现扫描提示",
+        "sourceName": "GameSpot",
+        "sourceUrl": "https://www.gamespot.com/articles/all-waink-landmarks-in-gta-6/",
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/discoveries/collect-badger-scan.jpg"
+  },
+  {
+    "id": "wreck-etica-laxa",
+    "title": "Ética Laxa 沉船：紫色海扇下的鼻烟盒",
+    "region": "Abismo Key 外海",
+    "series": "Kenton 沉船宝藏",
+    "intro": "附近有两艘沉船。这次要去南面的潜区，以紫色扇形珊瑚辨认宝物所在的位置。",
+    "steps": [
+      "在地图选 Nuestra Señora de la Ética Laxa。穿好潜水装备，朝船身中段的缺口下潜。",
+      "从缺口沿断裂的木梁游，找到紫色海扇；把探测器对准它下方的海床，按 Treasure 提示拾取 Ancient Snuff Box。"
+    ],
+    "confirmation": "打开潜点的地图卡片查看进度。鼻烟盒属于 Ética Laxa 的五件套。",
+    "sourceName": "GTA BOOM",
+    "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/discoveries/more-etica-laxa-map.jpg",
+        "alt": "选中南侧的 Ética Laxa 潜区。",
+        "width": 1600,
+        "height": 900,
+        "sourceName": "GTA BOOM",
+        "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/",
+        "sourceAssetUrl": "https://media.gtaboom.com/variants/1600/media/images/71/2f/etica-laxa-map-ed946391726ac70e.jpg"
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/more-etica-laxa-sea-fan.jpg",
+        "alt": "海扇贴着断木，鼻烟盒的拾取提示就在下方。",
+        "width": 1600,
+        "height": 900,
+        "sourceName": "GTA BOOM",
+        "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/",
+        "sourceAssetUrl": "https://media.gtaboom.com/variants/1600/media/images/1b/2a/etica-laxa-sea-fan-55437da390a79e9d.jpg"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/discoveries/more-etica-laxa-sea-fan.jpg"
+  },
+  {
+    "id": "wreck-del-ocio",
+    "title": "Del Ocio 沉船：补齐教学潜点的金币",
+    "region": "Key Lento 东侧外海",
+    "series": "Kenton 沉船宝藏",
+    "intro": "Island Dreams 中拿到的金币会保留。任务后可重返原来的潜点补齐十枚金币。",
+    "steps": [
+      "从 Kenton 的 Island Dreams 码头往东北出海，越过近岸小岛，核对潜点名 Nuestra Señora del Ocio。",
+      "下潜到船壳东侧，在低矮礁石旁扫过沙地。等 Search 出现后按提示挖掘；一次挖掘可能取得多枚金币。"
+    ],
+    "confirmation": "十枚齐全时会显示 N.S. Del Ocio Complete，地图目标随后改为归还宝物。",
+    "sourceName": "GTA BOOM",
+    "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/discoveries/more-del-ocio-map.jpg",
+        "alt": "清空潜点后的地图卡片标出了 Del Ocio 与 Key Lento 的相对位置。",
+        "width": 1600,
+        "height": 900,
+        "sourceName": "GTA BOOM",
+        "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/",
+        "sourceAssetUrl": "https://media.gtaboom.com/variants/1600/media/images/c9/4e/del-ocio-map-f9544f67c30a42fa.jpg"
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/more-del-ocio-dig.jpg",
+        "alt": "船壳东侧的沙地出现 Search 挖掘提示。",
+        "width": 1600,
+        "height": 900,
+        "sourceName": "GTA BOOM",
+        "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/",
+        "sourceAssetUrl": "https://media.gtaboom.com/variants/1600/media/images/d0/70/del-ocio-dig-943656fe4d4c1f1f.jpg"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/discoveries/more-del-ocio-dig.jpg"
+  },
+  {
+    "id": "wreck-lujuriosa",
+    "title": "Lujuriosa 沉船：珊瑚背后的宝箱",
+    "region": "Key Lento 东南岛链",
+    "series": "Kenton 沉船宝藏",
+    "intro": "完成第一批三个潜点，回 Kenton 店里并收到下一批坐标后，在小岛之间选择 Nuestra Señora Lujuriosa。",
+    "steps": [
+      "下到搜索圈西部，用露出的船肋定位。先在木桶、破裂的船身中段和松动的船板边搜寻。",
+      "从船尾向搜索区东北游，探测器有信号后绕到珊瑚背面。拉松卡住的宝箱后，还要再按一次互动键打开。"
+    ],
+    "confirmation": "地图卡片列有六件宝藏；清完后会出现该沉船的完成提示。",
+    "sourceName": "GTA BOOM",
+    "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/discoveries/more-lujuriosa-map.jpg",
+        "alt": "两座近海小岛之间选中的 Lujuriosa 潜区，卡片标有六件宝藏。",
+        "width": 1920,
+        "height": 1080,
+        "sourceName": "GTA BOOM",
+        "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889",
+        "sourceAssetUrl": "https://media.gtaboom.com/variants/1920/media/images/54/47/lujuriosa-map-1e662f420bcb2bbf.jpg"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/discoveries/more-lujuriosa-map.jpg"
+  },
+  {
+    "id": "wreck-cinco-torres",
+    "title": "Cinco Torres 沉船：用直立船肋找箱子",
+    "region": "Key Lento 东南岛链",
+    "series": "Kenton 沉船宝藏",
+    "intro": "收到 Kenton 第二批潜点后，选择钩形小岛东面的 Urca de Cinco Torres。这片水域较浅，竖立的木板是辨方向的好参照。",
+    "steps": [
+      "在船体西侧找到成排直立的船肋。向南扫过木板的末端，留意沙地上的宝箱互动提示。",
+      "若还有遗漏，沿船体东南侧的散落杯子和北侧礁缘各搜一遍，再检查南侧木桶附近的海草。"
+    ],
+    "confirmation": "取得宝物后可在同名地图卡片核对计数，全部找齐为 6/6。",
+    "sourceName": "GTA BOOM",
+    "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/discoveries/more-torres-map.jpg",
+        "alt": "Cinco Torres 的地图卡片与钩形小岛东侧的搜索区。",
+        "width": 1920,
+        "height": 1080,
+        "sourceName": "GTA BOOM",
+        "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889",
+        "sourceAssetUrl": "https://media.gtaboom.com/variants/1920/media/images/69/c6/torres-map-a84dc7faf53ab9dd.jpg"
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/more-torres-ribs.jpg",
+        "alt": "海床上直立的船肋是返回宝箱附近的定位点。",
+        "width": 1920,
+        "height": 1080,
+        "sourceName": "GTA BOOM",
+        "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889",
+        "sourceAssetUrl": "https://media.gtaboom.com/variants/1920/media/images/04/32/torres-ribs-8db3e696878a5d99.jpg"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/discoveries/more-torres-ribs.jpg"
+  },
+  {
+    "id": "wreck-santa-sierra",
+    "title": "Santa Sierra 沉船：找回分规与北侧宝箱",
+    "region": "Key Lento 东部远海",
+    "series": "Kenton 沉船宝藏",
+    "intro": "第二批沉船中，Urca de Santa Sierra 离岸更远。地图圆圈能带你找到船帆，但最后一次搜索可能需要游过圆圈边缘。",
+    "steps": [
+      "朝标记中心下潜，在残帆旁的两块木板之间找 Dividing Compass（分规）。",
+      "要找宝箱，从北侧船身继续循信号向北，绕到珊瑚围着的大石旁边。在石头侧面靠近箱子，按提示拉出并打开。"
+    ],
+    "confirmation": "选中 Santa Sierra 的潜点卡片查看六件套的收集进度。",
+    "sourceName": "GTA BOOM",
+    "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/discoveries/more-sierra-map.jpg",
+        "alt": "地图上位于远海的 Santa Sierra 潜区及其六件宝藏计数。",
+        "width": 1920,
+        "height": 1080,
+        "sourceName": "GTA BOOM",
+        "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889",
+        "sourceAssetUrl": "https://media.gtaboom.com/variants/1920/media/images/70/29/sierra-map-7d28c77b55010670.jpg"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/discoveries/more-sierra-map.jpg"
+  }
+]

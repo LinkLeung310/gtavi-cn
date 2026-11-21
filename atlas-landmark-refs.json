@@ -1,0 +1,245 @@
+[
+  {
+    "groupId": "cards-vice-city-flamingos",
+    "itemName": "Mateo Caballero（铜）",
+    "px": 2599,
+    "py": 2814,
+    "sourceUrl": "https://gta6wiki.eu/map/mini-golf/dino-golf-challenge/",
+    "markerId": "p-mini-golf-1",
+    "label": "Dino Golf Challenge 迷你高尔夫球场"
+  },
+  {
+    "groupId": "cards-vice-city-narcos",
+    "itemName": "Beck R. Heffer（蓝绿）",
+    "px": 4066,
+    "py": 4117,
+    "sourceUrl": "https://gta6wiki.eu/map/public-transport/courthouse-station/",
+    "markerId": "p-public-transport-38",
+    "label": "Courthouse 车站"
+  },
+  {
+    "groupId": "cards-vice-city-narcos",
+    "itemName": "Christoph Schulz",
+    "px": 4237,
+    "py": 4099,
+    "sourceUrl": "https://gta6wiki.eu/map/clothing/eris/",
+    "markerId": "p-clothing-24",
+    "label": "Sahara Arena 内的 Eris 服装店"
+  },
+  {
+    "groupId": "cards-vice-city-narcos",
+    "itemName": "Dylan Ezequiel Mack Jr.（铜）",
+    "px": 4167,
+    "py": 4074,
+    "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/sahara-arena/",
+    "markerId": "p-waink-landmark-18",
+    "label": "Sahara Arena 球馆"
+  },
+  {
+    "groupId": "cards-vice-city-manatees",
+    "itemName": "Jacob Schneeman",
+    "px": 3697,
+    "py": 3864,
+    "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/fleeca-field/",
+    "markerId": "p-waink-landmark-17",
+    "label": "Fleeca Field 球场"
+  },
+  {
+    "groupId": "cards-vice-city-manatees",
+    "itemName": "Junior Taufua（灰粉）",
+    "px": 3915,
+    "py": 4741,
+    "sourceUrl": "https://gta6wiki.eu/map/gym/grand-majestic-gym/",
+    "markerId": "p-gym-9",
+    "label": "Grand Majestic 公寓酒店健身房"
+  },
+  {
+    "groupId": "cards-vice-city-manatees",
+    "itemName": "Reggie Pierce",
+    "px": 3697,
+    "py": 3864,
+    "sourceUrl": "https://gta6wiki.eu/map/waink-landmark/fleeca-field/",
+    "markerId": "p-waink-landmark-17",
+    "label": "Fleeca Field 球场"
+  },
+  {
+    "groupId": "cards-vice-city-club-de-futbol",
+    "itemName": "Ayokunumi Kasimu",
+    "px": 4179,
+    "py": 3394,
+    "sourceUrl": "https://gta6wiki.eu/map/smash-n-grab/roval-jewelry/",
+    "markerId": "p-smash-n-grab-23",
+    "label": "Roval Jewelry 珠宝店"
+  },
+  {
+    "groupId": "cards-liberty-city-swingers",
+    "itemName": "Christian Freeman（深红）",
+    "px": 3991,
+    "py": 4223,
+    "sourceUrl": "https://gta6wiki.eu/map/public-transport/vice-civic-center/",
+    "markerId": "p-public-transport-42",
+    "label": "Vice Civic Center 车站"
+  },
+  {
+    "groupId": "cards-liberty-city-swingers",
+    "itemName": "Garth Buxton",
+    "px": 3841,
+    "py": 3153,
+    "sourceUrl": "https://gta6wiki.eu/map/smash-n-grab/brilliant-cuts/",
+    "markerId": "p-smash-n-grab-30",
+    "label": "Brilliant Cuts 珠宝店"
+  },
+  {
+    "groupId": "cards-liberty-city-swingers",
+    "itemName": "Juan Carlos Garcia",
+    "px": 4052,
+    "py": 4325,
+    "sourceUrl": "https://gta6wiki.eu/map/bus-stop/north-vice-ave-a/",
+    "markerId": "p-bus-stop-186",
+    "label": "North Vice Ave 公交 A 站"
+  },
+  {
+    "groupId": "cards-liberty-city-swingers",
+    "itemName": "Ricardo Zamudio",
+    "px": 3247,
+    "py": 3985,
+    "sourceUrl": "https://gta6wiki.eu/map/pool/pool-tisha-wocka-flea-market/",
+    "markerId": "p-pool-9",
+    "label": "Tisha-Wocka 跳蚤市场的台球区"
+  },
+  {
+    "groupId": "cards-liberty-city-penetrators",
+    "itemName": "Asher Rodriguez",
+    "px": 3922,
+    "py": 4641,
+    "sourceUrl": "https://gta6wiki.eu/map/gym/vice-seven-condominiums-gym/",
+    "markerId": "p-gym-8",
+    "label": "Vice Seven 公寓健身房"
+  },
+  {
+    "groupId": "cards-liberty-city-penetrators",
+    "itemName": "Demario Richardson（金）",
+    "px": 1870,
+    "py": 3120,
+    "sourceUrl": "https://gta6wiki.eu/map/smash-n-grab/bucks-jewelry-pawn/",
+    "markerId": "p-smash-n-grab-33",
+    "label": "Buck’s Jewelry & Pawn 当铺"
+  },
+  {
+    "groupId": "cards-los-santos-pounders",
+    "itemName": "Sione Apa（深红）",
+    "px": 3922,
+    "py": 4641,
+    "sourceUrl": "https://gta6wiki.eu/map/gym/vice-seven-condominiums-gym/",
+    "markerId": "p-gym-8",
+    "label": "Vice Seven 公寓健身房"
+  },
+  {
+    "groupId": "cards-americas-next-top-hooker",
+    "itemName": "Drake（金）",
+    "px": 2968,
+    "py": 1386,
+    "sourceUrl": "https://gta6wiki.eu/map/drone-race/top-fun-drones-macalister-gold-mine/",
+    "markerId": "p-drone-race-3",
+    "label": "MacAlister 金矿的无人机赛起点"
+  },
+  {
+    "groupId": "cards-americas-next-top-hooker",
+    "itemName": "Sapphire（银）",
+    "px": 2968,
+    "py": 1386,
+    "sourceUrl": "https://gta6wiki.eu/map/drone-race/top-fun-drones-macalister-gold-mine/",
+    "markerId": "p-drone-race-3",
+    "label": "MacAlister 金矿的无人机赛起点"
+  },
+  {
+    "groupId": "cards-the-legends-of-ratface",
+    "itemName": "Swallow（酒红）",
+    "px": 3469,
+    "py": 4209,
+    "sourceUrl": "https://gta6wiki.eu/map/public-transport/vice-city-airport-village-station/",
+    "markerId": "p-public-transport-39",
+    "label": "Vice City Airport Village 车站"
+  },
+  {
+    "groupId": "cards-right-wing-americas-hero",
+    "itemName": "Great Uncle Sam（白）",
+    "px": 3374,
+    "py": 2656,
+    "sourceUrl": "https://gta6wiki.eu/map/bar/anakala-sams/",
+    "markerId": "p-bar-117",
+    "label": "Anakala Sam’s 酒吧"
+  },
+  {
+    "groupId": "cards-right-wing-americas-hero",
+    "itemName": "Right Wing's Truck（蓝）",
+    "px": 3205,
+    "py": 2426,
+    "sourceUrl": "https://gta6wiki.eu/map/race/ambrosia-raceway-oval/",
+    "markerId": "p-race-16",
+    "label": "Ambrosia Raceway 的椭圆赛道"
+  },
+  {
+    "groupId": "cards-right-wing-americas-hero",
+    "itemName": "Right Wing's Truck（红）",
+    "px": 2694,
+    "py": 2615,
+    "sourceUrl": "https://gta6wiki.eu/map/race/thrillbilly-mud-club-dirt-track-trial/",
+    "markerId": "p-race-25",
+    "label": "Thrillbilly Mud Club 泥地赛道"
+  },
+  {
+    "groupId": "cards-right-wing-americas-hero",
+    "itemName": "They（红）",
+    "px": 3247,
+    "py": 3985,
+    "sourceUrl": "https://gta6wiki.eu/map/pool/pool-tisha-wocka-flea-market/",
+    "markerId": "p-pool-9",
+    "label": "Tisha-Wocka 跳蚤市场的台球区"
+  },
+  {
+    "groupId": "ahol-wheels",
+    "itemName": "La Perle · 轮圈 296",
+    "px": 3880,
+    "py": 3812,
+    "sourceUrl": "https://gta6wiki.eu/map/vehicle-mod-shop/simons-tires/",
+    "markerId": "p-vehicle-mod-shop-3",
+    "label": "Simon’s Tires 轮胎店"
+  },
+  {
+    "groupId": "ahol-wheels",
+    "itemName": "Little Cuba · 轮圈 498",
+    "px": 3868,
+    "py": 4313,
+    "sourceUrl": "https://gta6wiki.eu/map/vehicle-mod-shop/euroform-automotive/",
+    "markerId": "p-vehicle-mod-shop-5",
+    "label": "Euroform Automotive 维修店"
+  },
+  {
+    "groupId": "ahol-tvs",
+    "itemName": "La Perle · 电视机 317",
+    "px": 3950,
+    "py": 3631,
+    "sourceUrl": "https://gta6wiki.eu/map/electronics/best-priced-electrical-supplies/",
+    "markerId": "p-electronics-9",
+    "label": "Best Priced Electrical Supplies 电器店"
+  },
+  {
+    "groupId": "ahol-containers",
+    "itemName": "Stockyard · 容器 338",
+    "px": 4140,
+    "py": 3546,
+    "sourceUrl": "https://gta6wiki.eu/map/bus-stop/coral-ave-b/",
+    "markerId": "p-bus-stop-25",
+    "label": "Coral Ave 公交 B 站"
+  },
+  {
+    "groupId": "ahol-containers",
+    "itemName": "Tequesta · 容器 54",
+    "px": 3826,
+    "py": 4833,
+    "sourceUrl": "https://gta6wiki.eu/map/public-transport/peacock-bay-metro-station/",
+    "markerId": "p-public-transport-28",
+    "label": "Peacock Bay 地铁站"
+  }
+]

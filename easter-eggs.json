@@ -1,0 +1,310 @@
+[
+  {
+    "id": "kelly-ufo",
+    "title": "凌晨两点后的林间 UFO",
+    "region": "凯利县 · Starlet Motel",
+    "series": "夜间奇遇",
+    "intro": "星光旅馆西北方有一辆只在深夜偶尔出现的车。它停在路边，闪烁的车灯是寻找林中蓝光的第一个线索。",
+    "steps": [
+      "在游戏内凌晨两点后，独自前往 Starlet Motel 西北方的弯道。对照地图上的路形寻找闪灯的汽车。若路边空着，先开远，再折返检查。",
+      "把车停在路旁，从闪灯车辆旁的小径进入树林。朝树冠上方的蓝光走，等光束放下一名女子。",
+      "与她交谈并选择提供帮助，随后原路陪她走回汽车旁，观看接下来的过场。"
+    ],
+    "confirmation": "角色会在游戏时间三天后的早晨醒来，首次完成可解锁「The Truth Is Out There」奖杯或成就。",
+    "sourceName": "PowerPyx",
+    "sourceUrl": "https://www.powerpyx.com/gta-6-ufo-aliens-easter-egg-location/",
+    "sources": [
+      {
+        "name": "GTA Xtreme",
+        "url": "https://www.gta-xtreme.com/gta-6/locations/easter-eggs"
+      }
+    ],
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/discoveries/egg-kelly-ufo-map.jpg",
+        "alt": "凯利县道路地图，玩家标记位于弯道南侧的小路口",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-ufo-aliens-easter-egg-location/",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/egg-kelly-ufo-car.jpg",
+        "alt": "旅馆西北方路边停着一辆闪灯的红色汽车",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-ufo-aliens-easter-egg-location/",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/egg-kelly-ufo-light.jpg",
+        "alt": "林中树梢上方出现飞碟和蓝白色光柱",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-ufo-aliens-easter-egg-location/",
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/discoveries/egg-kelly-ufo-light.jpg"
+  },
+  {
+    "id": "vespucci-green-car",
+    "title": "在岛上车库找《速度与激情》的绿跑车",
+    "region": "罪城 · Vespucci Island",
+    "series": "影视致敬",
+    "intro": "第一部《速度与激情》中，布莱恩驾驶的亮绿色跑车有一组蓝白侧贴。游戏把这套一眼就能认出的涂装藏在里亚托群岛的一处住宅车库里。",
+    "steps": [
+      "打开地图找到 Rialto Islands 的 Vespucci Island。参照红箭头，从贯穿岛屿的东西向主路转入北面的住宅区，前往岛中央的别墅。",
+      "绕到车库旁的侧门，按游戏内互动提示进入。站到车侧，对照绿色车身、蓝白色条纹和黑色引擎盖，就能看到电影致敬的细节。",
+      "想把车留下，可在第二章于 Port Gellhorn 见过 Moses 并解锁相关车辆工具后再来。将车开到 Pay ’n’ Spray，准备好 6,750 游戏币办登记。"
+    ],
+    "confirmation": "看涂装即可认出彩蛋。选择登记的玩家，还可以在车辆服务菜单里确认这辆车已归入自己名下。",
+    "sourceName": "VICE / Brent Koepp",
+    "sourceUrl": "https://www.vice.com/en/article/gta-6-paul-walker-mitsubishi-eclipse-location/",
+    "sources": [
+      {
+        "name": "GamesRadar+",
+        "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-movie-and-tv-goldmine-as-players-discover-everything-from-fast-and-furious-cars-to-dexters-apartment/"
+      }
+    ],
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/discoveries/egg-vespucci-garage-map.jpg",
+        "alt": "红色箭头标出 Vespucci Island 两条水道之间的目标别墅",
+        "sourceName": "VICE / Brent Koepp",
+        "sourceUrl": "https://www.vice.com/en/article/gta-6-paul-walker-mitsubishi-eclipse-location/",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/egg-vespucci-green-car.jpg",
+        "alt": "车库里的亮绿跑车，蓝白侧贴、黑色引擎盖和尾翼清晰可见",
+        "sourceName": "VICE / Brent Koepp",
+        "sourceUrl": "https://www.vice.com/en/article/gta-6-paul-walker-mitsubishi-eclipse-location/",
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/discoveries/egg-vespucci-green-car.jpg"
+  },
+  {
+    "id": "gambit-bay-cool-dog",
+    "title": "在海湾搭上酷狗的水上摩托",
+    "region": "甘比特湾 · Gambit Bay",
+    "series": "海上奇遇",
+    "intro": "在甘比特湾离岸游泳时，远处的狗叫可能来自一辆水上摩托。戴护目镜的 Cool Dog 会亲自掌舵，把你带去有一群狗的小岛。",
+    "steps": [
+      "从杰森家附近的码头出发去 Gambit Bay。在开阔水域下水，游离自己的船，也和周围的小岛及其他船只拉开距离。",
+      "在水中稍候，听到狗叫后朝靠近的水上摩托游去。等车停稳，使用互动提示，坐到狗的后面。",
+      "留在乘客座，直到它载你上岛。上岸后找其他狗和能玩的球；游览完，岸边还有一辆水上摩托可用来返程。"
+    ],
+    "confirmation": "看到戴护目镜的狗掌舵并抵达有多只狗的小岛，就是完整的接送桥段。触发等待时间会有差异。",
+    "sourceName": "Radio Times",
+    "sourceUrl": "https://www.radiotimes.com/technology/gaming/gta-6-jet-ski-dog/",
+    "sources": [
+      {
+        "name": "GamerHour",
+        "url": "https://gamerhour.net/guides/gta-6-jet-ski-dog-easter-egg/"
+      }
+    ],
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/discoveries/egg-gambit-cool-dog.jpg",
+        "alt": "Cool Dog 戴着护目镜扶住水上摩托的把手，杰森坐在它身后",
+        "sourceName": "Rockstar Games / Radio Times",
+        "sourceUrl": "https://www.radiotimes.com/technology/gaming/gta-6-jet-ski-dog/",
+        "width": 1600,
+        "height": 1066
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/egg-gambit-dog-island.png",
+        "alt": "登岛后，几只狗聚集在沙地和翻扣的小船附近",
+        "sourceName": "GamerHour",
+        "sourceUrl": "https://gamerhour.net/guides/gta-6-jet-ski-dog-easter-egg/",
+        "width": 1254,
+        "height": 630
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/discoveries/egg-gambit-cool-dog.jpg"
+  },
+  {
+    "id": "cottonmouth-skunk-ape",
+    "title": "沿湿地鹿尸追踪臭鼬猿",
+    "region": "马里亚纳县 · Cottonmouth Lake",
+    "series": "野外奇遇",
+    "intro": "哈姆雷特镇南边有一场能从路边一路追进沼泽的偶遇。把车开慢一些，最先引起注意的可能是树林里的低吼。",
+    "steps": [
+      "把地图移到 Hamlet 南边的 Cottonmouth Lake，沿湿地边的道路开向图中的水湾。经过小路时留意地上的鹿尸，以及在附近活动的猿形生物。",
+      "发现它后下车，跟着吼声进树林。它会从一座被绿雾围住的木制偶像旁穿过，这时停在偶像旁即可。",
+      "留在雾中直到角色倒下，等贴近地面的镜头播完。若只看到空路，可以下次经过时再找。"
+    ],
+    "confirmation": "倒地后能看到臭鼬猿靠近查看，随后角色会在附近醒来。这一幕属于开放世界偶遇，柯克的追踪任务可以另外完成。",
+    "sourceName": "PowerPyx",
+    "sourceUrl": "https://www.powerpyx.com/gta-6-bigfoot-sasquatch-easter-egg-location/",
+    "sources": [
+      {
+        "name": "GTA6Game",
+        "url": "https://gta6game.io/easter-eggs-secrets"
+      }
+    ],
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/discoveries/egg-cottonmouth-ape-map.jpg",
+        "alt": "Cottonmouth Lake 湿地地图，标记位于公路南侧的水湾",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-bigfoot-sasquatch-easter-egg-location/",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/egg-cottonmouth-effigy.jpg",
+        "alt": "湿地林间的木制偶像，靠近后可以停留观察",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-bigfoot-sasquatch-easter-egg-location/",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/egg-cottonmouth-ape.jpg",
+        "alt": "倒地后的低角度镜头中，臭鼬猿走近角色",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-bigfoot-sasquatch-easter-egg-location/",
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/discoveries/egg-cottonmouth-ape.jpg"
+  },
+  {
+    "id": "washington-trinity",
+    "title": "寻找《嗜血法医》的临水公寓",
+    "region": "罪城 · Washington Island",
+    "series": "影视致敬",
+    "intro": "《嗜血法医》里的公寓有一圈临水外廊和一座螺旋楼梯。罪城的 Trinity Apartments 把这两个特征都做了出来，屋顶还藏着另一处提示。",
+    "steps": [
+      "找到 Vice Beach 一带的 Washington Island。以 Pay ’n’ Spray 和 Top Fun 无人机活动为参照，在岛上寻找北侧带泳池的折角形公寓。",
+      "进院后沿露天螺旋楼梯上二层，再顺外廊向西走。靠水的西北角尽头就是剧迷辨认出的那一户，可以在门外对照场景。",
+      "想看屋顶细节，沿楼侧梯子向上，在螺旋楼梯顶部附近找工具箱。切到照片模式，地面上的绳圈和透明塑料布会更好辨认。"
+    ],
+    "confirmation": "泳池中庭、二层西北角和屋顶工具箱都是可亲自核对的地标。房门处没有进入室内的互动。",
+    "sourceName": "Insider Gaming / Ethan Krieger",
+    "sourceUrl": "https://insider-gaming.com/dexter-morgans-apartment-gta-6/",
+    "sources": [
+      {
+        "name": "6 Insider / Robbin Rams",
+        "url": "https://6insider.com/found/dexter-apartment"
+      }
+    ],
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/discoveries/egg-washington-trinity-pool.jpg",
+        "alt": "夜间从中庭看 Trinity Apartments 的游泳池和二层外廊",
+        "sourceName": "Robbin Rams 实机画面 / 6 Insider",
+        "sourceUrl": "https://6insider.com/found/dexter-apartment",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/egg-washington-trinity-roof.jpg",
+        "alt": "照片模式中可以看清屋顶工具箱、绳圈和地上的塑料布",
+        "sourceName": "Robbin Rams 实机画面 / 6 Insider",
+        "sourceUrl": "https://6insider.com/found/dexter-apartment",
+        "width": 1600,
+        "height": 900
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/discoveries/egg-washington-trinity-pool.jpg"
+  },
+  {
+    "id": "bluegrass-tower-egg",
+    "title": "爬上电视塔，扔下鸟巢里的彩蛋",
+    "region": "Vice-Dale 县 · Bluegrass",
+    "series": "场景互动",
+    "intro": "蓝草区的电视塔顶藏着一颗真的蛋。爬完最后一段梯子后还要找到鸟巢并把蛋扔出去，才能看到这段专属镜头。",
+    "steps": [
+      "从罪城国际机场附近的 Bluegrass 开始找。在运河南侧辨认成片矩形农田，沿田块东缘的短岔路前往铁丝网围起的塔基。",
+      "从塔基向上爬，沿平台和梯子一直到最高处。贴近栏杆往下看，找到架在钢梁上的鸟巢，出现取蛋提示后互动。",
+      "手里拿到蛋后，站到平台边缘，瞄准护栏外的空地再抛出。"
+    ],
+    "confirmation": "镜头会一路跟着蛋落下，最后切到一辆汽车的挡风玻璃。停在鸟巢前取蛋只完成了前半段。",
+    "sourceName": "GamerHour",
+    "sourceUrl": "https://gamerhour.net/guides/gta-6-throwing-real-easter-egg-off-tallest-tower-easter-egg/",
+    "sources": [
+      {
+        "name": "GTA6Game",
+        "url": "https://gta6game.io/easter-eggs-secrets"
+      }
+    ],
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/discoveries/egg-bluegrass-tower-platform.png",
+        "alt": "电视塔最上层的平台、梯子与护栏",
+        "sourceName": "GamerHour",
+        "sourceUrl": "https://gamerhour.net/guides/gta-6-throwing-real-easter-egg-off-tallest-tower-easter-egg/",
+        "width": 1357,
+        "height": 692
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/egg-bluegrass-tower-nest.png",
+        "alt": "护栏外的钢构上藏着鸟巢，中央出现取蛋提示",
+        "sourceName": "GamerHour",
+        "sourceUrl": "https://gamerhour.net/guides/gta-6-throwing-real-easter-egg-off-tallest-tower-easter-egg/",
+        "width": 1359,
+        "height": 698
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/egg-bluegrass-tower-windshield.png",
+        "alt": "扔下彩蛋后，过场切到被砸中的挡风玻璃",
+        "sourceName": "GamerHour",
+        "sourceUrl": "https://gamerhour.net/guides/gta-6-throwing-real-easter-egg-off-tallest-tower-easter-egg/",
+        "width": 1363,
+        "height": 699
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/discoveries/egg-bluegrass-tower-nest.png"
+  },
+  {
+    "id": "jason-stash-photos",
+    "title": "Jason 的旧照片：背面的八个绰号",
+    "region": "Key Lento · Jason 住处",
+    "series": "人物隐藏细节",
+    "intro": "家里的照片可以拿起来翻看。军装合影只给出八张面孔，同一叠里还藏着一张写有八个绰号的卡片。",
+    "steps": [
+      "回到 Jason 的住处，在现金和迷彩包旁找到旧照片叠。拿起照片，逐张查看正反面。",
+      "看到标着 1996 的拍立得后，继续翻找飞机前的八人军装合影，再阅读写有八个绰号的手写卡片。"
+    ],
+    "confirmation": "能看清合影及绰号卡就已找到这处隐藏细节。游戏没有在照片上标出八个人各自对应哪个绰号。",
+    "sourceName": "Vice City Secrets",
+    "sourceUrl": "https://vicecitysecrets.net/gta-6-jason-duval-stash/",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/discoveries/more-exhibit-a-1996.jpg",
+        "alt": "写着 1996 的拍立得和旁边的旧照片。",
+        "width": 900,
+        "height": 1200,
+        "sourceName": "Vice City Secrets",
+        "sourceUrl": "https://vicecitysecrets.net/gta-6-jason-duval-stash/",
+        "sourceAssetUrl": "https://vicecitysecrets.net/evidence/jason-stash/exhibit-a-1996-polaroid.jpg"
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/more-exhibit-c-squad.jpg",
+        "alt": "八名士兵在飞机前合影。",
+        "width": 900,
+        "height": 1200,
+        "sourceName": "Vice City Secrets",
+        "sourceUrl": "https://vicecitysecrets.net/gta-6-jason-duval-stash/",
+        "sourceAssetUrl": "https://vicecitysecrets.net/evidence/jason-stash/exhibit-c-squad.jpg"
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/more-exhibit-c-nicknames.jpg",
+        "alt": "手写卡片上列着八个绰号。",
+        "width": 900,
+        "height": 1200,
+        "sourceName": "Vice City Secrets",
+        "sourceUrl": "https://vicecitysecrets.net/gta-6-jason-duval-stash/",
+        "sourceAssetUrl": "https://vicecitysecrets.net/evidence/jason-stash/exhibit-c-nicknames-card.jpg"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/discoveries/more-exhibit-a-1996.jpg"
+  }
+]

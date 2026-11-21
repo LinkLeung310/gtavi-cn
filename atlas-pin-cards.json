@@ -1,0 +1,746 @@
+[
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Serena（银）",
+    "px": 2069,
+    "py": 1777,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-serena-silver/",
+    "markerId": "p-collectible-card-3"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Lenora（深红）",
+    "px": 4198,
+    "py": 4658,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-lenora-deep-red/",
+    "markerId": "p-collectible-card-4"
+  },
+  {
+    "groupId": "cards-delights-dancers",
+    "itemName": "Cleo",
+    "px": 3209,
+    "py": 1769,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-cleo-standard/",
+    "markerId": "p-collectible-card-7"
+  },
+  {
+    "groupId": "cards-delights-dancers",
+    "itemName": "Nevaeh",
+    "px": 2823,
+    "py": 1091,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-nevaeh-standard/",
+    "markerId": "p-collectible-card-14"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Brianna Blue（粉）",
+    "px": 2954,
+    "py": 1161,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-brianna-blue-pink/",
+    "markerId": "p-collectible-card-15"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "MonaLi$a（银）",
+    "px": 2316,
+    "py": 1173,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-monali-a-silver/",
+    "markerId": "p-collectible-card-16"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Chrissie（深红）",
+    "px": 2860,
+    "py": 1323,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-chrissie-deep-red/",
+    "markerId": "p-collectible-card-17"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Pricilla Pace（铜）",
+    "px": 3238,
+    "py": 1415,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-pricilla-pace-bronze/",
+    "markerId": "p-collectible-card-18"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Lavinia（紫）",
+    "px": 2859,
+    "py": 1429,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-lavinia-purple/",
+    "markerId": "p-collectible-card-19"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Malena（粉）",
+    "px": 3145,
+    "py": 1558,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-malena-pink/",
+    "markerId": "p-collectible-card-20"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Braelynn（紫）",
+    "px": 3792,
+    "py": 1769,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-braelynn-purple/",
+    "markerId": "p-collectible-card-21"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Serena（铜）",
+    "px": 3377,
+    "py": 1797,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-serena-bronze/",
+    "markerId": "p-collectible-card-22"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Lavinia（粉）",
+    "px": 3876,
+    "py": 1804,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-lavinia-pink/",
+    "markerId": "p-collectible-card-23"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Georgia（深红）",
+    "px": 3948,
+    "py": 1840,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-georgia-deep-red/",
+    "markerId": "p-collectible-card-24"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Lexi Campbell（铜）",
+    "px": 3484,
+    "py": 1920,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-lexi-campbell-bronze/",
+    "markerId": "p-collectible-card-25"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Vanessa（铜）",
+    "px": 3427,
+    "py": 1981,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-vanessa-bronze/",
+    "markerId": "p-collectible-card-26"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Zaria RI RI Luckett（金）",
+    "px": 4393,
+    "py": 2093,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-zaria-ri-ri-luckett-gold/",
+    "markerId": "p-collectible-card-27"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Lavinia（深红）",
+    "px": 1454,
+    "py": 2236,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-lavinia-deep-red/",
+    "markerId": "p-collectible-card-28"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Braelynn（深红）",
+    "px": 2625,
+    "py": 2232,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-braelynn-deep-red/",
+    "markerId": "p-collectible-card-29"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Chrissie（紫）",
+    "px": 2331,
+    "py": 2260,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-chrissie-purple/",
+    "markerId": "p-collectible-card-30"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Kelly（深红）",
+    "px": 1867,
+    "py": 2616,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-kelly-deep-red/",
+    "markerId": "p-collectible-card-31"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Louise（银）",
+    "px": 3706,
+    "py": 2608,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-louise-silver/",
+    "markerId": "p-collectible-card-32"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Lexi Campbell（金）",
+    "px": 1828,
+    "py": 2773,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-lexi-campbell-gold/",
+    "markerId": "p-collectible-card-33"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Chrissie（粉）",
+    "px": 1842,
+    "py": 2812,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-chrissie-pink/",
+    "markerId": "p-collectible-card-34"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Jada Watts（铜）",
+    "px": 1682,
+    "py": 2852,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-jada-watts-bronze/",
+    "markerId": "p-collectible-card-35"
+  },
+  {
+    "groupId": "cards-delights-dancers",
+    "itemName": "Jason",
+    "px": 1886,
+    "py": 2920,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-jason-standard/",
+    "markerId": "p-collectible-card-36"
+  },
+  {
+    "groupId": "cards-delights-dancers",
+    "itemName": "Harley",
+    "px": 1892,
+    "py": 2923,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-harley-standard/",
+    "markerId": "p-collectible-card-37"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Zaria RI RI Luckett（银）",
+    "px": 1812,
+    "py": 2955,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-zaria-ri-ri-luckett-silver/",
+    "markerId": "p-collectible-card-38"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Julia（铜）",
+    "px": 1559,
+    "py": 2990,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-julia-bronze/",
+    "markerId": "p-collectible-card-39"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Meghan（银）",
+    "px": 4683,
+    "py": 2947,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-meghan-silver/",
+    "markerId": "p-collectible-card-40"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Kadisha（紫）",
+    "px": 2162,
+    "py": 3026,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-kadisha-purple/",
+    "markerId": "p-collectible-card-41"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Jada Watts（金）",
+    "px": 2312,
+    "py": 3107,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-jada-watts-gold/",
+    "markerId": "p-collectible-card-42"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Malena（深红）",
+    "px": 3705,
+    "py": 3137,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-malena-deep-red/",
+    "markerId": "p-collectible-card-43"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Kelly（粉）",
+    "px": 3767,
+    "py": 3297,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-kelly-pink/",
+    "markerId": "p-collectible-card-44"
+  },
+  {
+    "groupId": "cards-delights-dancers",
+    "itemName": "Daisy",
+    "px": 4073,
+    "py": 3525,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-daisy-standard/",
+    "markerId": "p-collectible-card-45"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Malena（紫）",
+    "px": 3104,
+    "py": 3583,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-malena-purple/",
+    "markerId": "p-collectible-card-46"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Braelynn（粉）",
+    "px": 1789,
+    "py": 3633,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-braelynn-pink/",
+    "markerId": "p-collectible-card-47"
+  },
+  {
+    "groupId": "cards-delights-dancers",
+    "itemName": "Lucky",
+    "px": 4027,
+    "py": 3657,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-lucky-standard/",
+    "markerId": "p-collectible-card-48"
+  },
+  {
+    "groupId": "cards-delights-dancers",
+    "itemName": "Amber",
+    "px": 3601,
+    "py": 3667,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-amber-standard/",
+    "markerId": "p-collectible-card-49"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Jesenia（铜）",
+    "px": 3740,
+    "py": 3684,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-jesenia-bronze/",
+    "markerId": "p-collectible-card-50"
+  },
+  {
+    "groupId": "cards-delights-dancers",
+    "itemName": "Perla",
+    "px": 3421,
+    "py": 3705,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-perla-standard/",
+    "markerId": "p-collectible-card-51"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Jesenia（金）",
+    "px": 4468,
+    "py": 3711,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-jesenia-gold/",
+    "markerId": "p-collectible-card-52"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Christel（深红）",
+    "px": 3988,
+    "py": 3724,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-christel-deep-red/",
+    "markerId": "p-collectible-card-53"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Georgia（粉）",
+    "px": 3865,
+    "py": 3758,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-georgia-pink/",
+    "markerId": "p-collectible-card-54"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Vanessa（金）",
+    "px": 4155,
+    "py": 3771,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-vanessa-gold/",
+    "markerId": "p-collectible-card-55"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Aimie（深红）",
+    "px": 2753,
+    "py": 3796,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-amie-deep-red/",
+    "markerId": "p-collectible-card-56"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Meghan（金）",
+    "px": 2300,
+    "py": 3834,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-meghan-gold/",
+    "markerId": "p-collectible-card-57"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Meghan（铜）",
+    "px": 4054,
+    "py": 3811,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-meghan-bronze/",
+    "markerId": "p-collectible-card-58"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Lenora（粉）",
+    "px": 3929,
+    "py": 3857,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-lenora-pink/",
+    "markerId": "p-collectible-card-59"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Jemila（深红）",
+    "px": 3825,
+    "py": 3861,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-jemila-deep-red/",
+    "markerId": "p-collectible-card-60"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Jemila（紫）",
+    "px": 5006,
+    "py": 3867,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-jemila-purple/",
+    "markerId": "p-collectible-card-61"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Lexi Campbell（银）",
+    "px": 3041,
+    "py": 3944,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-lexi-campbell-silver/",
+    "markerId": "p-collectible-card-62"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Zaria RI RI Luckett（铜）",
+    "px": 3543,
+    "py": 3958,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-zaria-ri-ri-luckett-bronze/",
+    "markerId": "p-collectible-card-63"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Clarissa（银）",
+    "px": 1524,
+    "py": 4032,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-clarissa-silver/",
+    "markerId": "p-collectible-card-64"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Aimie（紫）",
+    "px": 1583,
+    "py": 4058,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-amie-purple/",
+    "markerId": "p-collectible-card-65"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Julia（金）",
+    "px": 4894,
+    "py": 4040,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-julia-gold/",
+    "markerId": "p-collectible-card-66"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Pricilla Pace（金）",
+    "px": 1884,
+    "py": 4099,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-pricilla-pace-gold/",
+    "markerId": "p-collectible-card-67"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Louise（金）",
+    "px": 3391,
+    "py": 4105,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-louise-gold/",
+    "markerId": "p-collectible-card-68"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Christel（紫）",
+    "px": 4924,
+    "py": 4123,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-christel-purple/",
+    "markerId": "p-collectible-card-69"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "MonaLi$a（铜）",
+    "px": 2270,
+    "py": 4187,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-monali-a-bronze/",
+    "markerId": "p-collectible-card-70"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Christel（粉）",
+    "px": 3561,
+    "py": 4198,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-christel-pink/",
+    "markerId": "p-collectible-card-71"
+  },
+  {
+    "groupId": "cards-delights-dancers",
+    "itemName": "Kandi",
+    "px": 3848,
+    "py": 4277,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-kandi-standard/",
+    "markerId": "p-collectible-card-72"
+  },
+  {
+    "groupId": "cards-delights-dancers",
+    "itemName": "Crystal",
+    "px": 4124,
+    "py": 4320,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-crystal-standard/",
+    "markerId": "p-collectible-card-73"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Brianna Blue（紫）",
+    "px": 1827,
+    "py": 4364,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-brianna-blue-purple/",
+    "markerId": "p-collectible-card-74"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Clarissa（铜）",
+    "px": 3879,
+    "py": 4342,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-clarissa-bronze/",
+    "markerId": "p-collectible-card-75"
+  },
+  {
+    "groupId": "cards-delights-dancers",
+    "itemName": "Tracy",
+    "px": 3837,
+    "py": 4419,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-tracy-standard/",
+    "markerId": "p-collectible-card-76"
+  },
+  {
+    "groupId": "cards-delights-dancers",
+    "itemName": "Lance",
+    "px": 5134,
+    "py": 4432,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-lance-standard/",
+    "markerId": "p-collectible-card-77"
+  },
+  {
+    "groupId": "cards-delights-dancers",
+    "itemName": "Cyrus",
+    "px": 3685,
+    "py": 4486,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-cyrus-standard/",
+    "markerId": "p-collectible-card-78"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Louise（铜）",
+    "px": 3873,
+    "py": 4503,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-louise-bronze/",
+    "markerId": "p-collectible-card-79"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Kadisha（粉）",
+    "px": 3741,
+    "py": 4508,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-kadisha-pink/",
+    "markerId": "p-collectible-card-80"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Lenora（紫）",
+    "px": 3919,
+    "py": 4569,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-lenora-purple/",
+    "markerId": "p-collectible-card-81"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Kelly（紫）",
+    "px": 3863,
+    "py": 4626,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-kelly-purple/",
+    "markerId": "p-collectible-card-82"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Vanessa（银）",
+    "px": 3791,
+    "py": 4707,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-vanessa-silver/",
+    "markerId": "p-collectible-card-83"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Clarissa（金）",
+    "px": 2503,
+    "py": 4824,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-clarissa-gold/",
+    "markerId": "p-collectible-card-84"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Kadisha（深红）",
+    "px": 2755,
+    "py": 4920,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-kadisha-deep-red/",
+    "markerId": "p-collectible-card-85"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Julia（银）",
+    "px": 3829,
+    "py": 4906,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-julia-silver/",
+    "markerId": "p-collectible-card-86"
+  },
+  {
+    "groupId": "cards-delights-dancers",
+    "itemName": "Mario",
+    "px": 3490,
+    "py": 4983,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-mario-standard/",
+    "markerId": "p-collectible-card-87"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Jemila（粉）",
+    "px": 3769,
+    "py": 5040,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-jemila-pink/",
+    "markerId": "p-collectible-card-88"
+  },
+  {
+    "groupId": "cards-delights-dancers",
+    "itemName": "Vicki",
+    "px": 3611,
+    "py": 5046,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-vicki-standard/",
+    "markerId": "p-collectible-card-89"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Serena（金）",
+    "px": 3893,
+    "py": 5322,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-serena-gold/",
+    "markerId": "p-collectible-card-90"
+  },
+  {
+    "groupId": "cards-delights-dancers",
+    "itemName": "Chip",
+    "px": 2441,
+    "py": 5427,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-chip-standard/",
+    "markerId": "p-collectible-card-91"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Jada Watts（银）",
+    "px": 2205,
+    "py": 5457,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-jada-watts-silver/",
+    "markerId": "p-collectible-card-92"
+  },
+  {
+    "groupId": "cards-delights-dancers",
+    "itemName": "Nicole",
+    "px": 3290,
+    "py": 5483,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-nicole-standard/",
+    "markerId": "p-collectible-card-93"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Brianna Blue（深红）",
+    "px": 2751,
+    "py": 5721,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-brianna-blue-deep-red/",
+    "markerId": "p-collectible-card-94"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Aimie（粉）",
+    "px": 3460,
+    "py": 6280,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-amie-pink/",
+    "markerId": "p-collectible-card-95"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Jesenia（银）",
+    "px": 2213,
+    "py": 6569,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-jesenia-silver/",
+    "markerId": "p-collectible-card-96"
+  },
+  {
+    "groupId": "cards-nine1nine-dancers",
+    "itemName": "Georgia（紫）",
+    "px": 3371,
+    "py": 6566,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/nine1nine-card-georgia-purple/",
+    "markerId": "p-collectible-card-97"
+  },
+  {
+    "groupId": "cards-delights-dancers",
+    "itemName": "Thelma",
+    "px": 3308,
+    "py": 6574,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/delights-card-thelma-standard/",
+    "markerId": "p-collectible-card-98"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "Pricilla Pace（银）",
+    "px": 2075,
+    "py": 6642,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-pricilla-pace-silver/",
+    "markerId": "p-collectible-card-99"
+  },
+  {
+    "groupId": "cards-jack-of-hearts-dancers",
+    "itemName": "MonaLi$a（金）",
+    "px": 2945,
+    "py": 7303,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/jack-of-hearts-card-monali-a-gold/",
+    "markerId": "p-collectible-card-100"
+  },
+  {
+    "groupId": "cards-los-santos-corkers",
+    "itemName": "Victor Maravilla",
+    "px": 2286,
+    "py": 2974,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/victor-maravilla-card/",
+    "markerId": "p-collectible-card-101"
+  },
+  {
+    "groupId": "cards-vice-city-narcos",
+    "itemName": "Carl Kasey",
+    "px": 3429,
+    "py": 6540,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/narcos-vice-city-card-carl-kasey/",
+    "markerId": "p-collectible-card-102"
+  },
+  {
+    "groupId": "cards-backyard-wrestling",
+    "itemName": "J.D. Wild",
+    "px": 3180,
+    "py": 5819,
+    "sourceUrl": "https://gta6wiki.eu/map/collectible-card/b-a-m-backyard-wrestling-card-j-d-wild/",
+    "markerId": "p-collectible-card-104"
+  }
+]

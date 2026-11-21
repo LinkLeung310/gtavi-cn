@@ -1,0 +1,666 @@
+[
+  {
+    "id": "style-magazines-looks",
+    "title": "发型与妆容杂志",
+    "total": 28,
+    "unit": "项",
+    "description": "游戏分别统计杰森的 13 项和露西亚的 15 项杂志造型。在现场拿出 WAiNK 对准杂志封面扫描，再到收藏菜单的 Discovered Styles 核对。以下条目列出已公开的可操作路线。",
+    "sourceName": "The Big Lead · Kirk McKeand 实玩",
+    "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
+    "items": [
+      {
+        "name": "Sunset Blush · 日落腮红",
+        "location": "Key Lento 北岸住宅区。进入临海住宅后先找卧室，拿出手机扫描杂志封面。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/sunset-blush.webp",
+            "alt": "寻路顺序示意，Key Lento，前往岛的北岸，然后北岸住宅，进入临海的房屋，然后卧室杂志，用手机扫描封面。",
+            "credit": "本站制图 · 据 The Big Lead",
+            "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/"
+          }
+        ]
+      },
+      {
+        "name": "Ear Web Buzz Cut · 蛛网寸头",
+        "location": "Hamlet，先到 Righto Cash & Carry，朝西走进紧挨商店的拖车社区。杂志在一间拖车屋里。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/ear-web.webp",
+            "alt": "寻路顺序示意，Hamlet，找到 Righto Cash & Carry，然后商店西侧，走进旁边的拖车社区，然后拖车屋内，扫描发型杂志。",
+            "credit": "本站制图 · 据 The Big Lead",
+            "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/"
+          }
+        ]
+      },
+      {
+        "name": "Goth Garnet · 哥特石榴红妆",
+        "location": "Hamlet，地图上从警局往北找仓库。进仓库后一直走到后侧办公室，扫描杂志。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/goth-garnet.webp",
+            "alt": "寻路顺序示意，Hamlet 警局，以警局为出发点，然后警局北面的仓库，进入仓库，走向后方，然后后侧办公室，在里面扫描杂志。",
+            "credit": "本站制图 · 据 The Big Lead",
+            "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/"
+          }
+        ]
+      },
+      {
+        "name": "High Bun and Mymy Clip · 高发髻与发夹",
+        "location": "Capri 东南伸出的岬角根部。找楼上有 Franklin Turner 金卡的房屋，发型杂志也在楼上，适用于露西亚。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/mymy-clip.webp",
+            "alt": "寻路顺序示意，Capri 东南，找岬角与主岛相接处，然后找到对应房屋，上楼找 Franklin Turner 金卡，然后同层杂志，扫描露西亚的发型。",
+            "credit": "本站制图 · 据 The Big Lead",
+            "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/"
+          }
+        ]
+      },
+      {
+        "name": "Light Blond Wavy Spikes · 浅金波浪短刺",
+        "location": "Catalan Key 南面的封闭住宅区，沿中段的几栋房屋查看后院。杰森的发型杂志放在一把日光躺椅上。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/wavy-spikes.webp",
+            "alt": "寻路顺序示意，Catalan Key 南面，进入封闭式住宅区，然后社区中段，去几栋住宅的后院，然后日光躺椅，扫描杰森的发型杂志。",
+            "credit": "本站制图 · 据 The Big Lead",
+            "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/"
+          }
+        ]
+      },
+      {
+        "name": "Diamond Adorned Pink Cat Eye · 镶钻粉色猫眼妆",
+        "location": "Belville 镇中心北边的一排住宅，找到摆满人形模特的那栋，进客厅扫描桌上的杂志。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/pink-cat-eye.webp",
+            "alt": "寻路顺序示意，Belville 镇中心，前往北面的一排住宅，然后摆满模特的房屋，进门，找到客厅，然后客厅桌上，扫描桌上的妆容杂志。",
+            "credit": "本站制图 · 据 The Big Lead",
+            "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/"
+          }
+        ]
+      },
+      {
+        "name": "Spiky Bun and Framing · 尖发髻与脸侧碎发",
+        "location": "Vice Beach 南端有一栋底层连着三家服装店的高楼。露西亚的发型杂志在这栋楼的屋顶。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/spiky-bun.webp",
+            "alt": "寻路顺序示意，Vice Beach 南端，找到连有商铺的高楼，然后底层三家服装店，用店铺确认楼栋，然后楼顶，找到露西亚的发型杂志。",
+            "credit": "本站制图 · 据 The Big Lead",
+            "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "style-magazines-tattoos",
+    "title": "纹身杂志",
+    "total": 17,
+    "unit": "项",
+    "description": "纹身杂志在游戏造型清单中占 17 项。这份路线按扫描地点整理；同一册出现的两个图案会在同一条说明里列出。",
+    "sourceName": "The Big Lead · Kirk McKeand 实玩",
+    "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
+    "items": [
+      {
+        "name": "Graffiti Point · 涂鸦纹身",
+        "location": "卡拉加山国家公园。沿山路走到森林防火瞭望塔，登上塔顶，扫描杂志。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/graffiti-point.webp",
+            "alt": "寻路顺序示意，卡拉加山国家公园，前往山里的森林瞭望塔，然后沿塔向上，登到防火瞭望塔的顶部，然后塔顶，找到杂志后扫描。",
+            "credit": "本站制图 · 据 The Big Lead",
+            "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/"
+          }
+        ]
+      },
+      {
+        "name": "The Tower & The High Priestess · 高塔与女祭司",
+        "location": "凯利县北部的 Hoffman Observatory。进天文台后停在底层，扫描床垫上的杂志；两款塔罗图案在同一册。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091632",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/tarot-tattoo.webp",
+            "alt": "寻路顺序示意，凯利县北部，找到 Hoffman Observatory，然后天文台底层，进楼后留在这一层，然后床垫上，扫描同册两幅塔罗图案。",
+            "credit": "本站制图 · 据 The Big Lead",
+            "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/"
+          }
+        ]
+      },
+      {
+        "name": "Humanatee & Seductive Mermaid · 海牛人与美人鱼",
+        "location": "Catalan Key 东北角，进入仓库的小房间扫描杂志；两幅图案使用同一个扫描位置。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/mermaid-tattoo.webp",
+            "alt": "寻路顺序示意，Catalan Key，前往岛的东北角，然后仓库，进入仓库里的小房间，然后房间内的杂志，一处扫描可见两幅图案。",
+            "credit": "本站制图 · 据 The Big Lead",
+            "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/"
+          }
+        ]
+      },
+      {
+        "name": "Glide or Die · 气垫船纹身",
+        "location": "从 Belpoint 向北前往 Sandbars 的最南一座岛。去岛的北部找失事气垫船，杂志就在残骸旁的躺椅边。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091631",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/hovercraft-tattoo.webp",
+            "alt": "寻路顺序示意，Belpoint 向北，前往 Sandbars 最南端的岛，然后岛的北部，找失事气垫船的残骸，然后残骸旁的躺椅，找到躺椅边的纹身杂志。",
+            "credit": "本站制图 · 据 The Big Lead",
+            "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "luxury-watches",
+    "title": "可拾取的豪华腕表",
+    "total": 34,
+    "unit": "款",
+    "description": "在「进度 → 收藏 → 已发现的造型」查看 Luxury Watches。靠近可拿取的表时，画面会出现金色标志。按表款统计，同款在不同据点出现时合并列出。",
+    "sourceName": "Gamerch、PowerPyx 与 GTA 6 Map",
+    "sourceUrl": "https://gamerch.com/gta6/1034772",
+    "items": [
+      {
+        "name": "Crowex Octane ‘Orca’",
+        "location": "Port Gellhorn 的 Kingpin Bowling 保龄球馆。穿过球道到东南侧办公室，找角落的小桌。",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-hit-kingpin-bowling-walkthrough/",
+        "mapUrl": "https://gta6tracker.org/l/kingpin-bowling",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/watch-kingpin-office.webp",
+            "alt": "Kingpin Bowling 办公室寻表位置。",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-hit-kingpin-bowling-walkthrough/"
+          }
+        ]
+      },
+      {
+        "name": "Crowex Octane ‘Elite’",
+        "location": "Palmer Fishing Warehouse，La Polilla Negra 的渔业仓库。到据点后查看任务资产清单，寻找带金色标志的腕表。",
+        "sourceUrl": "https://gamerch.com/gta6/1034772",
+        "mapUrl": "https://gta6tracker.org/l/palmer-fishing-warehouse",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/watch-palmer-fishing-warehouse.webp",
+            "alt": "Palmer Fishing Warehouse 的据点地图，腕表是该据点的贵重物品。",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/"
+          }
+        ]
+      },
+      {
+        "name": "B&G Ark Royal Quantum",
+        "location": "前往 La Polilla Negra 在 Watson Bay 的安全屋，在据点贵重物品中找这款表。",
+        "sourceUrl": "https://gamerch.com/gta6/1034772",
+        "mapUrl": "https://gta6tracker.org/l/watson-bay-safehouse",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/watch-watson-bay-safehouse.webp",
+            "alt": "Watson Bay Safehouse 的据点地图，腕表是该据点的贵重物品。",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Crowex Ambassador",
+        "location": "前往 Guardia 兄弟的 Casa Guardia 据点。地图上的据点信息列有 Ambassador 腕表。",
+        "sourceUrl": "https://gamerch.com/gta6/1034772",
+        "mapUrl": "https://gta6tracker.org/l/casa-guardia",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/watch-casa-guardia.webp",
+            "alt": "Casa Guardia 的据点地图，腕表是该据点的贵重物品。",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/"
+          }
+        ]
+      },
+      {
+        "name": "B&G Ark Royal Ashore",
+        "location": "两个据点列有同一表款。可去 Southside Trap House，也可到 Guardia 兄弟的 Saber Shipping Facility。",
+        "sourceUrl": "https://gta6tracker.org/l/saber-shipping-facility",
+        "mapUrl": "https://gta6tracker.org/l/southside-trap-house",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/watch-southside-trap-house.webp",
+            "alt": "Southside Trap House 的据点地图，腕表是该据点的贵重物品。",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Crowex Octane ‘Midas’",
+        "location": "目标是 Leonida Carrier Warehouse 的贵重物品。进入货运仓库，在现场查看金色拾取提示。",
+        "sourceUrl": "https://gamerch.com/gta6/1034772",
+        "mapUrl": "https://gta6tracker.org/l/leonida-carrier-warehouse",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/watch-leonida-carrier-warehouse.webp",
+            "alt": "Leonida Carrier Warehouse 的据点地图，腕表是该据点的贵重物品。",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/"
+          }
+        ]
+      },
+      {
+        "name": "Novak Laurent Alcazar",
+        "location": "Key Lento 的 Dolphin Dr 派对屋。走外楼梯从楼上进，左手第一间卧室的窗前桌上有表，同一房间还能读到《Pêche》。",
+        "sourceUrl": "https://www.pushsquare.com/guides/gta-6-key-lento-collectibles-and-secrets-walkthrough",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/watch-alcazar.webp",
+            "alt": "寻路顺序示意，Dolphin Dr 北段，找到聚会过后的住宅，然后屋外楼梯，上楼后走进左侧第一间卧室，然后窗前桌，拿走桌上的腕表。",
+            "credit": "本站制图 · 据 Push Square",
+            "sourceUrl": "https://www.pushsquare.com/guides/gta-6-key-lento-collectibles-and-secrets-walkthrough"
+          }
+        ]
+      },
+      {
+        "name": "Novak Laurent Argonaut",
+        "location": "Kamar Devon Community Center 属于 PTT Youngin$。据点贵重物品清单列有这款表和一把手枪，腕表单独记录。",
+        "sourceUrl": "https://gta6tracker.org/l/kamar-devon-community-center",
+        "mapUrl": "https://gta6tracker.org/l/kamar-devon-community-center",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/watch-kamar-devon-community-center.webp",
+            "alt": "Kamar Devon Community Center 的据点地图，腕表是该据点的贵重物品。",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "story-reward-watch",
+    "title": "剧情腕表奖励",
+    "total": null,
+    "unit": "条",
+    "description": "剧情可以取得一款具名腕表。已知获取条件列在这里，该奖励是否计入 34 款野外收藏腕表尚待游戏进度记录核实。",
+    "sourceName": "PowerPyx · Dubious Provenance",
+    "sourceUrl": "https://www.powerpyx.com/gta-6-dubious-provenance-visit-the-antique-store-walkthrough/",
+    "items": [
+      {
+        "name": "Crowex Octane ‘Bobby Ambrose’",
+        "location": "在 Dubious Provenance 的 Capri 古董商环节，同意将雕像交给 Halifax，即可拿到他用作抵押的腕表。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/watch-bobby-ambrose.webp",
+            "alt": "寻路顺序示意，Dubious Provenance，抵达 Capri 的古董商，然后与 Halifax 交谈，同意将雕像交给他，然后获得腕表，腕表是这次交易的抵押品。",
+            "credit": "本站制图 · 据 PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-dubious-provenance-visit-the-antique-store-walkthrough/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "meteorites-field",
+    "title": "陨石碎片寻访路线",
+    "total": null,
+    "unit": "条",
+    "description": "按 The Big Lead 作者 Kirk McKeand 的实玩记录整理。这些区域路线合计描述 26 块碎片，Selkie Hole 的五块合在一条潜水路线里。游戏内碎片总数尚未核实；夜间碎片会发光，更容易辨认。",
+    "sourceName": "The Big Lead · Kirk McKeand 实玩",
+    "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
+    "items": [
+      {
+        "name": "Belville · 车库床底",
+        "location": "镇中心最北一排住宅，找中间这组房子里从左数第二栋。进车库低头看床底；同一车库也有 Illuminaughty 紫卡。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-cards/card-the-legends-of-ratface-illuminaughty-purple.webp",
+            "alt": "Belville 这间车库也能捡到 Illuminaughty 紫卡。进入图中车库后，低头查看床下的陨石。",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/"
+          }
+        ],
+        "mapUrl": "https://vicecitydb.org/map?focus=meteorite-chunks:belville-garage-bed",
+        "note": "地图为 Vice City DB 标记的大致搜索范围，最后几步请按上文的地标查找。"
+      },
+      {
+        "name": "Killtelligence Provisions · 跳伞塔下",
+        "location": "从商店往东南找塔楼。塔脚附近能冥想和跳伞，碎片在下方的岩石间。",
+        "mapUrl": "https://vicecitydb.org/map?focus=meteorite-chunks:killtelligence-tower-rocks",
+        "note": "地图为 Vice City DB 标记的大致搜索范围，最后几步请按上文的地标查找。"
+      },
+      {
+        "name": "Selkie Hole · 洞穴水道的五块碎片",
+        "location": "Emerald Springs 的 Selkie Hole。先沿水下隧道搜索前两块。随后在洞里浮出水面，转向中央的大深坑，再潜下去扫描另外三块。",
+        "note": "五块共用一条潜水路线；来源没有逐块给出洞内坐标。",
+        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091711",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/meteorites-selkie-hole.webp",
+            "alt": "寻路顺序示意，水下隧道，沿洞内通道搜索前两块，然后洞内水面，先浮出水面，找到中央深坑，然后向坑内下潜，继续搜索余下的三块。",
+            "credit": "本站制图 · 据 The Big Lead",
+            "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/"
+          }
+        ]
+      },
+      {
+        "name": "Belpoint · 岛北码头",
+        "location": "驶向 Capri 西面的 Belpoint 岛，从北岸靠近码头，检查栈桥底下。",
+        "mapUrl": "https://vicecitydb.org/map?focus=meteorite-chunks:belpoint-north-pier",
+        "note": "地图为 Vice City DB 标记的大致搜索范围，最后几步请按上文的地标查找。"
+      },
+      {
+        "name": "Leonida Bay · SOS 标志",
+        "location": "Bobcat Key 南面的孤岛位于海湾西侧。上岸后找 SOS 求救字样，碎片就在字样上。",
+        "mapUrl": "https://vicecitydb.org/map?focus=meteorite-chunks:leonida-bay-sos-island-sign",
+        "note": "地图为 Vice City DB 标记的大致搜索范围，最后几步请按上文的地标查找。"
+      },
+      {
+        "name": "Leonida Bay · 孤岛对面的沙滩",
+        "location": "从有 SOS 字样的那面穿过岛，到另一侧沙滩沿岸找第二块。",
+        "mapUrl": "https://vicecitydb.org/map?focus=meteorite-chunks:leonida-bay-sos-island-beach",
+        "note": "地图为 Vice City DB 标记的大致搜索范围，最后几步请按上文的地标查找。"
+      },
+      {
+        "name": "Leonida Bay · 灯塔下方",
+        "location": "去海湾中有灯塔的小岛，绕着塔底寻找。"
+      },
+      {
+        "name": "Sandbars · 南岛北岸",
+        "location": "从 Belpoint 往北抵达 Sandbars 群岛最南端的大岛，沿岛屿的北岸沙滩找。",
+        "mapUrl": "https://vicecitydb.org/map?focus=meteorite-chunks:sandbars-south-island",
+        "note": "地图为 Vice City DB 标记的大致搜索范围，最后几步请按上文的地标查找。"
+      },
+      {
+        "name": "Sandbars · 北岛栈桥",
+        "location": "找到群岛北端最大的一座岛，下到栈桥底部查看。",
+        "mapUrl": "https://vicecitydb.org/map?focus=meteorite-chunks:sandbars-north-island-pier",
+        "note": "地图为 Vice City DB 标记的大致搜索范围，最后几步请按上文的地标查找。"
+      },
+      {
+        "name": "Sandbars · 东岛北岬",
+        "location": "群岛最东面、左侧带细长绿色植被的岛屿，碎片在岛的最北端。",
+        "mapUrl": "https://vicecitydb.org/map?focus=meteorite-chunks:sandbars-east-island-north-point",
+        "note": "地图为 Vice City DB 标记的大致搜索范围，最后几步请按上文的地标查找。"
+      },
+      {
+        "name": "Sandbars · 小岛南岬",
+        "location": "东侧岛群最下面有一座小岛，沿岸走到小岛南端。",
+        "mapUrl": "https://vicecitydb.org/map?focus=meteorite-chunks:sandbars-east-cluster-south-tip",
+        "note": "地图为 Vice City DB 标记的大致搜索范围，最后几步请按上文的地标查找。"
+      },
+      {
+        "name": "Zephyr Islands · 搁浅游艇",
+        "location": "上群岛面积最大的岛，从东北岸找搁浅的豪华船，在船边搜索。",
+        "mapUrl": "https://vicecitydb.org/map?focus=meteorite-chunks:zephyr-islands-yacht",
+        "note": "地图为 Vice City DB 标记的大致搜索范围，最后几步请按上文的地标查找。"
+      },
+      {
+        "name": "Featherstone Islands · Meerwunder 桅杆",
+        "location": "到东南岛北岸找大型 Meerwunder 沉船。碎片紧贴船体，在倒下的桅杆下。",
+        "mapUrl": "https://vicecitydb.org/map?focus=meteorite-chunks:meerwunder-mast",
+        "note": "地图为 Vice City DB 标记的大致搜索范围，最后几步请按上文的地标查找。"
+      },
+      {
+        "name": "Saint Attaway · 西侧小岛",
+        "location": "离开主岛，前往群岛西侧单独的小岛，沿地表搜索。",
+        "mapUrl": "https://vicecitydb.org/map?focus=meteorite-chunks:saint-attaway-west",
+        "note": "地图为 Vice City DB 标记的大致搜索范围，最后几步请按上文的地标查找。"
+      },
+      {
+        "name": "Saint Attaway · 东南岛悬崖树林",
+        "location": "登上东南岛最大的断崖。步行跨过倒树到南侧，检查崖顶树丛。",
+        "mapUrl": "https://vicecitydb.org/map?focus=meteorite-chunks:saint-attaway-southeast-cliff",
+        "note": "地图为 Vice City DB 标记的大致搜索范围，最后几步请按上文的地标查找。"
+      },
+      {
+        "name": "Hyde Island · 水道小桥",
+        "location": "从西岸的小海湾进入，经过小码头往北，在桥底找碎片。",
+        "mapUrl": "https://vicecitydb.org/map?focus=meteorite-chunks:hyde-island-bridge",
+        "note": "地图为 Vice City DB 标记的大致搜索范围，最后几步请按上文的地标查找。"
+      },
+      {
+        "name": "Frampton · 大岛西岸",
+        "location": "到群岛的大岛，沿西海岸寻找靠水的碎片。",
+        "mapUrl": "https://vicecitydb.org/map?focus=meteorite-chunks:frampton-west-coast",
+        "note": "地图为 Vice City DB 标记的大致搜索范围，最后几步请按上文的地标查找。"
+      },
+      {
+        "name": "Frampton · 西岸北侧崖边",
+        "location": "从大岛西海岸的发现点向北走一小段，另一块靠着悬崖。",
+        "mapUrl": "https://vicecitydb.org/map?focus=meteorite-chunks:frampton-west-cliff",
+        "note": "地图为 Vice City DB 标记的大致搜索范围，最后几步请按上文的地标查找。"
+      },
+      {
+        "name": "Frampton · 东南岬角",
+        "location": "先选群岛东南位置的岛，走到该岛东南端的岬角。",
+        "mapUrl": "https://vicecitydb.org/map?focus=meteorite-chunks:frampton-southeast-point",
+        "note": "地图为 Vice City DB 标记的大致搜索范围，最后几步请按上文的地标查找。"
+      },
+      {
+        "name": "Frampton · 紧邻南岛的东南海岸",
+        "location": "从东南岬角前往正南方的下一座岛，在朝向相同的海岸上找。",
+        "mapUrl": "https://vicecitydb.org/map?focus=meteorite-chunks:frampton-south-island",
+        "note": "地图为 Vice City DB 标记的大致搜索范围，最后几步请按上文的地标查找。"
+      },
+      {
+        "name": "East Lummox County · 原木上的碎片",
+        "location": "在地图上找到 East Lummox County 字样，朝其中字母 M 的正北方找小岛，碎片就在岛上一根原木上。",
+        "mapUrl": "https://vicecitydb.org/map?focus=meteorite-chunks:east-lummox-log-island",
+        "note": "地图为 Vice City DB 标记的大致搜索范围，最后几步请按上文的地标查找。"
+      },
+      {
+        "name": "Waning Sands · 养老院办公室",
+        "location": "前往 Vinewood Beach 海滩带中段可进入的 Sands of Time 养老院。底层经过台球桌后进办公室，在书桌上找陨石碎片。",
+        "mapUrl": "https://vicecitydb.org/map?focus=meteorite-chunks:sands-of-time-office",
+        "note": "地图为 Vice City DB 标记的大致搜索范围，最后几步请按上文的地标查找。"
+      }
+    ]
+  },
+  {
+    "id": "meteorites-map",
+    "title": "陨石碎片地图图钉",
+    "total": null,
+    "unit": "处",
+    "description": "每条打开 GTABase 的对应图钉，可用岸线、树木和沉船核对。地图的 11 个标记是玩家目前已登记的点位；与其他实玩路线可能覆盖同一地点，不能据此推算全游戏总数。",
+    "sourceName": "GTABase 玩家地图",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=meteorite",
+    "items": [
+      {
+        "name": "营地陨石坑",
+        "location": "地图将营地陨坑归在 Ambrosia 周边。靠近受损的游客营地，找到撞击坑后检查中央碎片。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=meteorite#meteorite-006",
+        "videoUrl": "https://www.youtube.com/watch?v=9gXQ4KS5A8I",
+        "videoCredit": "Robbin Rams",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/meteorite-006.webp",
+            "alt": "GTABase 玩家在游戏地图上标出了山中营地和撞击坑的位置。",
+            "credit": "GTABase 玩家地图",
+            "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=meteorite#meteorite-006"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/meteorites-map.webp",
+            "alt": "GTABase 的陨石图钉分布总览，可搭配各条目的地图链接查看。",
+            "credit": "GTABase",
+            "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=meteorite"
+          }
+        ],
+        "note": "玩家录像中先出现一处遗落手机的营地。从这里沿山向东南下坡，第二处营地才有能拾取的小碎片。"
+      },
+      {
+        "name": "Watson Bay · 骸骨附近",
+        "location": "抵达图钉所在海岸，找地面上的遗骸，再沿其周边地面搜索。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=meteorite#meteorite-010"
+      },
+      {
+        "name": "Watson Bay · Dudz Island 金属结构",
+        "location": "登上 Dudz Island，到金属结构正下方，在结构中央寻找。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=meteorite#meteorite-011"
+      },
+      {
+        "name": "Watson Bay · Goose Key 骸骨",
+        "location": "对照地图找到 Goose Key 的骸骨，在遗骸紧邻的位置寻找。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=meteorite#meteorite-009"
+      },
+      {
+        "name": "Key Lento 一带 · 废弃间谍船北面",
+        "location": "沿岛东岸的潮线走，从搁浅的间谍船向北约三十米查找。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=meteorite#meteorite-007"
+      },
+      {
+        "name": "Key Lento 一带 · 入海口沙地",
+        "location": "到图钉所在的入海口，碎片在靠近遗骸的沙地上，离水边只有几步。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=meteorite#meteorite-008"
+      },
+      {
+        "name": "Key Lento 一带 · 石缝",
+        "location": "按图钉找到岩石堆，贴着石块间的空隙搜索。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=meteorite#meteorite-002",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/meteorite-002.webp",
+            "alt": "Key Lento 一带 · 石缝的玩家实机截图。",
+            "credit": "GTABase 玩家地图",
+            "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=meteorite#meteorite-002"
+          }
+        ]
+      },
+      {
+        "name": "Key Lento 一带 · 树根下",
+        "location": "前往图钉所示的树，检查树下被遮挡的位置。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=meteorite#meteorite-003",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/meteorite-003.webp",
+            "alt": "Key Lento 一带 · 树根下的玩家实机截图。",
+            "credit": "GTABase 玩家地图",
+            "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=meteorite#meteorite-003"
+          }
+        ]
+      },
+      {
+        "name": "Key Lento 一带 · 枯树",
+        "location": "在图钉旁找到枯树，查看树下的地面。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=meteorite#meteorite-001",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/meteorite-001.webp",
+            "alt": "Key Lento 一带 · 枯树的玩家实机截图。",
+            "credit": "GTABase 玩家地图",
+            "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=meteorite#meteorite-001"
+          }
+        ]
+      },
+      {
+        "name": "Key Lento 一带 · 倒木旁",
+        "location": "在标注区域找原木，沿木头旁的地面检查。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=meteorite#meteorite-004",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/meteorite-004.webp",
+            "alt": "Key Lento 一带 · 倒木旁的玩家实机截图。",
+            "credit": "GTABase 玩家地图",
+            "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=meteorite#meteorite-004"
+          }
+        ]
+      },
+      {
+        "name": "Key Lento 一带 · 营地旁的树",
+        "location": "到营地边缘找图钉所指的树，碎片在树旁。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=meteorite#meteorite-005",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/meteorite-005.webp",
+            "alt": "Key Lento 一带 · 营地旁的树的玩家实机截图。",
+            "credit": "GTABase 玩家地图",
+            "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=meteorite#meteorite-005"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gold-doubloons",
+    "title": "金杜布隆 · 沉船拾取点",
+    "total": null,
+    "unit": "条",
+    "description": "普通 Gold Doubloons 可交给 Key Lento 的 Kenton。以下按实际下潜搜索区域整理，同一处可能捡到多枚；Del Ocio 地图显示的十枚是该潜点的金币进度。自由海域全部金币的数量尚未核实。 各路段在同一次下潜中可能相接，下面按搜寻方法列出。",
+    "sourceName": "GTA BOOM · 沉船实测",
+    "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/",
+    "items": [
+      {
+        "name": "Del Ocio · 船头北面的陶器堆",
+        "location": "从 Kenton 店向东北出海，到 Key Lento 外海的 Nuestra Señora del Ocio 潜点。找到船头后向北游，陶器碎片旁有可开启的箱子。",
+        "sourceUrl": "https://thegameswiki.com/gta6/wiki/kentons-treasures",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/doubloons-shipwreck.webp",
+            "alt": "Kenton 潜区的沉船轮廓，用船头定位北侧水域。",
+            "credit": "NerdsChalk",
+            "sourceUrl": "https://nerdschalk.com/gta-6-underwater-treasure-gold-doubloons/"
+          }
+        ],
+        "note": "首次任务中可用破陶器和木片认出这片沙地。船头北面的低石脊与海龟出没的沙地，也有玩家报告过探测信号。"
+      },
+      {
+        "name": "Del Ocio · 货舱入口",
+        "location": "潜到船体开口处，沿通往货舱的入口搜索地面沙层，留意金属探测器变绿时的拾取提示。",
+        "sourceUrl": "https://thegameswiki.com/gta6/wiki/kentons-treasures",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/doubloons-gear.webp",
+            "alt": "在此潜点使用的金属探测器，可从水下装备栏选择。",
+            "credit": "NerdsChalk",
+            "sourceUrl": "https://nerdschalk.com/gta-6-underwater-treasure-gold-doubloons/"
+          }
+        ]
+      },
+      {
+        "name": "Del Ocio · 蘑菇状珊瑚",
+        "location": "从沉船向北，寻找形状像蘑菇的一簇珊瑚，在珊瑚根部查找。",
+        "sourceUrl": "https://thegameswiki.com/gta6/wiki/kentons-treasures"
+      },
+      {
+        "name": "Del Ocio · 东北方珊瑚边缘",
+        "location": "绕到沉船东北的海床，查看珊瑚下方，再顺着珊瑚边缘搜索附近的金币。",
+        "sourceUrl": "https://thegameswiki.com/gta6/wiki/kentons-treasures"
+      },
+      {
+        "name": "Del Ocio · 回访时的东侧沙地",
+        "location": "若首次任务后仍缺金币，从船体东侧沿矮石扫探测器。GTA BOOM 实测在旁边的沙地一次挖取即可使该潜点由 7/10 变成 10/10。",
+        "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-del-ocio-map.jpg",
+            "alt": "清空潜点后的地图卡片标出了 Del Ocio 与 Key Lento 的相对位置。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
+          },
+          {
+            "url": "/gtavi-cn/assets/discoveries/more-del-ocio-dig.jpg",
+            "alt": "船壳东侧的沙地出现 Search 挖掘提示。",
+            "credit": "GTA BOOM",
+            "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
+          }
+        ]
+      },
+      {
+        "name": "Del Ocio · 救出 Dobbs 后的船舱",
+        "location": "在 Island Dreams 的救援环节抬起压着 Dobbs 的金属格栅。格栅落下后，游进刚打开的船体内侧，靠近舱底的拾取提示。",
+        "sourceUrl": "https://www.nexzyapp.com/games/grand-theft-auto-vi/guide/island-dreams",
+        "note": "Nexzy 与 Output Lag 都记录了救援后可在船内取金币；各自攻略中拾取的先后次序不同。 舱内路线与货舱入口条目可能通向同一处拾取点。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/doubloons-inside-hull.webp",
+            "alt": "救出 Dobbs 后进入船舱，舱内出现可调查的水下宝物。",
+            "credit": "Nexzy · Rockstar Games 游戏画面",
+            "sourceUrl": "https://www.nexzyapp.com/games/grand-theft-auto-vi/guide/island-dreams"
+          }
+        ]
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=Sv1_DptbiYE&t=502s",
+    "videoCredit": "GTA Series Videos"
+  }
+]

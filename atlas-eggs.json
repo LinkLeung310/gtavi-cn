@@ -1,0 +1,1684 @@
+[
+  {
+    "id": "pelican-crab-lab",
+    "title": "废弃实验室里藏着一只巨蟹",
+    "region": "马里亚纳县 · Pelican Valley",
+    "series": "隐藏事件",
+    "intro": "沿研究站的木屋查找供电开关，再用实验记录解开两个密码。巨蟹会在你离开终端时突然出现。",
+    "steps": [
+      "从 Key Lento 出发，前往北侧 Pelican Valley 的废弃研究站。先在木屋外合上电闸，再到破掉的培养容器旁读推车上的实验记录，记住成功样本 0036。",
+      "在另一间屋查看地上的 CLEAVES 字样，回到电脑输入它并翻看档案。离开电脑时留意头顶。",
+      "保险柜的提示指向成功样本编号的两倍，输入 0072 取得纸条。沿铁门后的路到码头木屋，在门边键盘输入纸条上的 0212。"
+    ],
+    "confirmation": "终端事件会出现巨型变异蟹。第二道门后的尸体旁能找到 Crabshack VF5。",
+    "sourceName": "忘川无语 / 游民星空",
+    "sourceUrl": "https://www.gamersky.com/handbook/202611/2250228.shtml",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/crab.jpg",
+        "width": 1348,
+        "height": 849,
+        "alt": "离开实验终端后扑向角色的变异巨蟹",
+        "sourceName": "忘川无语 / 游民星空",
+        "sourceUrl": "https://www.gamersky.com/handbook/202611/2250228.shtml"
+      },
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/crab-lab.jpg",
+        "width": 1115,
+        "height": 749,
+        "alt": "木屋旁边的供电开关位置",
+        "sourceName": "忘川无语 / 游民星空",
+        "sourceUrl": "https://www.gamersky.com/handbook/202611/2250228.shtml"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/crab.jpg",
+    "videos": [
+      {
+        "title": "《GTA6》巨型螃蟹，完整任务实机 · 她和我都没有说",
+        "url": "https://www.bilibili.com/video/BV1mXsb6dEjS/",
+        "bvid": "BV1mXsb6dEjS"
+      }
+    ],
+    "sources": [
+      {
+        "name": "Polygon",
+        "url": "https://www.polygon.com/gta-6-giant-enemy-crab-e3/"
+      }
+    ]
+  },
+  {
+    "id": "port-gellhorn-cowboy-hat",
+    "title": "在庭院旧货摊买到亚瑟同款牛仔帽",
+    "region": "盖尔霍恩港 · Moses 车行以南",
+    "series": "荒野大镖客致敬",
+    "intro": "带上 35 美元，留意院子前拴着气球的房子。帽子放在旧货里，商店菜单里找不到这处摊位。",
+    "steps": [
+      "第二章在盖尔霍恩港寻找 Moses 的修车铺，沿路往南，到地图圈出的住宅区查看院子前面的气球。",
+      "进院子走到靠后的沙发和吉他盒旁，对准棕色牛仔帽试戴，确认物品名 Genuine Cowboy Hat 后付款。"
+    ],
+    "confirmation": "换装后可以看到帽檐上的绳结和《荒野大镖客 2》中亚瑟的帽子相似。",
+    "sourceName": "GamesHorizon",
+    "sourceUrl": "https://gameshorizon.com/guides/gta-6-arthur-morgans-hat-easter-egg-location/",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/hat-close.jpg",
+        "width": 1920,
+        "height": 1080,
+        "alt": "住宅院子里的旧货摊，沙发与其他家具摆在一起",
+        "sourceName": "GamesHorizon",
+        "sourceUrl": "https://gameshorizon.com/guides/gta-6-arthur-morgans-hat-easter-egg-location/"
+      },
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/hat-map.jpg",
+        "width": 1920,
+        "height": 1080,
+        "alt": "庭院义卖与附近车行在地图上的相对位置",
+        "sourceName": "GamesHorizon",
+        "sourceUrl": "https://gameshorizon.com/guides/gta-6-arthur-morgans-hat-easter-egg-location/"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/hat-close.jpg",
+    "videos": [
+      {
+        "title": "以防你不知道，《GTA6》可以找到亚瑟的帽子！ · 她和我都没有说",
+        "url": "https://www.bilibili.com/video/BV1k7sB6rExT/",
+        "bvid": "BV1k7sB6rExT"
+      }
+    ],
+    "sources": [
+      {
+        "name": "IGN 实机演示",
+        "url": "https://www.youtube.com/watch?v=HAIx2b9ThL8"
+      }
+    ]
+  },
+  {
+    "id": "belville-mystery-house",
+    "title": "找到《圣安地列斯》照片里的房子，读车库留言",
+    "region": "伦纳德县 · Belville",
+    "series": "系列旧作致敬",
+    "intro": "《圣安地列斯：最终版》中酒吧墙上的神秘照片，能和 Belville 一栋住宅的屋顶、棕榈树和车库对上。",
+    "steps": [
+      "前往 Belville 的 Grace Ave 附近，从街对面看房子正面。对照图中两棵棕榈、围栏、车库与屋顶的排列。",
+      "绕到相连的车库并进入，逐张读墙上的便签。屋主记下了长得相同的路人、门后空无一物的房子，以及离不开这个州的经历。",
+      "车库里还有一张床，低头查看床底可找到陨石碎片。同一车库另有 Illuminaughty 紫卡，收集时注意分开确认。",
+      "出门检查车道上的轿车。原作者在打开后备箱时遇到盘着的活蛇，镜头里可以看清它藏在行李厢内。"
+    ],
+    "confirmation": "车库内还能找到反复出现的数字 6。房屋比对和屋内留言均能在游戏中直接查看。",
+    "sourceName": "GAMES.GG",
+    "sourceUrl": "https://games.gg/news/gta-6-belville-house-2021-image/",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/house.jpg",
+        "width": 4096,
+        "height": 1152,
+        "alt": "左、右两张图对照旧作照片与本作住宅的屋顶、棕榈和围栏",
+        "sourceName": "Jared / GTA Wiki",
+        "sourceUrl": "https://x.com/GTAWikiOfficial/status/2123073254508126385"
+      },
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/belville-trunk-snake.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": "车道上的轿车后备箱打开，里面盘着一条蛇",
+        "sourceName": "R星探员 · ZacCoxTV 中文字幕",
+        "sourceUrl": "https://www.bilibili.com/video/BV1Fhsh6SELo/"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/house.jpg",
+    "videos": [
+      {
+        "title": "【GTA6】SA最终版酒馆照片的房子，被找到了 · 秋巷的拐角",
+        "url": "https://www.bilibili.com/video/BV1EtsQ6GEYq/",
+        "bvid": "BV1EtsQ6GEYq"
+      },
+      {
+        "title": "R星太会整活了！50个《GTA6》隐藏彩蛋全解析！ · R星探员",
+        "url": "https://www.bilibili.com/video/BV1Fhsh6SELo/?t=431",
+        "bvid": "BV1Fhsh6SELo",
+        "start": 431
+      }
+    ],
+    "sources": [
+      {
+        "name": "Vice City DB · 床底陨石定位",
+        "url": "https://vicecitydb.org/map?focus=meteorite-chunks:belville-garage-bed"
+      }
+    ]
+  },
+  {
+    "id": "kalaga-meteorite",
+    "title": "在卡拉加山营地寻找发光陨石",
+    "region": "卡拉加山 · Hillside Campsite",
+    "series": "荒野奇观",
+    "intro": "露营地附近的一小块地面冒出烟雾。走近坑底的发光碎片，可以直接拾取。",
+    "steps": [
+      "从 Dawson Dam 朝西南前往 Mount Kalaga 的 Hillside Campsite，在帐篷附近寻找浅坑。夜晚碎片的光线更容易辨认。",
+      "沿坑边走下去，将视角对准发光的石块。出现 Meteorite 的拾取提示后再互动。"
+    ],
+    "confirmation": "物品收入背包后，可以在 Kenton 或典当行查看出售选项。",
+    "sourceName": "忘川无语 / 游民星空",
+    "sourceUrl": "https://www.gamersky.com/handbook/202611/2250322.shtml",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/meteor.jpg",
+        "width": 1132,
+        "height": 772,
+        "alt": "山坡夜色中发光的碎片与拾取提示",
+        "sourceName": "忘川无语 / 游民星空",
+        "sourceUrl": "https://www.gamersky.com/handbook/202611/2250322.shtml"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/meteor.jpg",
+    "videos": [
+      {
+        "title": "【4K60帧】GTA6神秘彩蛋！卡拉加山顶发现发光外星陨石坑附地图位置 · wbconnie",
+        "url": "https://www.bilibili.com/video/BV1gNsh6qELn/",
+        "bvid": "BV1gNsh6qELn"
+      }
+    ],
+    "sources": [
+      {
+        "name": "Enzo’s Domain · 点位核对",
+        "url": "https://www.enzoalder.com/gta-vi/easter-eggs"
+      }
+    ]
+  },
+  {
+    "id": "hamlet-alien-rescue",
+    "title": "UFO 后续：穿过梦境，到地下基地救出外星人",
+    "region": "凯利县 · Hamlet 以南",
+    "series": "夜间奇遇",
+    "intro": "完成星光旅馆附近的首次绑架后，睡觉可能进入一个全白的房间。梦里的顺序要留到现实中的地下设施再用一次。",
+    "steps": [
+      "完成第一次林间 UFO 遭遇，做一些其他活动后回去睡觉。在纯白的梦境中转身进黑门，蹲下贴左侧绕过会爆裂的蛋。",
+      "与行星房中央的球互动。看键盘上方每组横线的数量，按图案顺序输密码并记下。下一块面板从左往右编号，依次按 4、3、4、3、1，让灯全部变蓝。",
+      "前方三个房间，先走左门拿牛奶，再到右门放入机器。醒来后去 Hamlet 南方的设施，从院子右侧的双开门下楼。",
+      "重复梦中的门禁密码、蓝灯与牛奶谜题，从容器抱起外星人后立即返回电梯，到室外看完接应。",
+      "手机新闻也有相关线索。打开新闻应用，找题为 Illegal Aliens from the Sky? 的文章，读市民报告的奇怪光线与失踪传闻。这是游戏世界里的新闻，可在实际救援前后单独查看。"
+    ],
+    "confirmation": "离开设施后会出现飞船接走外星人的演出，随后还能看到它返回。",
+    "sourceName": "Game Rant",
+    "sourceUrl": "https://gamerant.com/gta-6-aliens-mysterious-location-area-51-code/",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/alien-hi.jpg",
+        "width": 3840,
+        "height": 2160,
+        "alt": "基地救援后可以抱起的外星人",
+        "sourceName": "Game Rant",
+        "sourceUrl": "https://gamerant.com/gta-6-aliens-mysterious-location-area-51-code/"
+      },
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/alien-dream.jpg",
+        "width": 3840,
+        "height": 2160,
+        "alt": "密码键盘上方的横线是梦境给出的线索",
+        "sourceName": "Game Rant",
+        "sourceUrl": "https://gamerant.com/gta-6-aliens-mysterious-location-area-51-code/"
+      },
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/leonida-ufo-phone-news.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": "游戏手机新闻页上刊登的 UFO 目击报道",
+        "sourceName": "R星探员 · T5G 中文字幕",
+        "sourceUrl": "https://www.bilibili.com/video/BV1Cos46LEuK/"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/alien-hi.jpg",
+    "videos": [
+      {
+        "title": "GTA6营救外星人隐藏任务全流程！GTA6外星人UFO终极彩蛋！ · 老蕉Banous",
+        "url": "https://www.bilibili.com/video/BV1aFsb6AENy/",
+        "bvid": "BV1aFsb6AENy"
+      },
+      {
+        "title": "《GTA6》30个彩蛋盘点：麦克的船、德克斯特公寓与神秘生物 · R星探员",
+        "url": "https://www.bilibili.com/video/BV1Cos46LEuK/?t=493",
+        "bvid": "BV1Cos46LEuK",
+        "start": 493
+      }
+    ],
+    "sources": [
+      {
+        "name": "游民星空中文实测",
+        "url": "https://www.gamersky.com/handbook/202611/2250155.shtml"
+      },
+      {
+        "name": "T5G · 彩蛋实机",
+        "url": "https://www.youtube.com/watch?v=V9JgeA64VYE"
+      }
+    ]
+  },
+  {
+    "id": "key-lento-boat-gps",
+    "title": "在帆船导航仪里认出洛圣都",
+    "region": "马里亚纳县 · Key Lento",
+    "series": "系列旧作致敬",
+    "intro": "杰森住处院子里的帆船在陆地上架着，但它的导航仪依然显示一张地图。",
+    "steps": [
+      "在开局住处的院子找到架高的 Marquis 帆船，绕到船尾，上去后走到船舵旁。",
+      "用望远镜或游戏内手机相机放大船舵边的小导航屏，观察海岸轮廓和陆地边缘。"
+    ],
+    "confirmation": "屏幕显示《GTA V》洛圣都所在地图的轮廓。船主身份在这处场景中没有说明。",
+    "sourceName": "KianChopper · 实机记录",
+    "sourceUrl": "https://www.youtube.com/watch?v=-_Gi1S41R3g",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/boat.jpg",
+        "width": 3840,
+        "height": 2160,
+        "alt": "望远镜视野下的船载显示器与洛圣都地图",
+        "sourceName": "u/rahiou / Enzo’s Domain",
+        "sourceUrl": "https://www.enzoalder.com/gta-vi/easter-eggs"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/boat.jpg",
+    "videos": [
+      {
+        "title": "《GTA6》30个彩蛋盘点：麦克的船、德克斯特公寓与神秘生物 · R星探员",
+        "url": "https://www.bilibili.com/video/BV1Cos46LEuK/",
+        "bvid": "BV1Cos46LEuK"
+      },
+      {
+        "title": "KianChopper · 船舵上的导航屏",
+        "url": "https://www.youtube.com/watch?v=-_Gi1S41R3g"
+      }
+    ],
+    "sources": [
+      {
+        "name": "Vice City DB 点位核对",
+        "url": "https://vicecitydb.org/easter-eggs/michael-de-santa-boat"
+      }
+    ]
+  },
+  {
+    "id": "snapmatic-race-and-chase",
+    "title": "在 Snapmatic 里刷到 Rockstar 自嘲跳票的梗图",
+    "region": "游戏内手机 · Snapmatic",
+    "series": "手机与广播",
+    "intro": "游戏里的玩家等着《Race and Chase 7》上市，也在用图片吐槽跳票。两条不同的帖子都玩了这个梗。",
+    "steps": [
+      "打开游戏手机的 Snapmatic 信息流。帖子会轮换，逐条查看图和配文。",
+      "找一张儿童动画风格游戏的图片，配文拿它和迟迟未出的 Race and Chase 7 比较；另一张是用头痛范围取笑游戏又延期一年的图。"
+    ],
+    "confirmation": "在帖文中看见 Race and Chase 7 的名称，即可区分这两张图和其他随机段子。",
+    "sourceName": "GamesRadar+",
+    "sourceUrl": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-shockingly-accurate-instagram-memes-make-fun-of-rockstars-delays-and-more-as-doomscrolling-becomes-one-of-the-best-new-activities-in-the-game/",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/race.jpg",
+        "width": 897,
+        "height": 1503,
+        "alt": "Snapmatic 帖子将 Barnyard Blue 和 Race and Chase 7 放在一起比较",
+        "sourceName": "DiscussingFilm / X",
+        "sourceUrl": "https://x.com/DiscussingFilm/status/2123231645285126622"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/race.jpg",
+    "videos": [
+      {
+        "title": "《GTA6》30个彩蛋盘点：麦克的船、德克斯特公寓与神秘生物 · R星探员",
+        "url": "https://www.bilibili.com/video/BV1Cos46LEuK/",
+        "bvid": "BV1Cos46LEuK"
+      }
+    ]
+  },
+  {
+    "id": "phoenix-seinfeld-plate",
+    "title": "不死鸟车尾藏着《宋飞正传》的车牌",
+    "region": "第一章 · Phoenix",
+    "series": "影视致敬",
+    "intro": "这处致敬只需要认准一串字母。车辆开动后也能看见，最方便的办法是下车绕到车后。",
+    "steps": [
+      "在第一章取回带有火焰涂装的 Phoenix 后把它停好，走到后保险杠旁。",
+      "用手机放大车牌，查看上面完整的字母组合 ASSMAN。这个组合也出现在《宋飞正传》第六季中 Kramer 收到的那张错发车牌上。"
+    ],
+    "confirmation": "确认对象时同时核对车款、火焰涂装和车尾的六个字母。",
+    "sourceName": "Critical Hits",
+    "sourceUrl": "https://criticalhits.com.br/games/gta-6-esconde-referencia-a-seinfeld-na-placa-do-carro-de-jason/",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/plate.jpg",
+        "width": 1920,
+        "height": 960,
+        "alt": "游戏中从后方观察 Phoenix 的位置，可沿保险杠寻找车牌",
+        "sourceName": "Critical Hits",
+        "sourceUrl": "https://criticalhits.com.br/games/gta-6-esconde-referencia-a-seinfeld-na-placa-do-carro-de-jason/"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/plate.jpg"
+  },
+  {
+    "id": "key-lento-rx-men",
+    "title": "在便利店杂志架读到恶搞《X 战警》的 RX Men",
+    "region": "马里亚纳县 · Key Lento",
+    "series": "漫画致敬",
+    "intro": "ED Comics 把超级英雄写成了一群以药物和医学术语命名的角色，连反派也叫“安慰剂博士”。",
+    "steps": [
+      "在 Key Lento 进入 24/7 便利店，沿墙找彩色杂志架，对准书架检查可阅读物。",
+      "选择 RX Men 并翻页，找封面或内页上的 Dr. Placebo，再找 Capsule、Side Effect 等角色的名字。"
+    ],
+    "confirmation": "出版方是 ED Comics，售价标作 1.25 美元；对照角色名字和对白可以看懂这层戏仿。",
+    "sourceName": "ComicBook.com",
+    "sourceUrl": "https://comicbook.com/gaming/news/where-to-find-gta-6s-x-men-parody-comic-how-the-characters-compare/",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/rx.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": "角色正面朝向 24/7 店内摆放漫画的杂志架",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/rx.jpg",
+    "sources": [
+      {
+        "name": "PowerPyx · 书刊点位",
+        "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+      }
+    ]
+  },
+  {
+    "id": "day-release-candle-room",
+    "title": "在酒店派对走廊撞见烛光房",
+    "region": "第一章 · Day Release",
+    "series": "任务隐藏场景",
+    "intro": "露西亚穿过派对酒店时，可以打开走廊两旁的门。大多数门后还有人在聚会，其中一间却格外安静。",
+    "steps": [
+      "推进 Day Release 到露西亚离开浴室的段落，先留在走廊，逐一打开侧门。",
+      "查看每个房间内部。部分玩家在标为 305 的门后遇到烛光房，也有记录显示房间内容会变化，可以继续尝试别的门。"
+    ],
+    "confirmation": "烛光环绕的暗室中，一名沾着血迹的人背对门站着。确认依据是房间内的布置。",
+    "sourceName": "brownrockykyle · 实机记录",
+    "sourceUrl": "https://www.youtube.com/watch?v=mB1xDk02j58",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/hotel.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": "从酒店派对走廊的门口看见红色烛光和房内人影",
+        "sourceName": "brownrockykyle",
+        "sourceUrl": "https://www.youtube.com/watch?v=mB1xDk02j58"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/hotel.jpg",
+    "videos": [
+      {
+        "title": "brownrockykyle · 派对隐藏房间",
+        "url": "https://www.youtube.com/watch?v=mB1xDk02j58"
+      }
+    ],
+    "sources": [
+      {
+        "name": "多位玩家的复现记录",
+        "url": "https://vicecitydb.org/easter-eggs/day-release-candle-room"
+      }
+    ]
+  },
+  {
+    "id": "key-lento-fatal-incursion",
+    "title": "在海边读 Fatal Incursion 乐队纪念碑",
+    "region": "马里亚纳县 · Key Lento 西南端",
+    "series": "GTA Online 致敬",
+    "intro": "洛圣都的乐队在群岛最南面的海边留下了一块纪念牌。等到晚上，牌子周围的烛光会更显眼。",
+    "steps": [
+      "从 Sunbelt Highway 转向 Key Lento 西南角，在 Barnacle Beauties 以西的海边寻找竖立的小型雕像和纪念牌。",
+      "靠近读牌面，查看乐队名和落款 Fooligan Society of Leonida；再打开 WAiNK 对准纪念装置进行扫描。"
+    ],
+    "confirmation": "牌文交代了飞机在海峡坠落的经过，并提到一首乐迷没机会在现场听到的歌。",
+    "sourceName": "GTABase",
+    "sourceUrl": "https://x.com/GTABase/status/2123178732827394217",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/fatal.jpg",
+        "width": 2048,
+        "height": 1152,
+        "alt": "纪念牌与献给乐队的蜡烛，牌面能读到落款和歌名",
+        "sourceName": "GTABase",
+        "sourceUrl": "https://x.com/GTABase/status/2123178732827394217"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/fatal.jpg",
+    "sources": [
+      {
+        "name": "Vice City DB · 路线",
+        "url": "https://vicecitydb.org/easter-eggs/fatal-incursion-memorial"
+      },
+      {
+        "name": "Push Square · 扫描位置",
+        "url": "https://www.pushsquare.com/guides/gta-6-waink-sculpture-locations"
+      }
+    ]
+  },
+  {
+    "id": "watson-bay-sos-island",
+    "title": "在求救小岛拼出 SOS，检查遗落手机",
+    "region": "马里亚纳县 · Watson Bay 以西",
+    "series": "荒岛遗物",
+    "intro": "从空中能看见沙地上巨大的 SOS。登上这座小岛后，岸边还能找到求救者留下的手机。",
+    "steps": [
+      "从 Watson Bay 朝西出海，寻找孤立小岛。在沙滩上方或靠岸时认准排成三个大字母的标记。",
+      "下船沿标记周围搜索，查看另一处 SEND BEER 字样。找到遗落的手机后互动，播放保存的视频。"
+    ],
+    "confirmation": "沙滩上的求救信号和手机录像都可以在同一座小岛上找到。",
+    "sourceName": "Robbin Rams · 实机定位",
+    "sourceUrl": "https://www.youtube.com/watch?v=VnANhtl6JiU&t=42s",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/sos.jpg",
+        "width": 1918,
+        "height": 1078,
+        "alt": "沙滩上用深色材料排成的大写 SOS 字样",
+        "sourceName": "忘川无语",
+        "sourceUrl": "https://www.bilibili.com/video/BV1TnsY6KE82/"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/sos.jpg",
+    "videos": [
+      {
+        "title": "GTA6特殊彩蛋，写着求救信号的小岛 · 忘川无语",
+        "url": "https://www.bilibili.com/video/BV1TnsY6KE82/",
+        "bvid": "BV1TnsY6KE82"
+      }
+    ]
+  },
+  {
+    "id": "safehouse-tenebrae-lux",
+    "title": "在安全屋电视里玩 Tenebrae Lux",
+    "region": "杰森安全屋 · 游戏机",
+    "series": "游戏中的游戏",
+    "intro": "房间墙上的游戏宣传画在剧情里有实际对应的作品。用游戏机可以进入一款第一人称解谜游戏。",
+    "steps": [
+      "在杰森住处找与电视相连的游戏机，互动后从可玩的游戏中选 Tenebrae Lux。",
+      "进入第一人称场景后仔细阅读桌面的文件，调查电话等物件，再按照游戏内线索解谜。",
+      "在同一个 JoySystem 选单能切换 Street Trash III 和 Time Jackers Rewind。第一章可玩，第二章暂时不能使用家用机，第三章起再回来即可。",
+      "想完成游戏内的电子游戏清单，还要到街机上玩 Bang For Your Buck。Port Gellhorn 的 Bargain World 服装店门外就有一台。"
+    ],
+    "confirmation": "屏幕已切换为可以控制的独立游戏。作品标题与《光与影：33 号远征队》的联系属于玩家解读。",
+    "sourceName": "Vice City DB",
+    "sourceUrl": "https://vicecitydb.org/easter-eggs/tenebrae-lux-video-game",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/lux.jpg",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Tenebrae Lux 黑白解谜场景中放置文件的桌面",
+        "sourceName": "fantasticboy521",
+        "sourceUrl": "https://www.bilibili.com/video/BV1Sosv67Ebm/"
+      },
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/safehouse-joysystem-selection.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": "JoySystem 菜单上选中 Time Jackers Rewind，下方可看见另外两款游戏",
+        "sourceName": "PowerPyx · 四款电子游戏位置",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-video-game-locations/"
+      },
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/arcade-bang-for-buck.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": "街机屏幕上的 Bang For Your Buck 标题和开始提示",
+        "sourceName": "PowerPyx · 四款电子游戏位置",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-video-game-locations/"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/lux.jpg",
+    "videos": [
+      {
+        "title": "gta6 解谜小游戏Tenebrae Lux 电话号码解谜教程 · fantasticboy521",
+        "url": "https://www.bilibili.com/video/BV1Sosv67Ebm/",
+        "bvid": "BV1Sosv67Ebm"
+      },
+      {
+        "title": "《GTA6》30个彩蛋盘点：麦克的船、德克斯特公寓与神秘生物 · R星探员",
+        "url": "https://www.bilibili.com/video/BV1Cos46LEuK/?t=394",
+        "bvid": "BV1Cos46LEuK",
+        "start": 394
+      }
+    ],
+    "sources": [
+      {
+        "name": "PowerPyx · 四款电子游戏位置",
+        "url": "https://www.powerpyx.com/gta-6-all-video-game-locations/"
+      },
+      {
+        "name": "T5G · 彩蛋实机",
+        "url": "https://www.youtube.com/watch?v=V9JgeA64VYE"
+      }
+    ]
+  },
+  {
+    "id": "capri-ritual-warehouse",
+    "title": "在 Capri 北部废弃仓库触发五芒星事件",
+    "region": "马里亚纳县 · Capri 北部",
+    "series": "超自然事件",
+    "intro": "仓库地面的烛阵和人体轮廓可以触发一段战斗奇遇，建议在游戏中提前存档。",
+    "steps": [
+      "到 Capri 豪宅区以北找到废弃仓库。进入后找地上的五芒星、蜡烛和中央的人体形状。",
+      "将游戏内的 NPC 遗体放在轮廓中央，等待画面与灯光发生变化；事件中的敌人会随之出现。",
+      "按游戏战斗提示应对敌人。实机记录中，火焰伤害可以结束这场遭遇。"
+    ],
+    "confirmation": "角色会进入幻觉般的场景并遭遇追击者。",
+    "sourceName": "游民星空",
+    "sourceUrl": "https://www.gamersky.com/news/202611/2250270.shtml",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/pent.jpg",
+        "width": 832,
+        "height": 464,
+        "alt": "仓库内的烛火与异色光线是仪式现场的辨认线索",
+        "sourceName": "游民星空",
+        "sourceUrl": "https://www.gamersky.com/news/202611/2250270.shtml"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/pent.jpg",
+    "videos": [
+      {
+        "title": "《GTA6》神秘恶魔仪式彩蛋任务 · 游民星空官方",
+        "url": "https://www.bilibili.com/video/BV135sq6REhJ/",
+        "bvid": "BV135sq6REhJ"
+      }
+    ]
+  },
+  {
+    "id": "pineapple-bus-stop",
+    "title": "沿公路找《海绵宝宝》的菠萝屋车站",
+    "region": "雷奥尼达州 · 公路公交站",
+    "series": "动画致敬",
+    "intro": "公路边有一座可以走近查看的菠萝形候车亭。屋顶的叶子和圆舱门很像比奇堡里的菠萝屋。",
+    "steps": [
+      "沿雷奥尼达的公路留意公交站；要看作者拍到的位置，可从原攻略打开随文互动地图。",
+      "在候车亭正面停下，绕到侧面查看菠萝外壳、绿色长叶和嵌入外壳的门。"
+    ],
+    "confirmation": "等候处的整个外壳都是一颗巨大的黄色菠萝，和普通站牌的外观差别明显。",
+    "sourceName": "R星探员 / 游民星空",
+    "sourceUrl": "https://www.gamersky.com/handbook/202611/2250346.shtml",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/sponge.jpg",
+        "width": 1376,
+        "height": 965,
+        "alt": "公路旁的菠萝屋候车亭，屋顶伸出长叶",
+        "sourceName": "R星探员 / 游民星空",
+        "sourceUrl": "https://www.gamersky.com/handbook/202611/2250346.shtml"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/sponge.jpg",
+    "videos": [
+      {
+        "title": "《GTA6》30个彩蛋盘点：麦克的船、德克斯特公寓与神秘生物 · R星探员",
+        "url": "https://www.bilibili.com/video/BV1Cos46LEuK/",
+        "bvid": "BV1Cos46LEuK"
+      }
+    ]
+  },
+  {
+    "id": "boobie-time-little-sam",
+    "title": "第三章 Boobie Time 里的 Little Sam",
+    "region": "第三章 · Boobie Time",
+    "series": "人物客串",
+    "intro": "杰森和 Boobie Ike 照面时，留意对方提到的一位不爱说话的同伴。以下包含这段任务的人物信息。",
+    "steps": [
+      "进入第三章的 Boobie Time，在杰森见到 Boobie Ike 的对话段落开启字幕。",
+      "听 Boobie 提及 Little Sam 的名字，观察镜头切向的留胡须男性。玩家将他的造型同 Rockstar 联合创始人 Sam Houser 以及《GTA III》的 Sam 相联系。"
+    ],
+    "confirmation": "能够直接从对白核对的是 Little Sam 的名字。现实人物原型属于媒体和玩家的比对。",
+    "sourceName": "GamesRadar+",
+    "sourceUrl": "https://www.gamesradar.com/games/grand-theft-auto/it-sure-looks-like-rockstar-co-founder-sam-houser-is-hiding-in-gta-6-as-fans-find-little-sam-easter-egg-that-calls-back-to-gta-3/",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/sam.jpg",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Boobie Time 剧情片段中的 Little Sam 近景",
+        "sourceName": "GamesRadar+",
+        "sourceUrl": "https://www.gamesradar.com/games/grand-theft-auto/it-sure-looks-like-rockstar-co-founder-sam-houser-is-hiding-in-gta-6-as-fans-find-little-sam-easter-egg-that-calls-back-to-gta-3/"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/sam.jpg",
+    "videos": [
+      {
+        "title": "TheGamingRevolution · Little Sam 出场片段",
+        "url": "https://www.youtube.com/watch?v=FYePFpp0Rp8"
+      }
+    ]
+  },
+  {
+    "id": "key-lento-body-copy",
+    "title": "在杰森的健身露台上读到五代瑜伽教练",
+    "region": "马里亚纳县 · Key Lento",
+    "series": "系列旧作致敬",
+    "intro": "第一章可以在家里的健身器材旁翻到一本 Body Copy。熟悉麦克家庭故事的玩家可以从书里认出老面孔。",
+    "steps": [
+      "第一章回到杰森的 Key Lento 住处。走到屋后有健身器械的露台，在靠器械的桌上寻找杂志。",
+      "打开 Body Copy，翻阅介绍瑜伽教练的内容，留意 Fabian LaRouche 的名字。建议在住处仍可自由进出时完成。"
+    ],
+    "confirmation": "桌上摆着可以翻阅的实体杂志；阅读的位置与图上圈出的露台桌面相符。",
+    "sourceName": "PowerPyx",
+    "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/body.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": "露台上的训练器材与圈出目标杂志的桌面",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/body.jpg",
+    "videos": [
+      {
+        "title": "ZacCoxTV · 1 分 53 秒查看杂志",
+        "url": "https://www.youtube.com/watch?v=bCKm934JnY0&t=113s"
+      }
+    ]
+  },
+  {
+    "id": "washington-princess-robot",
+    "title": "在 Y Hotel 门外找《Princess Robot Bubblegum》雕像",
+    "region": "Vice Beach · Washington Beach",
+    "series": "系列动画致敬",
+    "intro": "GTA 系列的虚构动画主角被做成一座醒目的雕像，就摆在酒店外。",
+    "steps": [
+      "到 Washington Beach 的 Y Hotel，面对酒店主入口，在右边的人行区域寻找彩色卡通人物。",
+      "把镜头转向雕像整体，打开 WAiNK 进行扫描，阅读进度界面收录的名称。"
+    ],
+    "confirmation": "扫描后会增加一项 Sculptures 记录，也能在近处看清角色的发型、服装和姿势。",
+    "sourceName": "Push Square",
+    "sourceUrl": "https://www.pushsquare.com/guides/gta-6-waink-sculpture-locations",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/princess.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": "Y Hotel 入口旁的动画人物雕像和底座",
+        "sourceName": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/princess.jpg",
+    "sources": [
+      {
+        "name": "PowerPyx · 雕像点位",
+        "url": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+      }
+    ]
+  },
+  {
+    "id": "vice-beach-ocean-view",
+    "title": "重回老罪城的海景酒店",
+    "region": "Vice Beach · Ocean Drive",
+    "series": "系列旧作致敬",
+    "intro": "《罪恶都市》开篇的住处在本作仍能从街上一眼认出。先看建筑外墙的英文字样，避免和同一条路上的霓虹酒店混淆。",
+    "steps": [
+      "向 Vice Beach 的 Ocean Drive 行驶，在临街建筑中找 Ocean View Hotel。白天更容易认街面和入口，夜间可以查看亮灯后的外墙。",
+      "沿街走到酒店正对面，对照雨棚、建筑外形和酒店名称，拍下和旧作相似的观察角度。"
+    ],
+    "confirmation": "酒店外立面的 Ocean View 字样可以直接辨认。",
+    "sourceName": "Master Of Tutorials · 实机路线",
+    "sourceUrl": "https://www.youtube.com/watch?v=dkCMICySacc",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/clip-ocean.jpg",
+        "width": 1431,
+        "height": 804,
+        "alt": "Ocean Drive 路边的酒店外立面及入口雨棚",
+        "sourceName": "熊猫树pandatree",
+        "sourceUrl": "https://www.bilibili.com/video/BV1DHsD64Etm/"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/clip-ocean.jpg",
+    "videos": [
+      {
+        "title": "GTA 6 ocean view hotel大洋景观酒店海景酒店位置 · 熊猫树pandatree",
+        "url": "https://www.bilibili.com/video/BV1DHsD64Etm/",
+        "bvid": "BV1DHsD64Etm"
+      }
+    ]
+  },
+  {
+    "id": "los-santos-wade-podcast",
+    "title": "在车载播客听韦德的旧案",
+    "region": "车载电台 · 点播节目",
+    "series": "手机与广播",
+    "intro": "节目借一段旧新闻回到《GTA V》弗洛伊德和黛博拉的公寓事件。涉及五代剧情。",
+    "steps": [
+      "进入车辆，打开音频点播，在真实犯罪类节目中寻找讲韦德·赫伯特（Wade Hebert）案件的那一期。请打开字幕，以免错过亲属的名字。",
+      "听到主持人播放旧报道时留意三个名字：Wade、Floyd 和 Debra。报道提到判决，主持人又质疑韦德当时究竟在不在场。"
+    ],
+    "confirmation": "节目中的地点是洛圣都的维斯普奇海滩。录音重新谈起了《GTA V》用黑屏带过的那桩案子。",
+    "sourceName": "游民星空",
+    "sourceUrl": "https://www.gamersky.com/news/202611/2250245.shtml",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/radio-shot.jpg",
+        "width": 1270,
+        "height": 720,
+        "alt": "车内播放节目时出现的旧案字幕，涉及维斯普奇海滩和韦德",
+        "sourceName": "GraysonnnnZ",
+        "sourceUrl": "https://www.bilibili.com/video/BV11qs86dELa/"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/radio-shot.jpg",
+    "videos": [
+      {
+        "title": "gta6的 终结之篇 电台点播讲的是五代老崔和韦德表亲的故事 · GraysonnnnZ",
+        "url": "https://www.bilibili.com/video/BV11qs86dELa/",
+        "bvid": "BV11qs86dELa"
+      }
+    ],
+    "sources": [
+      {
+        "name": "ZacCoxTV · 播客播放片段",
+        "url": "https://www.youtube.com/watch?v=bCKm934JnY0&t=301s"
+      }
+    ]
+  },
+  {
+    "id": "wetlands-python-phone",
+    "title": "在湿地的巨蟒旁查看失踪者留下的手机",
+    "region": "雷奥尼达州 · 湿地",
+    "series": "荒野奇遇",
+    "intro": "这次遭遇的线索是一条躺在泥地上的大蛇。找到后别急着走，旁边还有一段可以自己播放的录像。",
+    "steps": [
+      "在湿地漫游时留意倒在泥地上的巨蟒和散落的物品。报道记录了现场的地貌，具体坐标尚未核实。",
+      "沿蛇身查看地面，拾起遗落的手机，打开其中的短片，观察拍摄者自拍时发生了什么。"
+    ],
+    "confirmation": "手机里的自拍视频中断，画面里的湿地和现实中的巨蟒可以相互对应。",
+    "sourceName": "游民星空",
+    "sourceUrl": "https://www.gamersky.com/news/202611/2250408.shtml",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/snake.jpg",
+        "width": 720,
+        "height": 1280,
+        "alt": "玩家在湿地靠近巨蟒时的游戏画面",
+        "sourceName": "游民星空",
+        "sourceUrl": "https://www.gamersky.com/news/202611/2250408.shtml"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/snake.jpg"
+  },
+  {
+    "id": "vice-city-horn-furverts",
+    "title": "从《Vice City Horn》读到城里的兽装禁令",
+    "region": "游戏内手机 · 新闻",
+    "series": "手机与广播",
+    "intro": "游戏把一个荒唐法案写成了本地新闻，还给公开抵制它的秘密团体起了名字。",
+    "steps": [
+      "在手机的本地媒体中查看 Vice City Horn 的报道，浏览涉及 Leonida 和兽装文化的标题。",
+      "阅读文中关于禁令的说明，留意 Furverts 这个组织名，以及把网络表情写入条款的荒诞细节。"
+    ],
+    "confirmation": "文章文本里会出现针对兽装文化的条例和名称。B 站片段另可对照游戏中出现的兽装人物。",
+    "sourceName": "Windows Central",
+    "sourceUrl": "https://www.windowscentral.com/gaming/gta-6-players-are-ignoring-crime-to-jet-ski-with-dogs-and-redecorate-their-bedrooms-the-funniest-clips-so-far",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/fur-shot.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": "与报道题材相关的游戏内兽装人物实机画面",
+        "sourceName": "叭叭吔嘎",
+        "sourceUrl": "https://www.bilibili.com/video/BV1Gwsh6zExQ/"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/fur-shot.jpg",
+    "videos": [
+      {
+        "title": "gta6中的福瑞furry · 叭叭吔嘎",
+        "url": "https://www.bilibili.com/video/BV1Gwsh6zExQ/",
+        "bvid": "BV1Gwsh6zExQ"
+      }
+    ]
+  },
+  {
+    "id": "phone-wind-chimes",
+    "title": "给杰森换上麦克的风铃来电声",
+    "region": "游戏内手机 · 设置",
+    "series": "系列旧作致敬",
+    "intro": "不用找任务或开车跑点。在电话设置里预听，就能听到《GTA V》麦克那一串熟悉的风铃声。",
+    "steps": [
+      "打开手机的设置，进入 Ringtone（铃声）。如果手机界面显示中文，寻找“风铃”。",
+      "选择 Wind Chimes 并预听。将它保留为当前铃声，或听完后改回原先的选项。"
+    ],
+    "confirmation": "Wind Chimes 右侧出现已选择的标志，随后响起五代里麦克使用的来电旋律。",
+    "sourceName": "ZacCoxTV",
+    "sourceUrl": "https://www.youtube.com/watch?v=bCKm934JnY0",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/ring.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": "铃声菜单中被选中的 Wind Chimes",
+        "sourceName": "ZacCoxTV / R星探员",
+        "sourceUrl": "https://www.bilibili.com/video/BV1Fhsh6SELo/?t=81"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/ring.jpg",
+    "videos": [
+      {
+        "title": "杰森拥有麦克手机同款铃声，原来麦克的铃声叫风铃 · 杰夕JAY-GL",
+        "url": "https://www.bilibili.com/video/BV1wLs465Em8/",
+        "bvid": "BV1wLs465Em8"
+      }
+    ]
+  },
+  {
+    "id": "key-lento-souvenir-shop",
+    "title": "在礁岛纪念品店找汤米的衬衫、泰迪熊和河马桶",
+    "region": "马里亚纳县 · Key Lento",
+    "series": "系列旧作致敬",
+    "intro": "一间小店里有好几个老玩家眼熟的装饰，可以顺着店外、墙面、座椅的路线一次看完。",
+    "steps": [
+      "在 Key Lento 找到纪念品商店；先看门外的卡通河马垃圾桶。这个造型也出现在《侠盗猎魔》和《GTA IV》中。",
+      "进店查看墙上的装饰蜥蜴：它穿着青绿色夏威夷衬衫，配色和《罪恶都市》里汤米的经典衣服相似。",
+      "继续看店内的座椅和陈列区，寻找《GTA V》崔佛身边出现过的 Mr. Raspberry Jam 泰迪熊；门口还有草地小矮人装饰。"
+    ],
+    "confirmation": "在同一个店面前后可以对齐垃圾桶、穿花衬衫的蜥蜴和泰迪熊三处特征。",
+    "sourceName": "ZacCoxTV",
+    "sourceUrl": "https://www.youtube.com/watch?v=bCKm934JnY0&t=338s",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/gift.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": "纪念品店入口外的动物造型垃圾桶",
+        "sourceName": "ZacCoxTV / R星探员",
+        "sourceUrl": "https://www.bilibili.com/video/BV1Fhsh6SELo/?t=349"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/gift.jpg",
+    "videos": [
+      {
+        "title": "纪念品商店三处致敬（5:38 起） · ZacCoxTV / R星探员",
+        "url": "https://www.bilibili.com/video/BV1Fhsh6SELo/?t=338",
+        "bvid": "BV1Fhsh6SELo",
+        "start": 338
+      }
+    ]
+  },
+  {
+    "id": "key-lento-liberty-city-memoir",
+    "title": "在杰森家里找那本回忆 2008 年自由城的书",
+    "region": "马里亚纳县 · Key Lento",
+    "series": "系列旧作致敬",
+    "intro": "第一章就可以翻到这本旧案回忆录。要看的线索是书里的年份与案件，而不只是书封。",
+    "steps": [
+      "在第一章回到杰森住处，从屋内走向后门，检查门边小桌上的书。寻找封面上写着 Lethal by Design 的那一本。",
+      "拿起翻阅，留意作者讲述自由城犯罪往事的段落，以及与 2008 年和绑架案有关的内容。"
+    ],
+    "confirmation": "完整书名为 Lethal by Design: A Liberty City Memoir。它把书中的回忆放在《GTA IV》故事发生的城市和年份。",
+    "sourceName": "GTA Network France",
+    "sourceUrl": "https://www.gta6.fr/guide/easter-eggs.html#en-jeu",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/western-book.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": "人物拿起封面印有 Lethal by Design 的回忆录",
+        "sourceName": "ZacCoxTV / R星探员",
+        "sourceUrl": "https://www.bilibili.com/video/BV1Fhsh6SELo/?t=160"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/western-book.jpg",
+    "videos": [
+      {
+        "title": "翻阅自由城回忆录（2:36 起） · ZacCoxTV / R星探员",
+        "url": "https://www.bilibili.com/video/BV1Fhsh6SELo/?t=156",
+        "bvid": "BV1Fhsh6SELo",
+        "start": 156
+      }
+    ],
+    "sources": [
+      {
+        "name": "ZacCoxTV · 书页实拍",
+        "url": "https://www.youtube.com/watch?v=bCKm934JnY0&t=156s"
+      }
+    ]
+  },
+  {
+    "id": "leonida-old-game-plates",
+    "title": "在车牌和保险杠上找新奥斯汀与 Lil’ Probe’Inn",
+    "region": "雷奥尼达州 · 街头车辆",
+    "series": "系列旧作致敬",
+    "intro": "雷奥尼达的车流里混着外州车牌和纪念贴纸。两种线索来自不同游戏，要看的位置也不一样。",
+    "steps": [
+      "在安全停车的车辆前后查看牌照，优先辨认车牌上边缘的州名。仙人掌和山形底纹上写有 NEW AUSTIN 的样式，对应《荒野大镖客》的新奥斯汀。",
+      "另一条线索在保险杠贴纸上，寻找 Lil’ Probe’Inn 或 Area 69 的文字。前者是《圣安地列斯》沙漠中那家以外星人为主题的旅馆。",
+      "不同车辆可能使用不同装饰；可用游戏手机相机放大文字。这里记录的是外观特征，车辆的刷新位置会变化。"
+    ],
+    "confirmation": "对照车牌上缘的 NEW AUSTIN 或贴纸上的店名即可认出；普通牌照的车号本身没有特殊要求。",
+    "sourceName": "ZacCoxTV",
+    "sourceUrl": "https://www.youtube.com/watch?v=bCKm934JnY0",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/plates-west.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": "车牌上缘的 NEW AUSTIN 及仙人掌剪影",
+        "sourceName": "ZacCoxTV / R星探员",
+        "sourceUrl": "https://www.bilibili.com/video/BV1Fhsh6SELo/?t=677"
+      },
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/sign-stickers.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": "车辆保险杠的 Lil’ Probe’Inn 贴纸与《圣安地列斯》店招对照",
+        "sourceName": "ZacCoxTV / R星探员",
+        "sourceUrl": "https://www.bilibili.com/video/BV1Fhsh6SELo/?t=388"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/plates-west.jpg",
+    "videos": [
+      {
+        "title": "车牌上的 New Austin（11:12 起） · ZacCoxTV / R星探员",
+        "url": "https://www.bilibili.com/video/BV1Fhsh6SELo/?t=672",
+        "bvid": "BV1Fhsh6SELo",
+        "start": 672
+      },
+      {
+        "title": "保险杠上的沙漠旅馆（6:25 起）",
+        "url": "https://www.youtube.com/watch?v=bCKm934JnY0&t=385s"
+      }
+    ]
+  },
+  {
+    "id": "grassrivers-old-paper",
+    "title": "翻看沼泽木屋里那份报道外星人的旧报纸",
+    "region": "大草泽 · 沼泽木屋",
+    "series": "系列旧作致敬",
+    "intro": "这条新闻曾以报纸道具的形式出现在五代。在沼泽木屋里，它放在窗边的长桌上。",
+    "steps": [
+      "在 Grassrivers 探索木屋时检查靠窗桌面。实机中这张桌子上还有盛物用的碗。",
+      "靠近桌上的报纸，调整视角或用手机放大绿色标题，寻找开头的 Aliens Ate My Prize 字样。"
+    ],
+    "confirmation": "报纸本身和桌面陈设是核对依据；它讲的是旧道具上的新闻。",
+    "sourceName": "ZacCoxTV",
+    "sourceUrl": "https://www.youtube.com/watch?v=bCKm934JnY0&t=273s",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/swamp-paper.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": "靠窗放着红色碗和绿字报纸的木桌",
+        "sourceName": "ZacCoxTV / R星探员",
+        "sourceUrl": "https://www.bilibili.com/video/BV1Fhsh6SELo/?t=275"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/swamp-paper.jpg",
+    "videos": [
+      {
+        "title": "沼泽木屋旧报纸（4:33 起） · ZacCoxTV / R星探员",
+        "url": "https://www.bilibili.com/video/BV1Fhsh6SELo/?t=273",
+        "bvid": "BV1Fhsh6SELo",
+        "start": 273
+      }
+    ]
+  },
+  {
+    "id": "mariana-grapeseed-postcards",
+    "title": "在拖车屋里找来自葡萄籽和塞诺拉沙漠的明信片",
+    "region": "马里亚纳县 · 拖车住宅",
+    "series": "系列旧作致敬",
+    "intro": "两张看起来普通的旅行明信片，把五代地图上的两处地名放到了同一面墙上。",
+    "steps": [
+      "在马里亚纳县的拖车住宅内，查看挂着旅行纪念物的木墙；视频在 4 分 47 秒处展示室内环境。",
+      "对着上面的两张横向明信片放大。左边能辨认 Grand Senora Desert，右边是 Grapeseed，下面还有一张单色图。"
+    ],
+    "confirmation": "两张明信片的地名都来自《GTA V》的布莱恩县。",
+    "sourceName": "ZacCoxTV",
+    "sourceUrl": "https://www.youtube.com/watch?v=bCKm934JnY0&t=287s",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/mementos.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": "墙上的 Grand Senora Desert 与 Grapeseed 两张明信片",
+        "sourceName": "ZacCoxTV / R星探员",
+        "sourceUrl": "https://www.bilibili.com/video/BV1Fhsh6SELo/?t=290"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/mementos.jpg",
+    "videos": [
+      {
+        "title": "室内明信片（4:47 起） · ZacCoxTV / R星探员",
+        "url": "https://www.bilibili.com/video/BV1Fhsh6SELo/?t=287",
+        "bvid": "BV1Fhsh6SELo",
+        "start": 287
+      }
+    ]
+  },
+  {
+    "id": "key-lento-orca",
+    "title": "在杰森家翻阅《Orca》训练回忆录",
+    "region": "玛丽安娜县 · Key Lento",
+    "series": "可读书籍",
+    "intro": "杰森客厅东窗前摆着一本格外严肃的励志书。把它翻开，才看得出作者如何夸张地谈论意志力和训练。",
+    "steps": [
+      "第一章回到杰森的高脚屋，在客厅沿墙找到向东的窗户。桌上几样物件靠得很近，对准图中靠右的书。",
+      "拿起来核对封面的 Orca: A Whole Different Animal，再翻到内页阅读。想收齐这一屋的书，离开第一章前就来。"
+    ],
+    "confirmation": "书名和室内位置都有实机记录。它和同一住处露台上的健身刊物是两件可分别阅读的物品。",
+    "sourceName": "PowerPyx · 书籍位置",
+    "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/orca-reading.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": "东窗书桌右端被圈出的《Orca》",
+        "sourceName": "PowerPyx · 书籍位置",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/orca-reading.jpg",
+    "videos": [
+      {
+        "title": "R星太会整活了！50个《GTA6》隐藏彩蛋全解析！ · R星探员",
+        "url": "https://www.bilibili.com/video/BV1Fhsh6SELo/?t=93",
+        "bvid": "BV1Fhsh6SELo",
+        "start": 93
+      }
+    ],
+    "sources": [
+      {
+        "name": "The Atlantic · 游戏内阅读记录",
+        "url": "https://www.theatlantic.com/ideas/2026/11/grand-theft-auto-vi-review/689514/"
+      },
+      {
+        "name": "ZacCoxTV · 第一部实机",
+        "url": "https://www.youtube.com/watch?v=bCKm934JnY0"
+      }
+    ]
+  },
+  {
+    "id": "kalaga-summit-circle",
+    "title": "在卡拉加山顶找人工排列的小石阵",
+    "region": "卡拉加山 · 山顶裸岩",
+    "series": "山顶地景",
+    "intro": "上到山顶后先看脚边。散落的小碎石之间，有一圈石头间隔相近，方向也有规律，站在地面上比从远处俯瞰更好认。",
+    "steps": [
+      "登上卡拉加山，沿能看见远方城市与海面的裸岩高处步行。扫视岩面边缘成排的小石块。",
+      "从两三个方向回看，找出排列成弧的轮廓。继续找发光陨石时，另行前往营地和撞击点。"
+    ],
+    "confirmation": "实机画面能确认石阵的形状。目前引用的演示没有触发解谜或 UFO 事件。",
+    "sourceName": "ZacCoxTV · 第一部实机",
+    "sourceUrl": "https://www.youtube.com/watch?v=bCKm934JnY0",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/kalaga-stones.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": "山顶裸岩上大小相近、排成弧形的一圈石块",
+        "sourceName": "R星探员 · ZacCoxTV 中文字幕",
+        "sourceUrl": "https://www.bilibili.com/video/BV1Fhsh6SELo/"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/kalaga-stones.jpg",
+    "videos": [
+      {
+        "title": "R星太会整活了！50个《GTA6》隐藏彩蛋全解析！ · R星探员",
+        "url": "https://www.bilibili.com/video/BV1Fhsh6SELo/?t=725",
+        "bvid": "BV1Fhsh6SELo",
+        "start": 725
+      }
+    ]
+  },
+  {
+    "id": "keys-merman-filming",
+    "title": "在礁岛海滩遇到拍视频的“人鱼”",
+    "region": "莱奥奈达群岛 · 沙滩",
+    "series": "海滩偶遇",
+    "intro": "沙滩上支着三脚架和粉白相间的阳伞。戴耳机、套着鱼尾的人正对镜头说话；他的拍摄会回应玩家的干扰。",
+    "steps": [
+      "沿群岛沙滩找图中的布置。水边树下有蓝白冷藏箱，三脚架对着穿绿色鱼尾的人，岸外能看到跨水桥。",
+      "先停在镜头旁听他说话，再走到三脚架与拍摄者中间。观察他从表演声线切回说话的反应。"
+    ],
+    "confirmation": "海滩上的拍摄者会开口回应。Catalan Key 海洋馆的人鱼陈列与 Wetman Bay 的岸边遗骸分别是另外两个地点。",
+    "sourceName": "ZacCoxTV · 第二部实机",
+    "sourceUrl": "https://www.youtube.com/watch?v=0t7bUWsUr-A",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/keys-merman.jpg",
+        "width": 1920,
+        "height": 1080,
+        "alt": "鱼尾拍摄者、冷藏箱、阳伞与录制视频的三脚架同框",
+        "sourceName": "ZacCoxTV · 第二部实机",
+        "sourceUrl": "https://www.youtube.com/watch?v=0t7bUWsUr-A"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/keys-merman.jpg",
+    "videos": [
+      {
+        "title": "第二部实机演示 · ZacCoxTV",
+        "url": "https://www.youtube.com/watch?v=0t7bUWsUr-A&t=95s",
+        "start": 95
+      }
+    ]
+  },
+  {
+    "id": "southwind-old-cities-sign",
+    "title": "在 Southwind 岛上读四座旧城的路牌",
+    "region": "莱奥奈达群岛 · Southwind",
+    "series": "历代城市致敬",
+    "intro": "一根木桩上钉着朝不同方向的箭头。转到四面读，能凑出系列玩家熟悉的四个城市名。",
+    "steps": [
+      "打开地图找 Mile Zero 空军基地，向东看 Southwind 一侧的小岛，参照位置图找树丛间的空地。",
+      "贴近木桩，转动镜头逐面读字。箭头分别写着 Liberty City、San Fierro、Las Venturas 和 Los Santos。"
+    ],
+    "confirmation": "旁边章节的荒岛钢琴位于 Shoeless Keys。路牌在另一个地图位置，路牌上可以看清 Liberty City 的白字。",
+    "sourceName": "ZacCoxTV · 第二部实机",
+    "sourceUrl": "https://www.youtube.com/watch?v=0t7bUWsUr-A",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/southwind-sign.jpg",
+        "width": 1920,
+        "height": 1080,
+        "alt": "木制箭头上写着 Liberty City，下面还叠着其他方向牌",
+        "sourceName": "ZacCoxTV · 第二部实机",
+        "sourceUrl": "https://www.youtube.com/watch?v=0t7bUWsUr-A"
+      },
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/southwind-sign-map.jpg",
+        "width": 1920,
+        "height": 1080,
+        "alt": "定位圈在 Southwind 东侧、Mile Zero 跑道以东",
+        "sourceName": "ZacCoxTV · 第二部实机",
+        "sourceUrl": "https://www.youtube.com/watch?v=0t7bUWsUr-A"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/southwind-sign.jpg",
+    "videos": [
+      {
+        "title": "第二部实机演示 · ZacCoxTV",
+        "url": "https://www.youtube.com/watch?v=0t7bUWsUr-A&t=180s",
+        "start": 180
+      }
+    ]
+  },
+  {
+    "id": "mariana-hanging-paratrike",
+    "title": "在海岸树上找失事的动力滑翔机",
+    "region": "北玛丽安娜县 · 西部海岸",
+    "series": "失事遗迹",
+    "intro": "靠海的一片树丛里，一架带螺旋桨的三轮动力滑翔机挂在树上。落地后，残骸座位边会出现一个具名物品。",
+    "steps": [
+      "到北玛丽安娜县西岸，按地图找海滩伸出来的细长沙地。沿岸抬头看树冠，找红白色管架和尾部的大风扇。",
+      "让缠在树上的机架落下，走到座位一侧找互动提示。画面显示的完整物品名是 Turnt Nipper .38 Pistol。"
+    ],
+    "confirmation": "树冠里的机架和落地后的拾取提示都能在实机中看到。这架滑翔机自身不能作为载具开走。",
+    "sourceName": "GamerHour · 坠落滑翔机位置",
+    "sourceUrl": "https://gamerhour.net/guides/gta-6-how-to-get-the-turnt-nipper-38-unique-pistol/",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/mariana-glider.jpg",
+        "width": 1920,
+        "height": 1080,
+        "alt": "树冠上的红白机架和螺旋桨",
+        "sourceName": "ZacCoxTV · 第二部实机",
+        "sourceUrl": "https://www.youtube.com/watch?v=0t7bUWsUr-A"
+      },
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/mariana-glider-map.jpg",
+        "width": 1920,
+        "height": 1080,
+        "alt": "海岸沙洲处的绿色玩家图标标出滑翔机所在位置",
+        "sourceName": "ZacCoxTV · 第二部实机",
+        "sourceUrl": "https://www.youtube.com/watch?v=0t7bUWsUr-A"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/mariana-glider.jpg",
+    "videos": [
+      {
+        "title": "第二部实机演示 · ZacCoxTV",
+        "url": "https://www.youtube.com/watch?v=0t7bUWsUr-A&t=198s",
+        "start": 198
+      }
+    ],
+    "sources": [
+      {
+        "name": "ZacCoxTV · 第二部实机",
+        "url": "https://www.youtube.com/watch?v=0t7bUWsUr-A"
+      }
+    ]
+  },
+  {
+    "id": "grassrivers-keypad-bunker",
+    "title": "在 Grassrivers 沼泽边找到有键盘的掩体",
+    "region": "Grassrivers · 湿地北缘",
+    "series": "地下设施",
+    "intro": "泥地上一条短坡向下，尽头藏着一道掩体门。四周几乎没有大型建筑，按道路和水道的形状比找屋顶方便。",
+    "steps": [
+      "参照位置图，从高速公路南侧走向支流北岸。接近两小片水洼之间的陆地时徒步搜索。",
+      "正对土坡下的入口，靠近检查门边的数字键盘，再观察附近地面。实机作者停留并检查了门口。"
+    ],
+    "confirmation": "这段实机停在封闭的入口。现有记录里没有打开它的密码，也没有把它与 Little Hardin Island 的 WAiNK 地标连起来。",
+    "sourceName": "ZacCoxTV · 第二部实机",
+    "sourceUrl": "https://www.youtube.com/watch?v=0t7bUWsUr-A",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/grassrivers-bunker.jpg",
+        "width": 1920,
+        "height": 1080,
+        "alt": "湿地空地上嵌进低矮土坡的混凝土入口",
+        "sourceName": "ZacCoxTV · 第二部实机",
+        "sourceUrl": "https://www.youtube.com/watch?v=0t7bUWsUr-A"
+      },
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/grassrivers-bunker-map.jpg",
+        "width": 1920,
+        "height": 1080,
+        "alt": "高速南方、湿地水道北边的入口位置",
+        "sourceName": "ZacCoxTV · 第二部实机",
+        "sourceUrl": "https://www.youtube.com/watch?v=0t7bUWsUr-A"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/grassrivers-bunker.jpg",
+    "videos": [
+      {
+        "title": "第二部实机演示 · ZacCoxTV",
+        "url": "https://www.youtube.com/watch?v=0t7bUWsUr-A&t=274s",
+        "start": 274
+      }
+    ]
+  },
+  {
+    "id": "atlantic-kraken-wreck",
+    "title": "潜到大西洋沉船旁，绕看“克拉肯”雕塑",
+    "region": "罪城外海 · 大西洋",
+    "series": "水下遗迹",
+    "intro": "沉船旁几条巨大的弯曲触手从海底向上伸。白天潜下去轮廓很清楚，从不同方向看还能看见触手与船架如何交错。",
+    "steps": [
+      "先看视频开头的海图，照标点乘船到外海。准备好潜水装备，从船边下水并顺着海床靠近残骸。",
+      "沿船体侧面向前游，抬头找拱起的触手，再绕到一侧观察整组造型。白天的现场录像比夜潜更容易看清。"
+    ],
+    "confirmation": "两段独立实机都拍到了相同的沉船和触手；近看为固定造型。这里记录的是水下景物。",
+    "sourceName": "忘川无语 · 海底实录",
+    "sourceUrl": "https://www.bilibili.com/video/BV1yKse6YEvn/",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/atlantic-kraken.jpg",
+        "width": 1278,
+        "height": 720,
+        "alt": "潜水员正前方，多条巨型弯曲触手盘在沉船上",
+        "sourceName": "忘川无语 · 海底实录",
+        "sourceUrl": "https://www.bilibili.com/video/BV1yKse6YEvn/"
+      },
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/atlantic-kraken-map.jpg",
+        "width": 1278,
+        "height": 720,
+        "alt": "原作者下潜前展示的海岸轮廓与外海标点",
+        "sourceName": "忘川无语 · 海底实录",
+        "sourceUrl": "https://www.bilibili.com/video/BV1yKse6YEvn/"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/atlantic-kraken.jpg",
+    "videos": [
+      {
+        "title": "GTA6 海妖克拉肯彩蛋 · 忘川无语",
+        "url": "https://www.bilibili.com/video/BV1yKse6YEvn/",
+        "bvid": "BV1yKse6YEvn"
+      }
+    ],
+    "sources": [
+      {
+        "name": "ZacCoxTV · 第二部实机",
+        "url": "https://www.youtube.com/watch?v=0t7bUWsUr-A"
+      },
+      {
+        "name": "6 Insider · 海底目击记录",
+        "url": "https://6insider.com/found/kraken-shadow"
+      }
+    ]
+  },
+  {
+    "id": "mckittrick-mutant-kyle",
+    "title": "草莓农场的最后一条短信会带你见到变异凯尔",
+    "region": "凯利县 · McKittrick 农场",
+    "series": "陌生人支线剧透",
+    "intro": "先前请你帮农场办事的凯尔再次发来消息。回去时谷仓已被封锁，这也是前两次差事里异常草莓的后续。",
+    "steps": [
+      "依次完成 Check Out McKittrick Farm 和 Collect Chemicals for Kyle。推进到第三章，留意凯尔发来的短信和 Buddy? 标记。",
+      "前往农场，先决定是否与警方接触。留在一旁等待，凯尔会自己走出谷仓，之后可以和他交谈。",
+      "想查看另一结局，可在进场前留存档。与现场负责人交谈并跟随 Mutandis 人员，会进入另一条分支；达成委托条件后可收到 5,000 美元。"
+    ],
+    "confirmation": "两条路线都能结束这组陌生人任务。图中凯尔在谷仓门口与主角相遇，变异发生在任务剧情中。",
+    "sourceName": "PowerPyx · Buddy? 分支攻略",
+    "sourceUrl": "https://www.powerpyx.com/gta-6-buddy-check-on-kyle-walkthrough/",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/mckittrick-kyle.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": "变异后的凯尔在谷仓外张开双臂与主角交谈",
+        "sourceName": "PowerPyx · Buddy? 分支攻略",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-buddy-check-on-kyle-walkthrough/"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/mckittrick-kyle.jpg",
+    "videos": [
+      {
+        "title": "【GTA6】凯尔变异成绿巨人BOSS战 · Kysbruh",
+        "url": "https://www.bilibili.com/video/BV18Nsb6fEjx/",
+        "bvid": "BV18Nsb6fEjx"
+      }
+    ],
+    "sources": [
+      {
+        "name": "ZacCoxTV · 第二部实机",
+        "url": "https://www.youtube.com/watch?v=0t7bUWsUr-A"
+      }
+    ]
+  },
+  {
+    "id": "key-lento-tony-parrot",
+    "title": "让三巡酒行后院的鹦鹉说出藏款位置",
+    "region": "玛丽安娜县 · Key Lento",
+    "series": "动物对话",
+    "intro": "替邻居雪莉买朗姆酒时，店员身后的动静大得有点奇怪。绕到后院后，那只会模仿人说话的鹦鹉还知道钱藏在哪儿。",
+    "steps": [
+      "到 Key Lento 的 Three Sheets Liquor Store，位置在 Pay ’n’ Spray 北边。第一章可以跟着雪莉的买酒委托找到店面。",
+      "从店正面朝左绕进后院，找到笼里的鹦鹉。环境允许对话后，先问它钱的事，再追问位置。",
+      "听见发电机线索后，面向鸟笼往左前方角落找。打开机器旁白色的通风口，便能拿到藏款。"
+    ],
+    "confirmation": "鸟笼对话和藏款入口都可以当场检查。朗姆酒是雪莉的任务物品，后院这段另有 Strange Noises 标记。",
+    "sourceName": "GamesRadar+ · Vic Hood 实机",
+    "sourceUrl": "https://www.gamesradar.com/games/grand-theft-auto/exotic-animals-front-illegal-operation-gta-6/",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/key-lento-tony.jpg",
+        "width": 2560,
+        "height": 1440,
+        "alt": "酒行后院，杰森在鸟笼前和鹦鹉对话",
+        "sourceName": "GamesRadar+ · Vic Hood 实机",
+        "sourceUrl": "https://www.gamesradar.com/games/grand-theft-auto/exotic-animals-front-illegal-operation-gta-6/"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/key-lento-tony.jpg",
+    "videos": [
+      {
+        "title": "好嘴碎的鹦鹉 gta6随机事件 · 詹姆斯-莫里亚蒂教授",
+        "url": "https://www.bilibili.com/video/BV1ucs469EZY/",
+        "bvid": "BV1ucs469EZY"
+      }
+    ],
+    "sources": [
+      {
+        "name": "ZacCoxTV · 第二部实机",
+        "url": "https://www.youtube.com/watch?v=0t7bUWsUr-A"
+      }
+    ]
+  },
+  {
+    "id": "leonida-radio-tower-climber",
+    "title": "在无线电塔上听攀塔者解释为什么爬到这里",
+    "region": "莱奥奈达州 · 无线电塔",
+    "series": "高处偶遇",
+    "intro": "爬红色钢架塔时，抬头看看上方的横梁。有一位攀登者会回应搭话，还会提起自己模仿的网红 Kelly Explores。",
+    "steps": [
+      "参照实机中傍晚的塔底和钢架外形，沿梯子登上高处平台。多个塔外形相似，视频开头那座有鸟巢的塔属于另一个发现。",
+      "抬头朝上方梁架看，等人影停稳后靠近搭话。对方会回答主角为什么上来。"
+    ],
+    "confirmation": "T5G 录到了同一段来回对话。现有画面能辨认现场，没有给出这座塔的地图坐标。",
+    "sourceName": "T5G · 彩蛋实机",
+    "sourceUrl": "https://www.youtube.com/watch?v=V9JgeA64VYE",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/leonida-tower-climber.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": "高处梁架上有一名攀登者，玩家在下方与其交谈",
+        "sourceName": "R星探员 · T5G 中文字幕",
+        "sourceUrl": "https://www.bilibili.com/video/BV1Cos46LEuK/"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/leonida-tower-climber.jpg",
+    "videos": [
+      {
+        "title": "《GTA6》30个彩蛋盘点：麦克的船、德克斯特公寓与神秘生物 · R星探员",
+        "url": "https://www.bilibili.com/video/BV1Cos46LEuK/?t=145",
+        "bvid": "BV1Cos46LEuK",
+        "start": 145
+      }
+    ]
+  },
+  {
+    "id": "leonida-conspiracy-rv",
+    "title": "绕着阴谋论房车找五代的眼睛图案",
+    "region": "莱奥奈达州 · 路边房车",
+    "series": "历代谜题致敬",
+    "intro": "一辆旧房车的绿色侧板被眼睛标志、阴谋口号和小贴纸挤满了。最值得仔细看的都是车身上的东西。",
+    "steps": [
+      "在实机显示的房车旁下车，先看右侧长车厢，找三角形与眼睛图案，再绕到尾门查看贴纸。",
+      "留意尾门处的方块二维码。T5G 在报道时扫描得到 Rockstar 网站；这个结果只对应作者拍摄时的二维码。"
+    ],
+    "confirmation": "眼睛标志与五代奇力耶德山谜题的视觉元素相似。原片没有演示能由此开启的后续任务。",
+    "sourceName": "T5G · 彩蛋实机",
+    "sourceUrl": "https://www.youtube.com/watch?v=V9JgeA64VYE",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/leonida-conspiracy-rv.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": "房车侧面的大眼睛标志，以及旁边的阴谋论涂装",
+        "sourceName": "R星探员 · T5G 中文字幕",
+        "sourceUrl": "https://www.bilibili.com/video/BV1Cos46LEuK/"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/leonida-conspiracy-rv.jpg",
+    "videos": [
+      {
+        "title": "《GTA6》30个彩蛋盘点：麦克的船、德克斯特公寓与神秘生物 · R星探员",
+        "url": "https://www.bilibili.com/video/BV1Cos46LEuK/?t=193",
+        "bvid": "BV1Cos46LEuK",
+        "start": 193
+      }
+    ]
+  },
+  {
+    "id": "vice-city-highway-messages",
+    "title": "看高速公路电子牌如何吐槽高峰期",
+    "region": "罪城一带 · 高速公路",
+    "series": "交通标语",
+    "intro": "路上的黑底电子牌会装作在发布交通提醒，认真读完才发现它在损人。实录里拍到了两种不同的文案。",
+    "steps": [
+      "沿有龙门架的多车道路段行驶，找黑底点阵字的电子牌。靠近时调整游戏镜头，整段文字排在三行里。",
+      "一则提醒玩家高峰期别自拍，免得让拥堵更糟；另一则拿仿佛永远修不完的路开玩笑。视频中有两块告示的近景。"
+    ],
+    "confirmation": "对照屏幕上的原字和道路远景即可辨认。两则文案可在同一段实机中接连看到。",
+    "sourceName": "T5G · 彩蛋实机",
+    "sourceUrl": "https://www.youtube.com/watch?v=V9JgeA64VYE",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/vice-highway-signs.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": "黑色高速信息牌上分三行显示高峰期提示",
+        "sourceName": "R星探员 · T5G 中文字幕",
+        "sourceUrl": "https://www.bilibili.com/video/BV1Cos46LEuK/"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/vice-highway-signs.jpg",
+    "videos": [
+      {
+        "title": "《GTA6》30个彩蛋盘点：麦克的船、德克斯特公寓与神秘生物 · R星探员",
+        "url": "https://www.bilibili.com/video/BV1Cos46LEuK/?t=468",
+        "bvid": "BV1Cos46LEuK",
+        "start": 468
+      }
+    ]
+  },
+  {
+    "id": "vice-city-oceanarium-protest",
+    "title": "在海洋馆大招牌下遇到抗议者",
+    "region": "罪城 · Vice City Oceanarium",
+    "series": "街头偶遇",
+    "intro": "海洋馆门口的招牌平时很容易被当作普通布景。遇到这个街头事件时，招牌前架着梯子，抗议者把自己粘在了字牌上。",
+    "steps": [
+      "从正门一侧寻找写着 Vice City Oceanarium 的巨大招牌。沿人行道靠近，先看招牌，再看梯子和上面的人。",
+      "停下来听现场动静。这里记录的是一次开放世界偶遇，作者在现场录到了梯子、抗议者和招牌的相对位置。"
+    ],
+    "confirmation": "牌匾能直接核对地点，实机中的人就在字牌旁。当前引用的片段没有显示固定出现的时段。",
+    "sourceName": "T5G · 彩蛋实机",
+    "sourceUrl": "https://www.youtube.com/watch?v=V9JgeA64VYE",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/vice-oceanarium-protest.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": "海洋馆门口的大招牌、梯子和留在上面的抗议者",
+        "sourceName": "R星探员 · T5G 中文字幕",
+        "sourceUrl": "https://www.bilibili.com/video/BV1Cos46LEuK/"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/vice-oceanarium-protest.jpg",
+    "videos": [
+      {
+        "title": "《GTA6》30个彩蛋盘点：麦克的船、德克斯特公寓与神秘生物 · R星探员",
+        "url": "https://www.bilibili.com/video/BV1Cos46LEuK/?t=375",
+        "bvid": "BV1Cos46LEuK",
+        "start": 375
+      }
+    ]
+  },
+  {
+    "id": "stone-hills-firewatch-log",
+    "title": "爬上防火瞭望塔，找出小屋密码与日志里的怪画",
+    "region": "Lummox 县 · Stone Hills 瞭望塔",
+    "series": "环境解谜",
+    "intro": "塔脚木屋有一把真正能操作的密码锁。要查密码，先把门放在身后，抬头去看守人员工作的塔顶。",
+    "steps": [
+      "在 Stone Hills 瞭望塔找到楼梯下的木屋，检查门边键盘，再从外部楼梯上到塔顶。",
+      "在值班处的布告板找写着 SHED 的便签。原作者读到的是 69185，回到塔下输入自己看到的数字。",
+      "开门后查看工作台上的蓝色防火值班日志。先读封面站名与值班记录，再翻到后面找钢笔画的人形与符号。"
+    ],
+    "confirmation": "演示中这个密码只打开瞭望塔脚下的小屋。Grassrivers 的大型掩体是原视频中的另一处现场。",
+    "sourceName": "Robbin Rams · 实机演示",
+    "sourceUrl": "https://www.youtube.com/watch?v=OT9VS3yBodM",
+    "sources": [
+      {
+        "name": "6 Insider · 瞭望塔日志记录",
+        "url": "https://6insider.com/found/firewatch-bunker-grassrivers"
+      },
+      {
+        "name": "Clutchbase · 场景位置核对",
+        "url": "https://clutchbase.app/gta6/guides/gta-6-secrets-easter-eggs"
+      }
+    ],
+    "videos": [
+      {
+        "title": "从塔顶便签查密码，到塔脚翻看日志 · Robbin Rams",
+        "url": "https://www.youtube.com/watch?v=OT9VS3yBodM&t=138s",
+        "start": 138
+      }
+    ],
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/firewatch-log-sketch.jpg",
+        "width": 1920,
+        "height": 1080,
+        "alt": "打开的值班日志，右页能看到高瘦人形与围绕它的符号",
+        "sourceName": "Robbin Rams · 实机演示",
+        "sourceUrl": "https://www.youtube.com/watch?v=OT9VS3yBodM"
+      },
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/firewatch-log-cabin.jpg",
+        "width": 1920,
+        "height": 1080,
+        "alt": "瞭望塔楼梯、塔架和塔脚需要密码进入的小屋",
+        "sourceName": "Robbin Rams · 实机演示",
+        "sourceUrl": "https://www.youtube.com/watch?v=OT9VS3yBodM"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/firewatch-log-sketch.jpg"
+  },
+  {
+    "id": "atlantic-sperm-whale-sighting",
+    "title": "在外海潜水时近距离遇见抹香鲸",
+    "region": "莱奥奈达东侧 · 外海",
+    "series": "海洋生物目击",
+    "intro": "潜水者先从海床岩石旁经过，向上游时头顶有鲸的身影，再靠近就能看见方头和延伸到身后的长躯干。",
+    "steps": [
+      "对照视频约 1 分 15 秒的地图。标点位于州东侧的开阔海面，岸上可以同时看到 Lummox County 和 Leonard County 两个县名。",
+      "从船边下水，留意水面与海底岩壁之间的开阔水层。实录中鲸游过玩家身旁，可从侧面观察体形。"
+    ],
+    "confirmation": "原始素材出自 Robbin Rams，中文平台的视频展示同一次下潜。地图标的是作者的目击海域，鲸是否固定刷新仍待其他玩家复测。",
+    "sourceName": "Robbin Rams · 水下实机",
+    "sourceUrl": "https://www.youtube.com/watch?v=iKlLvked8Jk",
+    "sources": [
+      {
+        "name": "Vice City DB · 目击记录",
+        "url": "https://vicecitydb.org/easter-eggs/giant-sperm-whale"
+      }
+    ],
+    "videos": [
+      {
+        "title": "GTA 6 巨型抹香鲸位置（彩蛋） · 依然Dy",
+        "url": "https://www.bilibili.com/video/BV1p6s869ETA/",
+        "bvid": "BV1p6s869ETA"
+      }
+    ],
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/atlantic-whale-sighting.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": "鲸的头部和侧面与潜水者同框，可直接比较大小",
+        "sourceName": "依然Dy · B站视频",
+        "sourceUrl": "https://www.bilibili.com/video/BV1p6s869ETA/"
+      },
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/atlantic-whale-sighting-map.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": "目击者展示州东岸外海的位置，两县县名仍在地图左侧可见",
+        "sourceName": "依然Dy · B站视频",
+        "sourceUrl": "https://www.bilibili.com/video/BV1p6s869ETA/"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/atlantic-whale-sighting.jpg"
+  },
+  {
+    "id": "la-medusa-drunk-jimmy",
+    "title": "在 Rusty Anchor 酒吧外遇见醉汉吉米",
+    "region": "La Medusa · Rusty Anchor",
+    "series": "夜间偶遇",
+    "intro": "夜里经过临水酒吧外的停车区域，一名自称吉米的男子会拿着鱼叉枪拦路。屏幕出现回应选项后，这段偶遇才真正开始。",
+    "steps": [
+      "晚上到 La Medusa 的 Rusty Anchor，走到酒吧旁临水停车区，留意船长帽和浅色上衣。",
+      "吉米走近要钱时查看对话选项。原作者选择先给钱，待他离开后跟上，最后取回了钱并捡到他掉落的鱼叉枪。"
+    ],
+    "confirmation": "原片从吉米上前搭话一直录到物品入手。演示支付的金额来自作者当时身上的现金，遇见事件无需特意携带同样数额。",
+    "sourceName": "JoblessGarrett · 夜间偶遇实机",
+    "sourceUrl": "https://www.youtube.com/watch?v=CWObxNWTt0w",
+    "sources": [
+      {
+        "name": "Clutchbase · 场景位置核对",
+        "url": "https://clutchbase.app/gta6/guides/gta-6-secrets-easter-eggs"
+      }
+    ],
+    "videos": [
+      {
+        "title": "Rusty Anchor 夜遇吉米完整经过 · JoblessGarrett",
+        "url": "https://www.youtube.com/watch?v=CWObxNWTt0w"
+      }
+    ],
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-eggs/rusty-anchor-jimmy.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": "夜间停车区的吉米拦住主角，界面上出现给钱和拒绝的选择",
+        "sourceName": "JoblessGarrett · 夜间偶遇实机",
+        "sourceUrl": "https://www.youtube.com/watch?v=CWObxNWTt0w"
+      }
+    ],
+    "coverUrl": "/gtavi-cn/assets/atlas-eggs/rusty-anchor-jimmy.jpg"
+  }
+]
