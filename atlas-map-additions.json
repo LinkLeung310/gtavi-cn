@@ -1,0 +1,3363 @@
+[
+ {
+  "id": "meteorites-map",
+  "title": "陨石碎片",
+  "total": 307,
+  "unit": "处",
+  "sourceName": "The GTA Map · 游戏数据地图",
+  "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+  "description": "The GTA Map 从游戏数据中提取了 307 个陨石位置。按地图编号查找，晚间留意碎片的光。附近地名帮助辨认区域，圆点对应碎片坐标。",
+  "items": [
+   {
+    "name": "陨石 001｜Draper Bay",
+    "sourceKey": "leo-meteorite-005b2364",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Draper Bay」的地名字样中心向西南约 600 米。标点在海平面以下约 43 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-005b2364"
+   },
+   {
+    "name": "陨石 002｜Key Lento",
+    "sourceKey": "leo-meteorite-0243adf1",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Key Lento」的地名字样中心向东南约 1350 米。标点在海平面以下约 48 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-0243adf1"
+   },
+   {
+    "name": "陨石 003｜Tallaloko Lakeside Resort",
+    "sourceKey": "leo-meteorite-0281e3c3",
+    "region": "卡拉加山",
+    "location": "从地图上「Tallaloko Lakeside Resort」的地名字样中心向南约 550 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-0281e3c3"
+   },
+   {
+    "name": "陨石 004｜Little Hardin Island",
+    "sourceKey": "leo-meteorite-02aa6224",
+    "region": "安布罗西亚",
+    "location": "从地图上「Little Hardin Island」的地名字样中心向南约 650 米。标点在海平面以下约 77 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-02aa6224"
+   },
+   {
+    "name": "陨石 005｜Draper Island",
+    "sourceKey": "leo-meteorite-0364f783",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Draper Island」的地名字样中心向西约 1000 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-0364f783"
+   },
+   {
+    "name": "陨石 006｜Zephyr Islands",
+    "sourceKey": "leo-meteorite-03d0773e",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Zephyr Islands」的地名字样中心向南约 180 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-03d0773e"
+   },
+   {
+    "name": "陨石 007｜Frampton Islands",
+    "sourceKey": "leo-meteorite-040d9564",
+    "region": "卡拉加山",
+    "location": "从地图上「Frampton Islands」的地名字样中心向南约 500 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-040d9564"
+   },
+   {
+    "name": "陨石 008｜Crude Islands",
+    "sourceKey": "leo-meteorite-042133bf",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Crude Islands」的地名字样中心向东南约 450 米。标点在海平面以下约 12 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-042133bf"
+   },
+   {
+    "name": "陨石 009｜MacAlister Gold Mine",
+    "sourceKey": "leo-meteorite-049ded47",
+    "region": "卡拉加山",
+    "location": "从地图上「MacAlister Gold Mine」的地名字样中心向西约 400 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-049ded47"
+   },
+   {
+    "name": "陨石 010｜Featherstone Islands",
+    "sourceKey": "leo-meteorite-04dce959",
+    "region": "卡拉加山",
+    "location": "从地图上「Featherstone Islands」的地名字样中心向东北约 210 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-04dce959"
+   },
+   {
+    "name": "陨石 011｜Mount Kalaga National Park",
+    "sourceKey": "leo-meteorite-053464f4",
+    "region": "卡拉加山",
+    "location": "从地图上「Mount Kalaga National Park」的地名字样中心向东南约 600 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-053464f4"
+   },
+   {
+    "name": "陨石 012｜Abismo Key",
+    "sourceKey": "leo-meteorite-05feb687",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Abismo Key」的地名字样中心向东南约 450 米。标点在海平面以下约 14 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-05feb687"
+   },
+   {
+    "name": "陨石 013｜Bobcat Key",
+    "sourceKey": "leo-meteorite-08916436",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Bobcat Key」的地名字样中心向南约 1000 米。标点在海平面以下约 63 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-08916436"
+   },
+   {
+    "name": "陨石 014｜Watson Bay · Dudz Island 金属结构",
+    "location": "登上 Dudz Island，到金属结构正下方，在结构中央寻找。",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-091f1e67",
+    "sourceKey": "leo-meteorite-091f1e67",
+    "region": "莱奥尼达群岛",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite"
+   },
+   {
+    "name": "陨石 015｜Featherstone Islands",
+    "sourceKey": "leo-meteorite-09ed7d7a",
+    "region": "卡拉加山",
+    "location": "从地图上「Featherstone Islands」的地名字样中心向东南约 750 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-09ed7d7a"
+   },
+   {
+    "name": "陨石 016｜Moreau River",
+    "sourceKey": "leo-meteorite-0abab272",
+    "region": "卡拉加山",
+    "location": "从地图上「Moreau River」的地名字样中心向东约 600 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-0abab272"
+   },
+   {
+    "name": "陨石 017｜Bobcat Bight",
+    "sourceKey": "leo-meteorite-0ba8c1db",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Bobcat Bight」的地名字样中心向西北约 750 米。标点在海平面以下约 13 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-0ba8c1db"
+   },
+   {
+    "name": "陨石 018｜Grayson",
+    "sourceKey": "leo-meteorite-0c0ebbe3",
+    "region": "卡拉加山",
+    "location": "从地图上「Grayson」的地名字样中心向北约 600 米。标点在海平面以下约 20 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-0c0ebbe3"
+   },
+   {
+    "name": "陨石 019｜Key Lento",
+    "sourceKey": "leo-meteorite-0cdb7b92",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Key Lento」的地名字样中心向南约 900 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-0cdb7b92"
+   },
+   {
+    "name": "陨石 020｜Shoeless Keys",
+    "sourceKey": "leo-meteorite-0f7d4864",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Shoeless Keys」的地名字样中心向东南约 1200 米。标点在海平面以下约 14 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-0f7d4864"
+   },
+   {
+    "name": "陨石 021｜Frampton Islands",
+    "sourceKey": "leo-meteorite-124031c9",
+    "region": "卡拉加山",
+    "location": "从地图上「Frampton Islands」的地名字样中心向东南约 650 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-124031c9"
+   },
+   {
+    "name": "陨石 022｜Key Lento 一带 · 入海口沙地",
+    "location": "到图钉所在的入海口，碎片在靠近遗骸的沙地上，离水边只有几步。",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-126a958e",
+    "sourceKey": "leo-meteorite-126a958e",
+    "region": "莱奥尼达群岛",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite"
+   },
+   {
+    "name": "陨石 023｜Zephyr Islands",
+    "sourceKey": "leo-meteorite-128f14bb",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Zephyr Islands」的地名字样中心向西南约 900 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-128f14bb"
+   },
+   {
+    "name": "陨石 024｜Capri Sound",
+    "sourceKey": "leo-meteorite-12c5413f",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Capri Sound」的地名字样中心向东约 750 米。标点在海平面以下约 23 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-12c5413f"
+   },
+   {
+    "name": "陨石 025｜Okchiloha Bay",
+    "sourceKey": "leo-meteorite-14f64db2",
+    "region": "卡拉加山",
+    "location": "从地图上「Okchiloha Bay」的地名字样中心向南约 200 米。标点在海平面以下约 28 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-14f64db2"
+   },
+   {
+    "name": "陨石 026｜Southwind",
+    "sourceKey": "leo-meteorite-16fad2e3",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Southwind」的地名字样中心向南约 650 米。标点在海平面以下约 41 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-16fad2e3"
+   },
+   {
+    "name": "陨石 027｜Emerald River",
+    "sourceKey": "leo-meteorite-17db0e75",
+    "region": "罪城",
+    "location": "从地图上「Emerald River」的地名字样中心向东约 300 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-17db0e75"
+   },
+   {
+    "name": "陨石 028｜Featherstone Islands",
+    "sourceKey": "leo-meteorite-1872bd0e",
+    "region": "卡拉加山",
+    "location": "从地图上「Featherstone Islands」的地名字样中心向西南约 600 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-1872bd0e"
+   },
+   {
+    "name": "陨石 029｜Key Lento 一带 · 树根下",
+    "location": "前往图钉所示的树，检查树下被遮挡的位置。",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-1a1c9614",
+    "images": [
+     {
+      "url": "/gtavi-cn/assets/atlas-extras/meteorite-003.webp",
+      "alt": "Key Lento 一带 · 树根下的玩家实机截图。",
+      "credit": "GTABase 玩家地图",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=meteorite#meteorite-003"
+     }
+    ],
+    "sourceKey": "leo-meteorite-1a1c9614",
+    "region": "莱奥尼达群岛",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite"
+   },
+   {
+    "name": "陨石 030｜Richard Barebone State Park",
+    "sourceKey": "leo-meteorite-1f7edbfa",
+    "region": "安布罗西亚",
+    "location": "从地图上「Richard Barebone State Park」的地名字样中心向东约 550 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-1f7edbfa"
+   },
+   {
+    "name": "陨石 031｜Bobcat Bight",
+    "sourceKey": "leo-meteorite-1fbf5b37",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Bobcat Bight」的地名字样中心向西约 650 米。标点在海平面以下约 66 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-1fbf5b37"
+   },
+   {
+    "name": "陨石 032｜Riquezas Keys",
+    "sourceKey": "leo-meteorite-20461d57",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Riquezas Keys」的地名字样中心向北约 1450 米。标点在海平面以下约 65 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-20461d57"
+   },
+   {
+    "name": "陨石 033｜Saint Attaway Islands",
+    "sourceKey": "leo-meteorite-2083ce50",
+    "region": "卡拉加山",
+    "location": "从地图上「Saint Attaway Islands」的地名字样中心向西北约 40 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-2083ce50"
+   },
+   {
+    "name": "陨石 034｜Riquezas Keys",
+    "sourceKey": "leo-meteorite-20d29b50",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Riquezas Keys」的地名字样中心向西南约 950 米。标点在海平面以下约 32 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-20d29b50"
+   },
+   {
+    "name": "陨石 035｜Abismo Key",
+    "sourceKey": "leo-meteorite-20e5ec55",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Abismo Key」的地名字样中心向东南约 400 米。标点在海平面以下约 12 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-20e5ec55"
+   },
+   {
+    "name": "陨石 036｜Frampton Islands",
+    "sourceKey": "leo-meteorite-2296512d",
+    "region": "卡拉加山",
+    "location": "从地图上「Frampton Islands」的地名字样中心向东南约 800 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-2296512d"
+   },
+   {
+    "name": "陨石 037｜Belville",
+    "sourceKey": "leo-meteorite-2367d2f8",
+    "region": "罪城",
+    "location": "从地图上「Belville」的地名字样中心向西约 300 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-2367d2f8"
+   },
+   {
+    "name": "陨石 038｜Riquezas Keys",
+    "sourceKey": "leo-meteorite-2783fa84",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Riquezas Keys」的地名字样中心向北约 1400 米。标点在海平面以下约 61 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-2783fa84"
+   },
+   {
+    "name": "陨石 039｜Leonida Bay",
+    "sourceKey": "leo-meteorite-2808aed0",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Leonida Bay」的地名字样中心向西北约 1900 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-2808aed0"
+   },
+   {
+    "name": "陨石 040｜Capri",
+    "sourceKey": "leo-meteorite-28876cc3",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Capri」的地名字样中心向西北约 700 米。标点在海平面以下约 19 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-28876cc3"
+   },
+   {
+    "name": "陨石 041｜Hyde Island",
+    "sourceKey": "leo-meteorite-29b57730",
+    "region": "卡拉加山",
+    "location": "从地图上「Hyde Island」的地名字样中心向东约 140 米。标点在海平面以下约 28 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-29b57730"
+   },
+   {
+    "name": "陨石 042｜Key Lento 一带 · 石缝",
+    "location": "按图钉找到岩石堆，贴着石块间的空隙搜索。",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-29cf3579",
+    "images": [
+     {
+      "url": "/gtavi-cn/assets/atlas-extras/meteorite-002.webp",
+      "alt": "Key Lento 一带 · 石缝的玩家实机截图。",
+      "credit": "GTABase 玩家地图",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=meteorite#meteorite-002"
+     }
+    ],
+    "sourceKey": "leo-meteorite-29cf3579",
+    "region": "莱奥尼达群岛",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite"
+   },
+   {
+    "name": "陨石 043｜Saint Attaway Islands",
+    "sourceKey": "leo-meteorite-2a5cb458",
+    "region": "卡拉加山",
+    "location": "从地图上「Saint Attaway Islands」的地名字样中心向东南约 220 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-2a5cb458"
+   },
+   {
+    "name": "陨石 044｜Bobcat Bight",
+    "sourceKey": "leo-meteorite-2a757bf4",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Bobcat Bight」的地名字样中心向西北约 800 米。标点在海平面以下约 9 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-2a757bf4"
+   },
+   {
+    "name": "陨石 045｜Crude Islands",
+    "sourceKey": "leo-meteorite-2bbdffa1",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Crude Islands」的地名字样中心向西南约 650 米。标点在海平面以下约 39 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-2bbdffa1"
+   },
+   {
+    "name": "陨石 046｜Crude Islands",
+    "sourceKey": "leo-meteorite-2c28c90a",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Crude Islands」的地名字样中心向西约 800 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-2c28c90a"
+   },
+   {
+    "name": "陨石 047｜Little Hardin Island",
+    "sourceKey": "leo-meteorite-2d75f7e8",
+    "region": "卡拉加山",
+    "location": "从地图上「Little Hardin Island」的地名字样中心向东北约 240 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-2d75f7e8"
+   },
+   {
+    "name": "陨石 048｜Maroon Key",
+    "sourceKey": "leo-meteorite-2defb8aa",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Maroon Key」的地名字样中心向北约 1150 米。标点在海平面以下约 68 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-2defb8aa"
+   },
+   {
+    "name": "陨石 049｜Washington Island",
+    "sourceKey": "leo-meteorite-2e152f3d",
+    "region": "罪城",
+    "location": "从地图上「Washington Island」的地名字样中心向北约 950 米。标点在海平面以下约 42 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-2e152f3d"
+   },
+   {
+    "name": "陨石 050｜Capri Sound",
+    "sourceKey": "leo-meteorite-2e743773",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Capri Sound」的地名字样中心向南约 450 米。标点在海平面以下约 25 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-2e743773"
+   },
+   {
+    "name": "陨石 051｜Corsair Key",
+    "sourceKey": "leo-meteorite-2e8d88d7",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Corsair Key」的地名字样中心向东南约 950 米。标点在海平面以下约 33 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-2e8d88d7"
+   },
+   {
+    "name": "陨石 052｜Bobcat Bight",
+    "sourceKey": "leo-meteorite-2ef584f0",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Bobcat Bight」的地名字样中心向西北约 700 米。标点在海平面以下约 25 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-2ef584f0"
+   },
+   {
+    "name": "陨石 053｜Borrachero Sound",
+    "sourceKey": "leo-meteorite-2fb6845a",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Borrachero Sound」的地名字样中心向南约 20 米。标点在海平面以下约 46 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-2fb6845a"
+   },
+   {
+    "name": "陨石 054｜Moreau",
+    "sourceKey": "leo-meteorite-31ac4457",
+    "region": "卡拉加山",
+    "location": "从地图上「Moreau」的地名字样中心向西南约 210 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-31ac4457"
+   },
+   {
+    "name": "陨石 055｜Riquezas Keys",
+    "sourceKey": "leo-meteorite-33113fcd",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Riquezas Keys」的地名字样中心向西南约 1050 米。标点在海平面以下约 50 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-33113fcd"
+   },
+   {
+    "name": "陨石 056｜Capri Sound",
+    "sourceKey": "leo-meteorite-33b8920d",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Capri Sound」的地名字样中心向东北约 700 米。标点在海平面以下约 21 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-33b8920d"
+   },
+   {
+    "name": "陨石 057｜Shoeless Keys",
+    "sourceKey": "leo-meteorite-33e01129",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Shoeless Keys」的地名字样中心向东南约 1200 米。标点在海平面以下约 32 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-33e01129"
+   },
+   {
+    "name": "陨石 058｜Key Lento 一带 · 倒木旁",
+    "location": "在标注区域找原木，沿木头旁的地面检查。",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-34178513",
+    "images": [
+     {
+      "url": "/gtavi-cn/assets/atlas-extras/meteorite-004.webp",
+      "alt": "Key Lento 一带 · 倒木旁的玩家实机截图。",
+      "credit": "GTABase 玩家地图",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=meteorite#meteorite-004"
+     }
+    ],
+    "sourceKey": "leo-meteorite-34178513",
+    "region": "莱奥尼达群岛",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite"
+   },
+   {
+    "name": "陨石 059｜Mount Kalaga National Park",
+    "sourceKey": "leo-meteorite-35e24a83",
+    "region": "卡拉加山",
+    "location": "从地图上「Mount Kalaga National Park」的地名字样中心向西约 650 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-35e24a83"
+   },
+   {
+    "name": "陨石 060｜Vice Beach",
+    "sourceKey": "leo-meteorite-37089422",
+    "region": "罪城",
+    "location": "从地图上「Vice Beach」的地名字样中心向东约 850 米。标点在海平面以下约 23 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-37089422"
+   },
+   {
+    "name": "陨石 061｜Crude Islands",
+    "sourceKey": "leo-meteorite-370f18be",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Crude Islands」的地名字样中心向西南约 550 米。标点在海平面以下约 24 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-370f18be"
+   },
+   {
+    "name": "陨石 062｜MacAlister Gold Mine",
+    "sourceKey": "leo-meteorite-3725c8d6",
+    "region": "卡拉加山",
+    "location": "从地图上「MacAlister Gold Mine」的地名字样中心向东约 240 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-3725c8d6"
+   },
+   {
+    "name": "陨石 063｜Okchiloha Bay",
+    "sourceKey": "leo-meteorite-3753fad0",
+    "region": "卡拉加山",
+    "location": "从地图上「Okchiloha Bay」的地名字样中心向南约 600 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-3753fad0"
+   },
+   {
+    "name": "陨石 064｜Abismo Key",
+    "sourceKey": "leo-meteorite-37d31a2f",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Abismo Key」的地名字样中心向西约 750 米。标点在海平面以下约 13 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-37d31a2f"
+   },
+   {
+    "name": "陨石 065｜Saint Attaway Islands",
+    "sourceKey": "leo-meteorite-391f51dd",
+    "region": "卡拉加山",
+    "location": "从地图上「Saint Attaway Islands」的地名字样中心向东南约 230 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-391f51dd"
+   },
+   {
+    "name": "陨石 066｜Little Hardin Island",
+    "sourceKey": "leo-meteorite-3b50504b",
+    "region": "罪城",
+    "location": "从地图上「Little Hardin Island」的地名字样中心向南约 750 米。标点在海平面以下约 34 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-3b50504b"
+   },
+   {
+    "name": "陨石 067｜Featherstone Islands",
+    "sourceKey": "leo-meteorite-3b6ddae6",
+    "region": "卡拉加山",
+    "location": "从地图上「Featherstone Islands」的地名字样中心向东南约 700 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-3b6ddae6"
+   },
+   {
+    "name": "陨石 068｜Hyde Island",
+    "sourceKey": "leo-meteorite-3ce7871b",
+    "region": "卡拉加山",
+    "location": "从地图上「Hyde Island」的地名字样中心向西约 300 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-3ce7871b"
+   },
+   {
+    "name": "陨石 069｜Saint Attaway Islands",
+    "sourceKey": "leo-meteorite-3cf42471",
+    "region": "卡拉加山",
+    "location": "从地图上「Saint Attaway Islands」的地名字样中心向北约 600 米。标点在海平面以下约 74 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-3cf42471"
+   },
+   {
+    "name": "陨石 070｜Capri Sound",
+    "sourceKey": "leo-meteorite-3cfe249c",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Capri Sound」的地名字样中心向西北约 350 米。标点在海平面以下约 35 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-3cfe249c"
+   },
+   {
+    "name": "陨石 071｜Borrachero Sound",
+    "sourceKey": "leo-meteorite-3df520d7",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Borrachero Sound」的地名字样中心向北约 60 米。标点在海平面以下约 41 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-3df520d7"
+   },
+   {
+    "name": "陨石 072｜Gellhorn Raceway",
+    "sourceKey": "leo-meteorite-3eb85f4b",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Gellhorn Raceway」的地名字样中心向西南约 800 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-3eb85f4b"
+   },
+   {
+    "name": "陨石 073｜Okchiloha Bay",
+    "sourceKey": "leo-meteorite-3ef8e790",
+    "region": "卡拉加山",
+    "location": "从地图上「Okchiloha Bay」的地名字样中心向东南约 350 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-3ef8e790"
+   },
+   {
+    "name": "陨石 074｜Belpoint",
+    "sourceKey": "leo-meteorite-3f5f6f77",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Belpoint」的地名字样中心向北约 750 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-3f5f6f77"
+   },
+   {
+    "name": "陨石 075｜MacAlister Gold Mine",
+    "sourceKey": "leo-meteorite-3fe28bf1",
+    "region": "卡拉加山",
+    "location": "从地图上「MacAlister Gold Mine」的地名字样中心向西约 190 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-3fe28bf1"
+   },
+   {
+    "name": "陨石 076｜Saint Attaway Islands",
+    "sourceKey": "leo-meteorite-4194d63c",
+    "region": "卡拉加山",
+    "location": "从地图上「Saint Attaway Islands」的地名字样中心向北约 550 米。标点在海平面以下约 62 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-4194d63c"
+   },
+   {
+    "name": "陨石 077｜Draper Island",
+    "sourceKey": "leo-meteorite-426421ac",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Draper Island」的地名字样中心向西约 800 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-426421ac"
+   },
+   {
+    "name": "陨石 078｜Tallaloko Lakeside Resort",
+    "sourceKey": "leo-meteorite-4314e728",
+    "region": "卡拉加山",
+    "location": "从地图上「Tallaloko Lakeside Resort」的地名字样中心向西约 450 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-4314e728"
+   },
+   {
+    "name": "陨石 079｜Mount Kalaga National Park",
+    "sourceKey": "leo-meteorite-44e07959",
+    "region": "卡拉加山",
+    "location": "从地图上「Mount Kalaga National Park」的地名字样中心向西南约 1150 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-44e07959"
+   },
+   {
+    "name": "陨石 080｜Okchiloha Bay",
+    "sourceKey": "leo-meteorite-45282e15",
+    "region": "卡拉加山",
+    "location": "从地图上「Okchiloha Bay」的地名字样中心向东北约 220 米。标点在海平面以下约 39 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-45282e15"
+   },
+   {
+    "name": "陨石 081｜Washington Island",
+    "sourceKey": "leo-meteorite-4546309d",
+    "region": "罪城",
+    "location": "从地图上「Washington Island」的地名字样中心向东北约 1000 米。标点在海平面以下约 22 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-4546309d"
+   },
+   {
+    "name": "陨石 082｜Sandbars",
+    "sourceKey": "leo-meteorite-480280c1",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Sandbars」的地名字样中心向南约 700 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-480280c1"
+   },
+   {
+    "name": "陨石 083｜Capri Sound",
+    "sourceKey": "leo-meteorite-481b6ac1",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Capri Sound」的地名字样中心向南约 500 米。标点在海平面以下约 21 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-481b6ac1"
+   },
+   {
+    "name": "陨石 084｜Saint Attaway Islands",
+    "sourceKey": "leo-meteorite-4a3c21c4",
+    "region": "卡拉加山",
+    "location": "从地图上「Saint Attaway Islands」的地名字样中心向西约 250 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-4a3c21c4"
+   },
+   {
+    "name": "陨石 085｜Corsair Key",
+    "sourceKey": "leo-meteorite-4aef3f47",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Corsair Key」的地名字样中心向南约 1300 米。标点在海平面以下约 10 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-4aef3f47"
+   },
+   {
+    "name": "陨石 086｜Corsair Key",
+    "sourceKey": "leo-meteorite-4af841ac",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Corsair Key」的地名字样中心向东南约 900 米。标点在海平面以下约 80 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-4af841ac"
+   },
+   {
+    "name": "陨石 087｜Capri Sound",
+    "sourceKey": "leo-meteorite-4ce5fba6",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Capri Sound」的地名字样中心向东北约 900 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-4ce5fba6"
+   },
+   {
+    "name": "陨石 088｜Gloriana Key",
+    "sourceKey": "leo-meteorite-4dc9f53e",
+    "region": "罪城",
+    "location": "从地图上「Gloriana Key」的地名字样中心向东南约 800 米。标点在海平面以下约 64 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-4dc9f53e"
+   },
+   {
+    "name": "陨石 089｜Richard Barebone State Park",
+    "sourceKey": "leo-meteorite-4e847ca7",
+    "region": "卡拉加山",
+    "location": "从地图上「Richard Barebone State Park」的地名字样中心向东北约 300 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-4e847ca7"
+   },
+   {
+    "name": "陨石 090｜Zephyr Islands",
+    "sourceKey": "leo-meteorite-4f083e44",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Zephyr Islands」的地名字样中心向东北约 180 米。标点在海平面以下约 45 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-4f083e44"
+   },
+   {
+    "name": "陨石 091｜Mount Kalaga National Park",
+    "sourceKey": "leo-meteorite-4f5b394a",
+    "region": "卡拉加山",
+    "location": "从地图上「Mount Kalaga National Park」的地名字样中心向东南约 300 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-4f5b394a"
+   },
+   {
+    "name": "陨石 092｜Leonida Bay",
+    "sourceKey": "leo-meteorite-4fdd72cd",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Leonida Bay」的地名字样中心向北约 1000 米。标点在海平面以下约 10 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-4fdd72cd"
+   },
+   {
+    "name": "陨石 093｜Millport Basin",
+    "sourceKey": "leo-meteorite-500a2c40",
+    "region": "卡拉加山",
+    "location": "从地图上「Millport Basin」的地名字样中心向西约 550 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-500a2c40"
+   },
+   {
+    "name": "陨石 094｜Featherstone Islands",
+    "sourceKey": "leo-meteorite-506cc119",
+    "region": "卡拉加山",
+    "location": "从地图上「Featherstone Islands」的地名字样中心向东北约 500 米。标点在海平面以下约 26 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-506cc119"
+   },
+   {
+    "name": "陨石 095｜Millport Basin",
+    "sourceKey": "leo-meteorite-514aae99",
+    "region": "卡拉加山",
+    "location": "从地图上「Millport Basin」的地名字样中心向西约 550 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-514aae99"
+   },
+   {
+    "name": "陨石 096｜Father Scrumpy's Red Apple Orchard",
+    "sourceKey": "leo-meteorite-5150dc58",
+    "region": "Father Scrumpy's Red Apple Orchard",
+    "location": "从地图上「Father Scrumpy's Red Apple Orchard」的地名字样中心向北约 350 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-5150dc58"
+   },
+   {
+    "name": "陨石 097｜Gloriana Key",
+    "sourceKey": "leo-meteorite-52cc008e",
+    "region": "罪城",
+    "location": "从地图上「Gloriana Key」的地名字样中心向东南约 950 米。标点在海平面以下约 59 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-52cc008e"
+   },
+   {
+    "name": "陨石 098｜Vice Beach",
+    "sourceKey": "leo-meteorite-52e74bdf",
+    "region": "罪城",
+    "location": "从地图上「Vice Beach」的地名字样中心向东约 900 米。标点在海平面以下约 23 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-52e74bdf"
+   },
+   {
+    "name": "陨石 099｜Abismo Key",
+    "sourceKey": "leo-meteorite-5545d514",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Abismo Key」的地名字样中心向西约 800 米。标点在海平面以下约 28 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-5545d514"
+   },
+   {
+    "name": "陨石 100｜Crude Islands",
+    "sourceKey": "leo-meteorite-55cd571a",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Crude Islands」的地名字样中心向东南约 500 米。标点在海平面以下约 13 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-55cd571a"
+   },
+   {
+    "name": "陨石 101｜Emerald Springs",
+    "sourceKey": "leo-meteorite-560b1020",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Emerald Springs」的地名字样中心向西北约 250 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-560b1020"
+   },
+   {
+    "name": "陨石 102｜Washington Island",
+    "sourceKey": "leo-meteorite-56214eef",
+    "region": "罪城",
+    "location": "从地图上「Washington Island」的地名字样中心向北约 1050 米。标点在海平面以下约 62 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-56214eef"
+   },
+   {
+    "name": "陨石 103｜Little Hardin Island",
+    "sourceKey": "leo-meteorite-58f98b89",
+    "region": "罪城",
+    "location": "从地图上「Little Hardin Island」的地名字样中心向南约 850 米。标点在海平面以下约 44 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-58f98b89"
+   },
+   {
+    "name": "陨石 104｜Key Lento",
+    "sourceKey": "leo-meteorite-5934dbd2",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Key Lento」的地名字样中心向东约 1750 米。标点在海平面以下约 49 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-5934dbd2"
+   },
+   {
+    "name": "陨石 105｜Maroon Key",
+    "sourceKey": "leo-meteorite-595b8f81",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Maroon Key」的地名字样中心向北约 650 米。标点在海平面以下约 50 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-595b8f81"
+   },
+   {
+    "name": "陨石 106｜Crude Islands",
+    "sourceKey": "leo-meteorite-5a131600",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Crude Islands」的地名字样中心向东约 600 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-5a131600"
+   },
+   {
+    "name": "陨石 107｜Grayson",
+    "sourceKey": "leo-meteorite-5a611e5c",
+    "region": "卡拉加山",
+    "location": "从地图上「Grayson」的地名字样中心向东约 650 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-5a611e5c"
+   },
+   {
+    "name": "陨石 108｜Mount Kalaga National Park",
+    "sourceKey": "leo-meteorite-5b299511",
+    "region": "卡拉加山",
+    "location": "从地图上「Mount Kalaga National Park」的地名字样中心向西约 650 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-5b299511"
+   },
+   {
+    "name": "陨石 109｜Mount Kalaga National Park",
+    "sourceKey": "leo-meteorite-5b3fa61b",
+    "region": "卡拉加山",
+    "location": "从地图上「Mount Kalaga National Park」的地名字样中心向西约 650 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-5b3fa61b"
+   },
+   {
+    "name": "陨石 110｜Richard Barebone State Park",
+    "sourceKey": "leo-meteorite-5c3a1812",
+    "region": "卡拉加山",
+    "location": "从地图上「Richard Barebone State Park」的地名字样中心向东北约 400 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-5c3a1812"
+   },
+   {
+    "name": "陨石 111｜Key Lento",
+    "sourceKey": "leo-meteorite-5dc8e4fa",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Key Lento」的地名字样中心向南约 850 米。标点在海平面以下约 60 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-5dc8e4fa"
+   },
+   {
+    "name": "陨石 112｜Vice Beach",
+    "sourceKey": "leo-meteorite-601a6645",
+    "region": "罪城",
+    "location": "从地图上「Vice Beach」的地名字样中心向东约 850 米。标点在海平面以下约 16 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-601a6645"
+   },
+   {
+    "name": "陨石 113｜Crude Islands",
+    "sourceKey": "leo-meteorite-603b6c32",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Crude Islands」的地名字样中心向东南约 450 米。标点在海平面以下约 10 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-603b6c32"
+   },
+   {
+    "name": "陨石 114｜Riquezas Keys",
+    "sourceKey": "leo-meteorite-6083b1e3",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Riquezas Keys」的地名字样中心向北约 750 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-6083b1e3"
+   },
+   {
+    "name": "陨石 115｜Okchiloha Bay",
+    "sourceKey": "leo-meteorite-60c961c6",
+    "region": "卡拉加山",
+    "location": "从地图上「Okchiloha Bay」的地名字样中心向西北约 150 米。标点在海平面以下约 56 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-60c961c6"
+   },
+   {
+    "name": "陨石 116｜Key Lento",
+    "sourceKey": "leo-meteorite-620e6330",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Key Lento」的地名字样中心向东约 1350 米。标点在海平面以下约 85 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-620e6330"
+   },
+   {
+    "name": "陨石 117｜Emerald Springs",
+    "sourceKey": "leo-meteorite-6262fda7",
+    "region": "安布罗西亚",
+    "location": "从地图上「Emerald Springs」的地名字样中心向北约 300 米。标点在海平面以下约 13 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-6262fda7"
+   },
+   {
+    "name": "陨石 118｜Okchiloha Bay",
+    "sourceKey": "leo-meteorite-62aa6594",
+    "region": "卡拉加山",
+    "location": "从地图上「Okchiloha Bay」的地名字样中心向西约 400 米。标点在海平面以下约 37 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-62aa6594"
+   },
+   {
+    "name": "陨石 119｜Borrachero Sound",
+    "sourceKey": "leo-meteorite-634c99b7",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Borrachero Sound」的地名字样中心向西北约 1050 米。标点在海平面以下约 24 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-634c99b7"
+   },
+   {
+    "name": "陨石 120｜Vinewood Beach",
+    "sourceKey": "leo-meteorite-646aeb82",
+    "region": "罪城",
+    "location": "从地图上「Vinewood Beach」的地名字样中心向东南约 1050 米。标点在海平面以下约 44 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-646aeb82"
+   },
+   {
+    "name": "陨石 121｜Capri Sound",
+    "sourceKey": "leo-meteorite-648ea413",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Capri Sound」的地名字样中心向东南约 650 米。标点在海平面以下约 22 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-648ea413"
+   },
+   {
+    "name": "陨石 122｜Crude Islands",
+    "sourceKey": "leo-meteorite-6590f342",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Crude Islands」的地名字样中心向南约 600 米。标点在海平面以下约 58 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-6590f342"
+   },
+   {
+    "name": "陨石 123｜Crude Islands",
+    "sourceKey": "leo-meteorite-660f76ba",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Crude Islands」的地名字样中心向西南约 550 米。标点在海平面以下约 58 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-660f76ba"
+   },
+   {
+    "name": "陨石 124｜Washington Island",
+    "sourceKey": "leo-meteorite-67392b3c",
+    "region": "罪城",
+    "location": "从地图上「Washington Island」的地名字样中心向北约 950 米。标点在海平面以下约 44 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-67392b3c"
+   },
+   {
+    "name": "陨石 125｜Emerald Springs",
+    "sourceKey": "leo-meteorite-6851b4ad",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Emerald Springs」的地名字样中心向西北约 300 米。标点在海平面以下约 8 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-6851b4ad"
+   },
+   {
+    "name": "陨石 126｜Capri Sound",
+    "sourceKey": "leo-meteorite-6869b2ad",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Capri Sound」的地名字样中心向东北约 900 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-6869b2ad"
+   },
+   {
+    "name": "陨石 127｜Grayson",
+    "sourceKey": "leo-meteorite-6870407c",
+    "region": "卡拉加山",
+    "location": "从地图上「Grayson」的地名字样中心向东约 450 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-6870407c"
+   },
+   {
+    "name": "陨石 128｜Mount Kalaga National Park",
+    "sourceKey": "leo-meteorite-68d8306e",
+    "region": "卡拉加山",
+    "location": "从地图上「Mount Kalaga National Park」的地名字样中心向西约 40 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-68d8306e"
+   },
+   {
+    "name": "陨石 129｜Capri Sound",
+    "sourceKey": "leo-meteorite-6a82ffa5",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Capri Sound」的地名字样中心向西北约 450 米。标点在海平面以下约 61 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-6a82ffa5"
+   },
+   {
+    "name": "陨石 130｜Abismo Key",
+    "sourceKey": "leo-meteorite-6a8fffa8",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Abismo Key」的地名字样中心向西约 750 米。标点在海平面以下约 29 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-6a8fffa8"
+   },
+   {
+    "name": "陨石 131｜Little Hardin Island",
+    "sourceKey": "leo-meteorite-6ada2f4a",
+    "region": "卡拉加山",
+    "location": "从地图上「Little Hardin Island」的地名字样中心向东南约 600 米。标点在海平面以下约 88 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-6ada2f4a"
+   },
+   {
+    "name": "陨石 132｜Permit Keys",
+    "sourceKey": "leo-meteorite-6b9b7d4b",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Permit Keys」的地名字样中心向东北约 1150 米。标点在海平面以下约 36 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-6b9b7d4b"
+   },
+   {
+    "name": "陨石 133｜Nehrling River",
+    "sourceKey": "leo-meteorite-6bede407",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Nehrling River」的地名字样中心向西北约 550 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-6bede407"
+   },
+   {
+    "name": "陨石 134｜Dalton Island",
+    "sourceKey": "leo-meteorite-6f588950",
+    "region": "罪城",
+    "location": "从地图上「Dalton Island」的地名字样中心向东约 550 米。标点在海平面以下约 31 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-6f588950"
+   },
+   {
+    "name": "陨石 135｜San Malo Bay",
+    "sourceKey": "leo-meteorite-7128b56f",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「San Malo Bay」的地名字样中心向西南约 70 米。标点在海平面以下约 46 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-7128b56f"
+   },
+   {
+    "name": "陨石 136｜Capri Sound",
+    "sourceKey": "leo-meteorite-713b8ad3",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Capri Sound」的地名字样中心向南约 300 米。标点在海平面以下约 20 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-713b8ad3"
+   },
+   {
+    "name": "陨石 137｜Draper Bay",
+    "sourceKey": "leo-meteorite-718105b2",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Draper Bay」的地名字样中心向西南约 700 米。标点在海平面以下约 34 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-718105b2"
+   },
+   {
+    "name": "陨石 138｜Goose Key",
+    "sourceKey": "leo-meteorite-726b09c6",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Goose Key」的地名字样中心向北约 1250 米。标点在海平面以下约 35 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-726b09c6"
+   },
+   {
+    "name": "陨石 139｜Saint Attaway Islands",
+    "sourceKey": "leo-meteorite-729580e6",
+    "region": "卡拉加山",
+    "location": "从地图上「Saint Attaway Islands」的地名字样中心向西南约 300 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-729580e6"
+   },
+   {
+    "name": "陨石 140｜Frampton Islands",
+    "sourceKey": "leo-meteorite-743f88be",
+    "region": "卡拉加山",
+    "location": "从地图上「Frampton Islands」的地名字样中心向东南约 900 米。标点在海平面以下约 16 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-743f88be"
+   },
+   {
+    "name": "陨石 141｜Bobcat Bight",
+    "sourceKey": "leo-meteorite-763c93b5",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Bobcat Bight」的地名字样中心向西北约 750 米。标点在海平面以下约 25 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-763c93b5"
+   },
+   {
+    "name": "陨石 142｜Riquezas Keys",
+    "sourceKey": "leo-meteorite-767d46a4",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Riquezas Keys」的地名字样中心向西南约 850 米。标点在海平面以下约 21 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-767d46a4"
+   },
+   {
+    "name": "陨石 143｜Saint Attaway Islands",
+    "sourceKey": "leo-meteorite-76d8fafd",
+    "region": "卡拉加山",
+    "location": "从地图上「Saint Attaway Islands」的地名字样中心向东北约 250 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-76d8fafd"
+   },
+   {
+    "name": "陨石 144｜Grayson",
+    "sourceKey": "leo-meteorite-7790d01b",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Grayson」的地名字样中心向西南约 450 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-7790d01b"
+   },
+   {
+    "name": "陨石 145｜Lake Tallaloko",
+    "sourceKey": "leo-meteorite-79110cb5",
+    "region": "卡拉加山",
+    "location": "从地图上「Lake Tallaloko」的地名字样中心向西南约 1000 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-79110cb5"
+   },
+   {
+    "name": "陨石 146｜Key Lento 一带 · 废弃间谍船北面",
+    "location": "沿岛东岸的潮线走，从搁浅的间谍船向北约三十米查找。",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-798c9114",
+    "sourceKey": "leo-meteorite-798c9114",
+    "region": "莱奥尼达群岛",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite"
+   },
+   {
+    "name": "陨石 147｜Hyde Island",
+    "sourceKey": "leo-meteorite-79d380ee",
+    "region": "卡拉加山",
+    "location": "从地图上「Hyde Island」的地名字样中心向东约 300 米。标点在海平面以下约 40 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-79d380ee"
+   },
+   {
+    "name": "陨石 148｜Bobcat Key",
+    "sourceKey": "leo-meteorite-7b8b51a0",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Bobcat Key」的地名字样中心向西约 1300 米。标点在海平面以下约 29 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-7b8b51a0"
+   },
+   {
+    "name": "陨石 149｜Riquezas Keys",
+    "sourceKey": "leo-meteorite-7dc3ec63",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Riquezas Keys」的地名字样中心向东北约 600 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-7dc3ec63"
+   },
+   {
+    "name": "陨石 150｜Grayson",
+    "sourceKey": "leo-meteorite-7f226de0",
+    "region": "卡拉加山",
+    "location": "从地图上「Grayson」的地名字样中心向东约 450 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-7f226de0"
+   },
+   {
+    "name": "陨石 151｜Belpoint",
+    "sourceKey": "leo-meteorite-7f37a11f",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Belpoint」的地名字样中心向东约 900 米。标点在海平面以下约 5 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-7f37a11f"
+   },
+   {
+    "name": "陨石 152｜Borrachero Sound",
+    "sourceKey": "leo-meteorite-7fb42458",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Borrachero Sound」的地名字样中心向东南约 190 米。标点在海平面以下约 25 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-7fb42458"
+   },
+   {
+    "name": "陨石 153｜Key Lento",
+    "sourceKey": "leo-meteorite-7fb69e80",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Key Lento」的地名字样中心向东南约 1350 米。标点在海平面以下约 105 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-7fb69e80"
+   },
+   {
+    "name": "陨石 154｜Key Lento",
+    "sourceKey": "leo-meteorite-811b2cce",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Key Lento」的地名字样中心向东约 1100 米。标点在海平面以下约 17 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-811b2cce"
+   },
+   {
+    "name": "陨石 155｜Mount Kalaga National Park",
+    "sourceKey": "leo-meteorite-84fc8ee3",
+    "region": "Mount Kalaga National Park",
+    "location": "从地图上「Mount Kalaga National Park」的地名字样中心向东南约 550 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-84fc8ee3"
+   },
+   {
+    "name": "陨石 156｜Capri Sound",
+    "sourceKey": "leo-meteorite-8781b75f",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Capri Sound」的地名字样中心向北约 750 米。标点在海平面以下约 23 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-8781b75f"
+   },
+   {
+    "name": "陨石 157｜Mount Kalaga National Park",
+    "sourceKey": "leo-meteorite-8834aafc",
+    "region": "卡拉加山",
+    "location": "从地图上「Mount Kalaga National Park」的地名字样中心向东约 850 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-8834aafc"
+   },
+   {
+    "name": "陨石 158｜Abismo Key",
+    "sourceKey": "leo-meteorite-88b4ad24",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Abismo Key」的地名字样中心向西南约 350 米。标点在海平面以下约 53 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-88b4ad24"
+   },
+   {
+    "name": "陨石 159｜Millport",
+    "sourceKey": "leo-meteorite-8970b320",
+    "region": "卡拉加山",
+    "location": "从地图上「Millport」的地名字样中心向东北约 800 米。标点在海平面以下约 25 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-8970b320"
+   },
+   {
+    "name": "陨石 160｜Mount Kalaga National Park",
+    "sourceKey": "leo-meteorite-8a694f28",
+    "region": "卡拉加山",
+    "location": "从地图上「Mount Kalaga National Park」的地名字样中心向东约 900 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-8a694f28"
+   },
+   {
+    "name": "陨石 161｜Capri Sound",
+    "sourceKey": "leo-meteorite-8ab6400b",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Capri Sound」的地名字样中心向西北约 350 米。标点在海平面以下约 49 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-8ab6400b"
+   },
+   {
+    "name": "陨石 162｜Partridge Bay",
+    "sourceKey": "leo-meteorite-8b062353",
+    "region": "卡拉加山",
+    "location": "从地图上「Partridge Bay」的地名字样中心向西南约 450 米。标点在海平面以下约 18 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-8b062353"
+   },
+   {
+    "name": "陨石 163｜Abismo Key",
+    "sourceKey": "leo-meteorite-8b1f40ca",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Abismo Key」的地名字样中心向东南约 1200 米。标点在海平面以下约 22 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-8b1f40ca"
+   },
+   {
+    "name": "陨石 164｜Lake Tallaloko",
+    "sourceKey": "leo-meteorite-8b368006",
+    "region": "卡拉加山",
+    "location": "从地图上「Lake Tallaloko」的地名字样中心向西南约 1000 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-8b368006"
+   },
+   {
+    "name": "陨石 165｜Key Lento",
+    "sourceKey": "leo-meteorite-8bc4b69c",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Key Lento」的地名字样中心向东南约 1150 米。标点在海平面以下约 76 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-8bc4b69c"
+   },
+   {
+    "name": "陨石 166｜Washington Island",
+    "sourceKey": "leo-meteorite-8c543ec0",
+    "region": "罪城",
+    "location": "从地图上「Washington Island」的地名字样中心向北约 1050 米。标点在海平面以下约 55 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-8c543ec0"
+   },
+   {
+    "name": "陨石 167｜Riquezas Keys",
+    "sourceKey": "leo-meteorite-8cdb4535",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Riquezas Keys」的地名字样中心向东北约 1550 米。标点在海平面以下约 22 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-8cdb4535"
+   },
+   {
+    "name": "陨石 168｜La Perle",
+    "sourceKey": "leo-meteorite-8f8d031f",
+    "region": "罪城",
+    "location": "从地图上「La Perle」的地名字样中心向北约 600 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-8f8d031f"
+   },
+   {
+    "name": "陨石 169｜Abismo Key",
+    "sourceKey": "leo-meteorite-91d97e3c",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Abismo Key」的地名字样中心向西约 950 米。标点在海平面以下约 19 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-91d97e3c"
+   },
+   {
+    "name": "陨石 170｜Grayson",
+    "sourceKey": "leo-meteorite-921285fe",
+    "region": "卡拉加山",
+    "location": "从地图上「Grayson」的地名字样中心向东约 650 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-921285fe"
+   },
+   {
+    "name": "陨石 171｜Henry J Edwards Airport",
+    "sourceKey": "leo-meteorite-9285cc47",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Henry J Edwards Airport」的地名字样中心向南约 450 米。标点在海平面以下约 3 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-9285cc47"
+   },
+   {
+    "name": "陨石 172｜San Malo Bay",
+    "sourceKey": "leo-meteorite-935a9052",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「San Malo Bay」的地名字样中心向西南约 400 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-935a9052"
+   },
+   {
+    "name": "陨石 173｜Saint Attaway Islands",
+    "sourceKey": "leo-meteorite-94797c10",
+    "region": "卡拉加山",
+    "location": "从地图上「Saint Attaway Islands」的地名字样中心向北约 650 米。标点在海平面以下约 84 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-94797c10"
+   },
+   {
+    "name": "陨石 174｜Borrachero Sound",
+    "sourceKey": "leo-meteorite-94a951ae",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Borrachero Sound」的地名字样中心向西北约 600 米。标点在海平面以下约 42 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-94a951ae"
+   },
+   {
+    "name": "陨石 175｜Mount Kalaga National Park",
+    "sourceKey": "leo-meteorite-9557c542",
+    "region": "卡拉加山",
+    "location": "从地图上「Mount Kalaga National Park」的地名字样中心向东南约 300 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-9557c542"
+   },
+   {
+    "name": "陨石 176｜Riquezas Keys",
+    "sourceKey": "leo-meteorite-95e98a8c",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Riquezas Keys」的地名字样中心向西南约 1050 米。标点在海平面以下约 53 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-95e98a8c"
+   },
+   {
+    "name": "陨石 177｜Zephyr Islands",
+    "sourceKey": "leo-meteorite-966b0dcf",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Zephyr Islands」的地名字样中心向东约 650 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-966b0dcf"
+   },
+   {
+    "name": "陨石 178｜Riquezas Keys",
+    "sourceKey": "leo-meteorite-986d9074",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Riquezas Keys」的地名字样中心向东北约 220 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-986d9074"
+   },
+   {
+    "name": "陨石 179｜Millport",
+    "sourceKey": "leo-meteorite-99745327",
+    "region": "卡拉加山",
+    "location": "从地图上「Millport」的地名字样中心向东北约 650 米。标点在海平面以下约 39 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-99745327"
+   },
+   {
+    "name": "陨石 180｜Washington Beach",
+    "sourceKey": "leo-meteorite-99b8d989",
+    "region": "罪城",
+    "location": "从地图上「Washington Beach」的地名字样中心向北约 900 米。标点在海平面以下约 68 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-99b8d989"
+   },
+   {
+    "name": "陨石 181｜Sandbars",
+    "sourceKey": "leo-meteorite-9a10d81d",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Sandbars」的地名字样中心向东南约 300 米。标点在海平面以下约 33 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-9a10d81d"
+   },
+   {
+    "name": "陨石 182｜Gellhorn Raceway",
+    "sourceKey": "leo-meteorite-9b1cce13",
+    "region": "Gellhorn Raceway",
+    "location": "从地图上「Gellhorn Raceway」的地名字样中心向西南约 900 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-9b1cce13"
+   },
+   {
+    "name": "陨石 183｜Ocean Beach",
+    "sourceKey": "leo-meteorite-9b7455fb",
+    "region": "罪城",
+    "location": "从地图上「Ocean Beach」的地名字样中心向东南约 600 米。标点在海平面以下约 36 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-9b7455fb"
+   },
+   {
+    "name": "陨石 184｜San Malo Bay",
+    "sourceKey": "leo-meteorite-9c320b81",
+    "region": "卡拉加山",
+    "location": "从地图上「San Malo Bay」的地名字样中心向东约 140 米。标点在海平面以下约 36 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-9c320b81"
+   },
+   {
+    "name": "陨石 185｜Bobcat Bight",
+    "sourceKey": "leo-meteorite-9d6a58cf",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Bobcat Bight」的地名字样中心向东约 650 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-9d6a58cf"
+   },
+   {
+    "name": "陨石 186｜Bobcat Key",
+    "sourceKey": "leo-meteorite-9e1fdeef",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Bobcat Key」的地名字样中心向南约 1200 米。标点在海平面以下约 87 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-9e1fdeef"
+   },
+   {
+    "name": "陨石 187｜Emerald Springs",
+    "sourceKey": "leo-meteorite-9e6fa0e4",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Emerald Springs」的地名字样中心向西北约 400 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-9e6fa0e4"
+   },
+   {
+    "name": "陨石 188｜Mount Kalaga National Park",
+    "sourceKey": "leo-meteorite-9ee2275d",
+    "region": "卡拉加山",
+    "location": "从地图上「Mount Kalaga National Park」的地名字样中心向东南约 650 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-9ee2275d"
+   },
+   {
+    "name": "陨石 189｜Key Lento",
+    "sourceKey": "leo-meteorite-9f152003",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Key Lento」的地名字样中心向西约 450 米。标点在海平面以下约 7 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-9f152003"
+   },
+   {
+    "name": "陨石 190｜Dalton Island",
+    "sourceKey": "leo-meteorite-a19a6dd3",
+    "region": "罪城",
+    "location": "从地图上「Dalton Island」的地名字样中心向东南约 650 米。标点在海平面以下约 25 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-a19a6dd3"
+   },
+   {
+    "name": "陨石 191｜Bobcat Bight",
+    "sourceKey": "leo-meteorite-a1a46a84",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Bobcat Bight」的地名字样中心向西北约 700 米。标点在海平面以下约 22 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-a1a46a84"
+   },
+   {
+    "name": "陨石 192｜Mount Kalaga National Park",
+    "sourceKey": "leo-meteorite-a2b86003",
+    "region": "卡拉加山",
+    "location": "从地图上「Mount Kalaga National Park」的地名字样中心向东约 1100 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-a2b86003"
+   },
+   {
+    "name": "陨石 193｜Shoeless Keys",
+    "sourceKey": "leo-meteorite-a31e6f88",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Shoeless Keys」的地名字样中心向东南约 1500 米。标点在海平面以下约 38 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-a31e6f88"
+   },
+   {
+    "name": "陨石 194｜Goose Key",
+    "sourceKey": "leo-meteorite-a429ed43",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Goose Key」的地名字样中心向北约 1250 米。标点在海平面以下约 37 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-a429ed43"
+   },
+   {
+    "name": "陨石 195｜Tallaloko Lakeside Resort",
+    "sourceKey": "leo-meteorite-a4e46583",
+    "region": "卡拉加山",
+    "location": "从地图上「Tallaloko Lakeside Resort」的地名字样中心向西南约 850 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-a4e46583"
+   },
+   {
+    "name": "陨石 196｜Grayson",
+    "sourceKey": "leo-meteorite-a5a834ed",
+    "region": "卡拉加山",
+    "location": "从地图上「Grayson」的地名字样中心向北约 650 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-a5a834ed"
+   },
+   {
+    "name": "陨石 197｜Key Lento",
+    "sourceKey": "leo-meteorite-a680766c",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Key Lento」的地名字样中心向东约 1600 米。标点在海平面以下约 52 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-a680766c"
+   },
+   {
+    "name": "陨石 198｜Washington Island",
+    "sourceKey": "leo-meteorite-a701f41b",
+    "region": "罪城",
+    "location": "从地图上「Washington Island」的地名字样中心向东北约 850 米。标点在海平面以下约 18 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-a701f41b"
+   },
+   {
+    "name": "陨石 199｜Zephyr Islands",
+    "sourceKey": "leo-meteorite-a73caf72",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Zephyr Islands」的地名字样中心向东南约 250 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-a73caf72"
+   },
+   {
+    "name": "陨石 200｜Key Lento",
+    "sourceKey": "leo-meteorite-a7967aab",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Key Lento」的地名字样中心向东南约 1350 米。标点在海平面以下约 59 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-a7967aab"
+   },
+   {
+    "name": "陨石 201｜Sandbars",
+    "sourceKey": "leo-meteorite-a82c7454",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Sandbars」的地名字样中心向东约 300 米。标点在海平面以下约 39 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-a82c7454"
+   },
+   {
+    "name": "陨石 202｜Waning Sands",
+    "sourceKey": "leo-meteorite-a87f5412",
+    "region": "Waning Sands",
+    "location": "从地图上「Waning Sands」的地名字样中心向东约 300 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-a87f5412"
+   },
+   {
+    "name": "陨石 203｜Ocean Beach",
+    "sourceKey": "leo-meteorite-a919f146",
+    "region": "罪城",
+    "location": "从地图上「Ocean Beach」的地名字样中心向东南约 700 米。标点在海平面以下约 42 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-a919f146"
+   },
+   {
+    "name": "陨石 204｜Borrachero Sound",
+    "sourceKey": "leo-meteorite-aae47e24",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Borrachero Sound」的地名字样中心向西北约 750 米。标点在海平面以下约 57 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-aae47e24"
+   },
+   {
+    "name": "陨石 205｜Crude Islands",
+    "sourceKey": "leo-meteorite-ab0df65a",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Crude Islands」的地名字样中心向西约 500 米。标点在海平面以下约 19 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-ab0df65a"
+   },
+   {
+    "name": "陨石 206｜Southwind",
+    "sourceKey": "leo-meteorite-ab337461",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Southwind」的地名字样中心向东北约 230 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-ab337461"
+   },
+   {
+    "name": "陨石 207｜Henry J Edwards Airport",
+    "sourceKey": "leo-meteorite-abc97a42",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Henry J Edwards Airport」的地名字样中心向西南约 1250 米。标点在海平面以下约 43 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-abc97a42"
+   },
+   {
+    "name": "陨石 208｜Okchiloha Bay",
+    "sourceKey": "leo-meteorite-aead8122",
+    "region": "卡拉加山",
+    "location": "从地图上「Okchiloha Bay」的地名字样中心向南约 300 米。标点在海平面以下约 16 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-aead8122"
+   },
+   {
+    "name": "陨石 209｜Leonida Bay",
+    "sourceKey": "leo-meteorite-aef7bd88",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Leonida Bay」的地名字样中心向西北约 1950 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-aef7bd88"
+   },
+   {
+    "name": "陨石 210｜Key Lento 一带 · 营地旁的树",
+    "location": "到营地边缘找图钉所指的树，碎片在树旁。",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-af207c43",
+    "images": [
+     {
+      "url": "/gtavi-cn/assets/atlas-extras/meteorite-005.webp",
+      "alt": "Key Lento 一带 · 营地旁的树的玩家实机截图。",
+      "credit": "GTABase 玩家地图",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=meteorite#meteorite-005"
+     }
+    ],
+    "sourceKey": "leo-meteorite-af207c43",
+    "region": "莱奥尼达群岛",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite"
+   },
+   {
+    "name": "陨石 211｜Mount Kalaga National Park",
+    "sourceKey": "leo-meteorite-b1bbd312",
+    "region": "卡拉加山",
+    "location": "从地图上「Mount Kalaga National Park」的地名字样中心向西南约 700 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-b1bbd312"
+   },
+   {
+    "name": "陨石 212｜Sandbars",
+    "sourceKey": "leo-meteorite-b1fdc4f4",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Sandbars」的地名字样中心向东北约 650 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-b1fdc4f4"
+   },
+   {
+    "name": "陨石 213｜Zephyr Islands",
+    "sourceKey": "leo-meteorite-b46f05c0",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Zephyr Islands」的地名字样中心向东北约 550 米。标点在海平面以下约 39 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-b46f05c0"
+   },
+   {
+    "name": "陨石 214｜Frampton Islands",
+    "sourceKey": "leo-meteorite-b64a8993",
+    "region": "卡拉加山",
+    "location": "从地图上「Frampton Islands」的地名字样中心向西约 600 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-b64a8993"
+   },
+   {
+    "name": "陨石 215｜Waning Sands",
+    "sourceKey": "leo-meteorite-b755f1bf",
+    "region": "Waning Sands",
+    "location": "从地图上「Waning Sands」的地名字样中心向东约 250 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-b755f1bf"
+   },
+   {
+    "name": "陨石 216｜Bobcat Bight",
+    "sourceKey": "leo-meteorite-b79a9640",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Bobcat Bight」的地名字样中心向西北约 800 米。标点在海平面以下约 16 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-b79a9640"
+   },
+   {
+    "name": "陨石 217｜Draper Bay",
+    "sourceKey": "leo-meteorite-b8548fd7",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Draper Bay」的地名字样中心向西约 900 米。标点在海平面以下约 30 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-b8548fd7"
+   },
+   {
+    "name": "陨石 218｜Leonida Bay",
+    "sourceKey": "leo-meteorite-bb1c9b28",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Leonida Bay」的地名字样中心向东南约 1100 米。标点在海平面以下约 37 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-bb1c9b28"
+   },
+   {
+    "name": "陨石 219｜Bobcat Bight",
+    "sourceKey": "leo-meteorite-bb229d80",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Bobcat Bight」的地名字样中心向西南约 1000 米。标点在海平面以下约 28 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-bb229d80"
+   },
+   {
+    "name": "陨石 220｜Riquezas Keys",
+    "sourceKey": "leo-meteorite-bb37d528",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Riquezas Keys」的地名字样中心向西南约 1050 米。标点在海平面以下约 53 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-bb37d528"
+   },
+   {
+    "name": "陨石 221｜Sandbars",
+    "sourceKey": "leo-meteorite-bbe05489",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Sandbars」的地名字样中心向西北约 850 米。标点在海平面以下约 22 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-bbe05489"
+   },
+   {
+    "name": "陨石 222｜Crude Islands",
+    "sourceKey": "leo-meteorite-bd551ae8",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Crude Islands」的地名字样中心向西约 550 米。标点在海平面以下约 22 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-bd551ae8"
+   },
+   {
+    "name": "陨石 223｜Permit Keys",
+    "sourceKey": "leo-meteorite-bd6218c6",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Permit Keys」的地名字样中心向南约 200 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-bd6218c6"
+   },
+   {
+    "name": "陨石 224｜Emerald Springs",
+    "sourceKey": "leo-meteorite-bdcc5f9d",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Emerald Springs」的地名字样中心向西北约 400 米。标点在海平面以下约 6 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-bdcc5f9d"
+   },
+   {
+    "name": "陨石 225｜Crude Islands",
+    "sourceKey": "leo-meteorite-be4324e1",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Crude Islands」的地名字样中心向南约 750 米。标点在海平面以下约 63 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-be4324e1"
+   },
+   {
+    "name": "陨石 226｜San Malo Bay",
+    "sourceKey": "leo-meteorite-c07924b9",
+    "region": "卡拉加山",
+    "location": "从地图上「San Malo Bay」的地名字样中心向东北约 550 米。标点在海平面以下约 18 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-c07924b9"
+   },
+   {
+    "name": "陨石 227｜Sandbars",
+    "sourceKey": "leo-meteorite-c0879f09",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Sandbars」的地名字样中心向东北约 350 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-c0879f09"
+   },
+   {
+    "name": "陨石 228｜Mount Kalaga National Park",
+    "sourceKey": "leo-meteorite-c17463e1",
+    "region": "卡拉加山",
+    "location": "从地图上「Mount Kalaga National Park」的地名字样中心向西北约 950 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-c17463e1"
+   },
+   {
+    "name": "陨石 229｜Draper Bay",
+    "sourceKey": "leo-meteorite-c49d2868",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Draper Bay」的地名字样中心向西南约 1000 米。标点在海平面以下约 54 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-c49d2868"
+   },
+   {
+    "name": "陨石 230｜Draper Bay",
+    "sourceKey": "leo-meteorite-c7042d1a",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Draper Bay」的地名字样中心向西约 950 米。标点在海平面以下约 73 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-c7042d1a"
+   },
+   {
+    "name": "陨石 231｜Mount Kalaga National Park",
+    "sourceKey": "leo-meteorite-c771fe7e",
+    "region": "卡拉加山",
+    "location": "从地图上「Mount Kalaga National Park」的地名字样中心向西南约 1200 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-c771fe7e"
+   },
+   {
+    "name": "陨石 232｜Emerald Springs",
+    "sourceKey": "leo-meteorite-c837c953",
+    "region": "安布罗西亚",
+    "location": "从地图上「Emerald Springs」的地名字样中心向北约 220 米。标点在海平面以下约 17 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-c837c953"
+   },
+   {
+    "name": "陨石 233｜Grayson",
+    "sourceKey": "leo-meteorite-c8d17b3b",
+    "region": "卡拉加山",
+    "location": "从地图上「Grayson」的地名字样中心向东约 700 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-c8d17b3b"
+   },
+   {
+    "name": "陨石 234｜Southwind",
+    "sourceKey": "leo-meteorite-c95bb7a6",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Southwind」的地名字样中心向南约 700 米。标点在海平面以下约 71 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-c95bb7a6"
+   },
+   {
+    "name": "陨石 235｜Draper Bay",
+    "sourceKey": "leo-meteorite-ca713791",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Draper Bay」的地名字样中心向西南约 600 米。标点在海平面以下约 43 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-ca713791"
+   },
+   {
+    "name": "陨石 236｜Bobcat Key",
+    "sourceKey": "leo-meteorite-cb813e3d",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Bobcat Key」的地名字样中心向西南约 950 米。标点在海平面以下约 31 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-cb813e3d"
+   },
+   {
+    "name": "陨石 237｜Permit Keys",
+    "sourceKey": "leo-meteorite-cb833508",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Permit Keys」的地名字样中心向北约 230 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-cb833508"
+   },
+   {
+    "name": "陨石 238｜Emerald Springs",
+    "sourceKey": "leo-meteorite-ccc0fd8a",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Emerald Springs」的地名字样中心向北约 250 米。标点在海平面以下约 3 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-ccc0fd8a"
+   },
+   {
+    "name": "陨石 239｜San Malo Bay",
+    "sourceKey": "leo-meteorite-cde4eee6",
+    "region": "卡拉加山",
+    "location": "从地图上「San Malo Bay」的地名字样中心向东约 190 米。标点在海平面以下约 35 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-cde4eee6"
+   },
+   {
+    "name": "陨石 240｜Goose Key",
+    "sourceKey": "leo-meteorite-cdef40cd",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Goose Key」的地名字样中心向北约 1350 米。标点在海平面以下约 41 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-cdef40cd"
+   },
+   {
+    "name": "陨石 241｜Bobcat Bight",
+    "sourceKey": "leo-meteorite-ce7c38b2",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Bobcat Bight」的地名字样中心向西约 650 米。标点在海平面以下约 43 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-ce7c38b2"
+   },
+   {
+    "name": "陨石 242｜Crude Islands",
+    "sourceKey": "leo-meteorite-ce9bbd75",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Crude Islands」的地名字样中心向西约 400 米。标点在海平面以下约 20 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-ce9bbd75"
+   },
+   {
+    "name": "陨石 243｜Bobcat Key",
+    "sourceKey": "leo-meteorite-ceb83b6a",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Bobcat Key」的地名字样中心向西南约 500 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-ceb83b6a"
+   },
+   {
+    "name": "陨石 244｜Key Lento",
+    "sourceKey": "leo-meteorite-cee94869",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Key Lento」的地名字样中心向东约 1800 米。标点在海平面以下约 36 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-cee94869"
+   },
+   {
+    "name": "陨石 245｜Capri Sound",
+    "sourceKey": "leo-meteorite-cf7ec758",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Capri Sound」的地名字样中心向北约 800 米。标点在海平面以下约 17 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-cf7ec758"
+   },
+   {
+    "name": "陨石 246｜Tallaloko Lakeside Resort",
+    "sourceKey": "leo-meteorite-d023baf5",
+    "region": "卡拉加山",
+    "location": "从地图上「Tallaloko Lakeside Resort」的地名字样中心向西南约 600 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-d023baf5"
+   },
+   {
+    "name": "陨石 247｜Tallaloko Lakeside Resort",
+    "sourceKey": "leo-meteorite-d0f3bc95",
+    "region": "卡拉加山",
+    "location": "从地图上「Tallaloko Lakeside Resort」的地名字样中心向西南约 700 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-d0f3bc95"
+   },
+   {
+    "name": "陨石 248｜Draper Bay",
+    "sourceKey": "leo-meteorite-d2c0c830",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Draper Bay」的地名字样中心向西南约 650 米。标点在海平面以下约 46 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-d2c0c830"
+   },
+   {
+    "name": "陨石 249｜Draper Bay",
+    "sourceKey": "leo-meteorite-d2df44ec",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Draper Bay」的地名字样中心向西约 1000 米。标点在海平面以下约 39 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-d2df44ec"
+   },
+   {
+    "name": "陨石 250｜Mount Kalaga National Park",
+    "sourceKey": "leo-meteorite-d37a8181",
+    "region": "卡拉加山",
+    "location": "从地图上「Mount Kalaga National Park」的地名字样中心向东约 200 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-d37a8181"
+   },
+   {
+    "name": "陨石 251｜Corsair Key",
+    "sourceKey": "leo-meteorite-d3de5256",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Corsair Key」的地名字样中心向东南约 850 米。标点在海平面以下约 54 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-d3de5256"
+   },
+   {
+    "name": "陨石 252｜Sandbars",
+    "sourceKey": "leo-meteorite-d5809bbb",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Sandbars」的地名字样中心向南约 450 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-d5809bbb"
+   },
+   {
+    "name": "陨石 253｜Bobcat Key",
+    "sourceKey": "leo-meteorite-d6a2547f",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Bobcat Key」的地名字样中心向西南约 1100 米。标点在海平面以下约 49 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-d6a2547f"
+   },
+   {
+    "name": "陨石 254｜Abismo Key",
+    "sourceKey": "leo-meteorite-d6e3c981",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Abismo Key」的地名字样中心向西南约 350 米。标点在海平面以下约 30 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-d6e3c981"
+   },
+   {
+    "name": "陨石 255｜Abismo Key",
+    "sourceKey": "leo-meteorite-d6e3c981-298",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Abismo Key」的地名字样中心向西南约 400 米。标点在海平面以下约 30 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-d6e3c981-298"
+   },
+   {
+    "name": "陨石 256｜Emerald Springs",
+    "sourceKey": "leo-meteorite-d6f5e6cf",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Emerald Springs」的地名字样中心向北约 350 米。标点在海平面以下约 11 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-d6f5e6cf"
+   },
+   {
+    "name": "陨石 257｜Gloriana Key",
+    "sourceKey": "leo-meteorite-d7dd0966",
+    "region": "罪城",
+    "location": "从地图上「Gloriana Key」的地名字样中心向东南约 850 米。标点在海平面以下约 33 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-d7dd0966"
+   },
+   {
+    "name": "陨石 258｜Grayson",
+    "sourceKey": "leo-meteorite-d8442026",
+    "region": "卡拉加山",
+    "location": "从地图上「Grayson」的地名字样中心向东约 190 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-d8442026"
+   },
+   {
+    "name": "陨石 259｜Maroon Key",
+    "sourceKey": "leo-meteorite-d9610f8e",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Maroon Key」的地名字样中心向北约 750 米。标点在海平面以下约 60 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-d9610f8e"
+   },
+   {
+    "name": "陨石 260｜Wetman Bay",
+    "sourceKey": "leo-meteorite-d9cdd19d",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Wetman Bay」的地名字样中心向西南约 250 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-d9cdd19d"
+   },
+   {
+    "name": "陨石 261｜Waning Sands",
+    "sourceKey": "leo-meteorite-dac0b894",
+    "region": "Waning Sands",
+    "location": "从地图上「Waning Sands」的地名字样中心向东约 300 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-dac0b894"
+   },
+   {
+    "name": "陨石 262｜Capri Sound",
+    "sourceKey": "leo-meteorite-ddc063db",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Capri Sound」的地名字样中心向北约 850 米。标点在海平面以下约 23 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-ddc063db"
+   },
+   {
+    "name": "陨石 263｜Tallaloko Lakeside Resort",
+    "sourceKey": "leo-meteorite-ddd1d651",
+    "region": "卡拉加山",
+    "location": "从地图上「Tallaloko Lakeside Resort」的地名字样中心向西南约 500 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-ddd1d651"
+   },
+   {
+    "name": "陨石 264｜Southwind",
+    "sourceKey": "leo-meteorite-dde7e0be",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Southwind」的地名字样中心向东南约 800 米。标点在海平面以下约 46 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-dde7e0be"
+   },
+   {
+    "name": "陨石 265｜Grayson",
+    "sourceKey": "leo-meteorite-ddeedfa4",
+    "region": "卡拉加山",
+    "location": "从地图上「Grayson」的地名字样中心向北约 600 米。标点在海平面以下约 16 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-ddeedfa4"
+   },
+   {
+    "name": "陨石 266｜Washington Island",
+    "sourceKey": "leo-meteorite-de1ce250",
+    "region": "罪城",
+    "location": "从地图上「Washington Island」的地名字样中心向东北约 800 米。标点在海平面以下约 16 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-de1ce250"
+   },
+   {
+    "name": "陨石 267｜Moreau",
+    "sourceKey": "leo-meteorite-df2c9f59",
+    "region": "卡拉加山",
+    "location": "从地图上「Moreau」的地名字样中心向东南约 800 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-df2c9f59"
+   },
+   {
+    "name": "陨石 268｜Sandbars",
+    "sourceKey": "leo-meteorite-e0691da2",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Sandbars」的地名字样中心向西北约 800 米。标点在海平面以下约 20 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-e0691da2"
+   },
+   {
+    "name": "陨石 269｜Crude Islands",
+    "sourceKey": "leo-meteorite-e144e1b7",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Crude Islands」的地名字样中心向西北约 400 米。标点在海平面以下约 24 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-e144e1b7"
+   },
+   {
+    "name": "陨石 270｜Waning Sands",
+    "sourceKey": "leo-meteorite-e188c624",
+    "region": "Waning Sands",
+    "location": "从地图上「Waning Sands」的地名字样中心向东约 350 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-e188c624"
+   },
+   {
+    "name": "陨石 271｜Frampton Islands",
+    "sourceKey": "leo-meteorite-e322538e",
+    "region": "卡拉加山",
+    "location": "从地图上「Frampton Islands」的地名字样中心向东约 400 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-e322538e"
+   },
+   {
+    "name": "陨石 272｜Watson Bay · Goose Key 骸骨",
+    "location": "对照地图找到 Goose Key 的骸骨，在遗骸紧邻的位置寻找。",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-e367266e",
+    "sourceKey": "leo-meteorite-e367266e",
+    "region": "莱奥尼达群岛",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite"
+   },
+   {
+    "name": "陨石 273｜Sandbars",
+    "sourceKey": "leo-meteorite-e3aa6a03",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Sandbars」的地名字样中心向东南约 220 米。标点在海平面以下约 37 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-e3aa6a03"
+   },
+   {
+    "name": "陨石 274｜Sandbars",
+    "sourceKey": "leo-meteorite-e45f3978",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Sandbars」的地名字样中心向北约 1150 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-e45f3978"
+   },
+   {
+    "name": "陨石 275｜Bobcat Bight",
+    "sourceKey": "leo-meteorite-e4d3f0e2",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Bobcat Bight」的地名字样中心向西南约 900 米。标点在海平面以下约 29 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-e4d3f0e2"
+   },
+   {
+    "name": "陨石 276｜Frampton Islands",
+    "sourceKey": "leo-meteorite-e6426966",
+    "region": "卡拉加山",
+    "location": "从地图上「Frampton Islands」的地名字样中心向西约 650 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-e6426966"
+   },
+   {
+    "name": "陨石 277｜MacAlister Gold Mine",
+    "sourceKey": "leo-meteorite-e8603a60",
+    "region": "卡拉加山",
+    "location": "从地图上「MacAlister Gold Mine」的地名字样中心向西北约 500 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-e8603a60"
+   },
+   {
+    "name": "陨石 278｜Moreau",
+    "sourceKey": "leo-meteorite-e8cbac23",
+    "region": "卡拉加山",
+    "location": "从地图上「Moreau」的地名字样中心向南约 550 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-e8cbac23"
+   },
+   {
+    "name": "陨石 279｜Featherstone Islands",
+    "sourceKey": "leo-meteorite-e9333672",
+    "region": "卡拉加山",
+    "location": "从地图上「Featherstone Islands」的地名字样中心向东南约 750 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-e9333672"
+   },
+   {
+    "name": "陨石 280｜Draper Bay",
+    "sourceKey": "leo-meteorite-ea27adfb",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Draper Bay」的地名字样中心向西约 1100 米。标点在海平面以下约 36 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-ea27adfb"
+   },
+   {
+    "name": "陨石 281｜Featherstone Islands",
+    "sourceKey": "leo-meteorite-ea30608a",
+    "region": "卡拉加山",
+    "location": "从地图上「Featherstone Islands」的地名字样中心向南约 130 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-ea30608a"
+   },
+   {
+    "name": "陨石 282｜Dalton Island",
+    "sourceKey": "leo-meteorite-ea9f7fd8",
+    "region": "罪城",
+    "location": "从地图上「Dalton Island」的地名字样中心向东南约 700 米。标点在海平面以下约 32 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-ea9f7fd8"
+   },
+   {
+    "name": "陨石 283｜Mount Kalaga National Park",
+    "sourceKey": "leo-meteorite-ec123924",
+    "region": "卡拉加山",
+    "location": "从地图上「Mount Kalaga National Park」的地名字样中心向西约 600 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-ec123924"
+   },
+   {
+    "name": "陨石 284｜Bobcat Bight",
+    "sourceKey": "leo-meteorite-ed49f64d",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Bobcat Bight」的地名字样中心向西约 550 米。标点在海平面以下约 46 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-ed49f64d"
+   },
+   {
+    "name": "陨石 285｜Sandbars",
+    "sourceKey": "leo-meteorite-ee56b97d",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Sandbars」的地名字样中心向西北约 800 米。标点在海平面以下约 16 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-ee56b97d"
+   },
+   {
+    "name": "陨石 286｜Mount Kalaga National Park",
+    "sourceKey": "leo-meteorite-ee637758",
+    "region": "卡拉加山",
+    "location": "从地图上「Mount Kalaga National Park」的地名字样中心向东南约 900 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-ee637758"
+   },
+   {
+    "name": "陨石 287｜Grayson",
+    "sourceKey": "leo-meteorite-eefa4d92",
+    "region": "卡拉加山",
+    "location": "从地图上「Grayson」的地名字样中心向南约 450 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-eefa4d92"
+   },
+   {
+    "name": "陨石 288｜Mount Kalaga National Park",
+    "sourceKey": "leo-meteorite-ef133ce6",
+    "region": "卡拉加山",
+    "location": "从地图上「Mount Kalaga National Park」的地名字样中心向东约 750 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-ef133ce6"
+   },
+   {
+    "name": "陨石 289｜Emerald Springs",
+    "sourceKey": "leo-meteorite-f03f9962",
+    "region": "安布罗西亚",
+    "location": "从地图上「Emerald Springs」的地名字样中心向东北约 240 米。标点在海平面以下约 14 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-f03f9962"
+   },
+   {
+    "name": "陨石 290｜Emerald Springs",
+    "sourceKey": "leo-meteorite-f042c491",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Emerald Springs」的地名字样中心向西北约 400 米。标点在海平面以下约 15 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-f042c491"
+   },
+   {
+    "name": "陨石 291｜Mount Kalaga National Park",
+    "sourceKey": "leo-meteorite-f180fdaf",
+    "region": "卡拉加山",
+    "location": "从地图上「Mount Kalaga National Park」的地名字样中心向东约 900 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-f180fdaf"
+   },
+   {
+    "name": "陨石 292｜Hyde Island",
+    "sourceKey": "leo-meteorite-f225c3eb",
+    "region": "卡拉加山",
+    "location": "从地图上「Hyde Island」的地名字样中心向西北约 500 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-f225c3eb"
+   },
+   {
+    "name": "陨石 293｜Key Lento",
+    "sourceKey": "leo-meteorite-f2fa0f5e",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Key Lento」的地名字样中心向东约 1250 米。标点在海平面以下约 59 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-f2fa0f5e"
+   },
+   {
+    "name": "陨石 294｜Frampton Islands",
+    "sourceKey": "leo-meteorite-f5cc78e2",
+    "region": "卡拉加山",
+    "location": "从地图上「Frampton Islands」的地名字样中心向东南约 500 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-f5cc78e2"
+   },
+   {
+    "name": "陨石 295｜Bobcat Key",
+    "sourceKey": "leo-meteorite-f74f96c1",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Bobcat Key」的地名字样中心向西南约 950 米。标点在海平面以下约 46 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-f74f96c1"
+   },
+   {
+    "name": "陨石 296｜Grayson",
+    "sourceKey": "leo-meteorite-f7bcd919",
+    "region": "卡拉加山",
+    "location": "从地图上「Grayson」的地名字样中心向东北约 850 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-f7bcd919"
+   },
+   {
+    "name": "陨石 297｜Riquezas Keys",
+    "sourceKey": "leo-meteorite-f95a1e31",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Riquezas Keys」的地名字样中心向北约 1500 米。标点在海平面以下约 39 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-f95a1e31"
+   },
+   {
+    "name": "陨石 298｜Vice Beach",
+    "sourceKey": "leo-meteorite-f9cb19ac",
+    "region": "罪城",
+    "location": "从地图上「Vice Beach」的地名字样中心向东约 800 米。标点在海平面以下约 13 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-f9cb19ac"
+   },
+   {
+    "name": "陨石 299｜Draper Bay",
+    "sourceKey": "leo-meteorite-fa684e7c",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Draper Bay」的地名字样中心向西约 1050 米。标点在海平面以下约 63 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-fa684e7c"
+   },
+   {
+    "name": "陨石 300｜Borrachero Sound",
+    "sourceKey": "leo-meteorite-faa84864",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Borrachero Sound」的地名字样中心向西北约 900 米。标点在海平面以下约 26 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-faa84864"
+   },
+   {
+    "name": "陨石 301｜Mount Kalaga National Park",
+    "sourceKey": "leo-meteorite-fad156a2",
+    "region": "卡拉加山",
+    "location": "从地图上「Mount Kalaga National Park」的地名字样中心向西南约 850 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-fad156a2"
+   },
+   {
+    "name": "陨石 302｜Okchiloha Bay",
+    "sourceKey": "leo-meteorite-fb721aaa",
+    "region": "卡拉加山",
+    "location": "从地图上「Okchiloha Bay」的地名字样中心向东北约 350 米。标点在海平面以下约 54 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-fb721aaa"
+   },
+   {
+    "name": "陨石 303｜Maroon Key",
+    "sourceKey": "leo-meteorite-fba8541c",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Maroon Key」的地名字样中心向北约 950 米。标点在海平面以下约 55 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-fba8541c"
+   },
+   {
+    "name": "陨石 304｜Little Hardin Island",
+    "sourceKey": "leo-meteorite-fc10151d",
+    "region": "卡拉加山",
+    "location": "从地图上「Little Hardin Island」的地名字样中心向北约 350 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-fc10151d"
+   },
+   {
+    "name": "陨石 305｜Corsair Key",
+    "sourceKey": "leo-meteorite-fcc02539",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Corsair Key」的地名字样中心向东南约 1100 米。标点在海平面以下约 28 米，查看水下岩面或洞穴入口。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-fcc02539"
+   },
+   {
+    "name": "陨石 306｜Mount Kalaga National Park",
+    "sourceKey": "leo-meteorite-fcfed8bd",
+    "region": "卡拉加山",
+    "location": "从地图上「Mount Kalaga National Park」的地名字样中心向东北约 700 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-fcfed8bd"
+   },
+   {
+    "name": "陨石 307｜Tortoise Lake",
+    "sourceKey": "leo-meteorite-feb1df3f",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Tortoise Lake」的地名字样中心向北约 350 米。靠近标点后查看地面和岩缝，晚上可借碎片的亮光辨认。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-meteorite",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-meteorite&m=leo-meteorite-feb1df3f"
+   }
+  ]
+ },
+ {
+  "id": "gold-doubloons",
+  "title": "金杜布隆",
+  "total": 99,
+  "unit": "处",
+  "sourceName": "The GTA Map · 游戏数据地图",
+  "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+  "description": "The GTA Map 标出了 99 个游戏数据中的金币位置。完成 Kenton 的寻宝教学后携带金属探测器下潜；打开项目可查看海面上的对应位置。",
+  "items": [
+   {
+    "name": "金杜布隆 001｜Millport Basin",
+    "sourceKey": "leo-doubloon-golddoubloonlocation001",
+    "region": "卡拉加山",
+    "location": "从地图上「Millport Basin」的地名字样中心向西北约 300 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation001"
+   },
+   {
+    "name": "金杜布隆 002｜Millport Basin",
+    "sourceKey": "leo-doubloon-golddoubloonlocation002",
+    "region": "卡拉加山",
+    "location": "从地图上「Millport Basin」的地名字样中心向西北约 300 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation002"
+   },
+   {
+    "name": "金杜布隆 003｜Millport Basin",
+    "sourceKey": "leo-doubloon-golddoubloonlocation003",
+    "region": "卡拉加山",
+    "location": "从地图上「Millport Basin」的地名字样中心向西北约 300 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation003"
+   },
+   {
+    "name": "金杜布隆 004｜Millport Basin",
+    "sourceKey": "leo-doubloon-golddoubloonlocation004",
+    "region": "卡拉加山",
+    "location": "从地图上「Millport Basin」的地名字样中心向西北约 300 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation004"
+   },
+   {
+    "name": "金杜布隆 005｜Millport Basin",
+    "sourceKey": "leo-doubloon-golddoubloonlocation005",
+    "region": "卡拉加山",
+    "location": "从地图上「Millport Basin」的地名字样中心向西北约 350 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation005"
+   },
+   {
+    "name": "金杜布隆 006｜Waning Sands",
+    "sourceKey": "leo-doubloon-golddoubloonlocation006",
+    "region": "罪城",
+    "location": "从地图上「Waning Sands」的地名字样中心向东北约 800 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation006"
+   },
+   {
+    "name": "金杜布隆 007｜Waning Sands",
+    "sourceKey": "leo-doubloon-golddoubloonlocation007",
+    "region": "罪城",
+    "location": "从地图上「Waning Sands」的地名字样中心向东北约 800 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation007"
+   },
+   {
+    "name": "金杜布隆 008｜Vinewood Beach",
+    "sourceKey": "leo-doubloon-golddoubloonlocation008",
+    "region": "罪城",
+    "location": "从地图上「Vinewood Beach」的地名字样中心向北约 450 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation008"
+   },
+   {
+    "name": "金杜布隆 009｜Vinewood Beach",
+    "sourceKey": "leo-doubloon-golddoubloonlocation009",
+    "region": "罪城",
+    "location": "从地图上「Vinewood Beach」的地名字样中心向北约 400 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation009"
+   },
+   {
+    "name": "金杜布隆 010｜Vinewood Beach",
+    "sourceKey": "leo-doubloon-golddoubloonlocation010",
+    "region": "罪城",
+    "location": "从地图上「Vinewood Beach」的地名字样中心向北约 450 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation010"
+   },
+   {
+    "name": "金杜布隆 011｜Vinewood Beach",
+    "sourceKey": "leo-doubloon-golddoubloonlocation011",
+    "region": "罪城",
+    "location": "从地图上「Vinewood Beach」的地名字样中心向东南约 500 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation011"
+   },
+   {
+    "name": "金杜布隆 012｜Vinewood Beach",
+    "sourceKey": "leo-doubloon-golddoubloonlocation012",
+    "region": "罪城",
+    "location": "从地图上「Vinewood Beach」的地名字样中心向东南约 550 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation012"
+   },
+   {
+    "name": "金杜布隆 013｜Washington Beach",
+    "sourceKey": "leo-doubloon-golddoubloonlocation013",
+    "region": "罪城",
+    "location": "从地图上「Washington Beach」的地名字样中心向东约 450 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation013"
+   },
+   {
+    "name": "金杜布隆 014｜Washington Beach",
+    "sourceKey": "leo-doubloon-golddoubloonlocation014",
+    "region": "罪城",
+    "location": "从地图上「Washington Beach」的地名字样中心向东约 450 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation014"
+   },
+   {
+    "name": "金杜布隆 015｜Washington Beach",
+    "sourceKey": "leo-doubloon-golddoubloonlocation015",
+    "region": "罪城",
+    "location": "从地图上「Washington Beach」的地名字样中心向东约 350 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation015"
+   },
+   {
+    "name": "金杜布隆 016｜Washington Beach",
+    "sourceKey": "leo-doubloon-golddoubloonlocation016",
+    "region": "罪城",
+    "location": "从地图上「Washington Beach」的地名字样中心向东南约 450 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation016"
+   },
+   {
+    "name": "金杜布隆 017｜Dalton Island",
+    "sourceKey": "leo-doubloon-golddoubloonlocation017",
+    "region": "罪城",
+    "location": "从地图上「Dalton Island」的地名字样中心向东北约 550 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation017"
+   },
+   {
+    "name": "金杜布隆 018｜Dalton Island",
+    "sourceKey": "leo-doubloon-golddoubloonlocation018",
+    "region": "罪城",
+    "location": "从地图上「Dalton Island」的地名字样中心向东北约 750 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation018"
+   },
+   {
+    "name": "金杜布隆 019｜Gloriana Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation019",
+    "region": "罪城",
+    "location": "从地图上「Gloriana Key」的地名字样中心向东约 450 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation019"
+   },
+   {
+    "name": "金杜布隆 020｜Gloriana Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation020",
+    "region": "罪城",
+    "location": "从地图上「Gloriana Key」的地名字样中心向东南约 300 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation020"
+   },
+   {
+    "name": "金杜布隆 021｜Gloriana Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation021",
+    "region": "罪城",
+    "location": "从地图上「Gloriana Key」的地名字样中心向东南约 350 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation021"
+   },
+   {
+    "name": "金杜布隆 022｜Gloriana Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation022",
+    "region": "罪城",
+    "location": "从地图上「Gloriana Key」的地名字样中心向东南约 300 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation022"
+   },
+   {
+    "name": "金杜布隆 023｜Gloriana Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation023",
+    "region": "罪城",
+    "location": "从地图上「Gloriana Key」的地名字样中心向南约 400 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation023"
+   },
+   {
+    "name": "金杜布隆 024｜Gloriana Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation024",
+    "region": "罪城",
+    "location": "从地图上「Gloriana Key」的地名字样中心向南约 450 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation024"
+   },
+   {
+    "name": "金杜布隆 025｜Gloriana Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation025",
+    "region": "罪城",
+    "location": "从地图上「Gloriana Key」的地名字样中心向南约 550 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation025"
+   },
+   {
+    "name": "金杜布隆 026｜Catalan Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation026",
+    "region": "罪城",
+    "location": "从地图上「Catalan Key」的地名字样中心向东南约 350 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation026"
+   },
+   {
+    "name": "金杜布隆 027｜Catalan Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation027",
+    "region": "罪城",
+    "location": "从地图上「Catalan Key」的地名字样中心向东南约 350 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation027"
+   },
+   {
+    "name": "金杜布隆 028｜Catalan Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation028",
+    "region": "罪城",
+    "location": "从地图上「Catalan Key」的地名字样中心向东南约 400 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation028"
+   },
+   {
+    "name": "金杜布隆 029｜Catalan Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation029",
+    "region": "罪城",
+    "location": "从地图上「Catalan Key」的地名字样中心向东南约 450 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation029"
+   },
+   {
+    "name": "金杜布隆 030｜Catalan Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation030",
+    "region": "罪城",
+    "location": "从地图上「Catalan Key」的地名字样中心向东南约 400 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation030"
+   },
+   {
+    "name": "金杜布隆 031｜Corsair Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation031",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Corsair Key」的地名字样中心向东约 450 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation031"
+   },
+   {
+    "name": "金杜布隆 032｜Corsair Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation032",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Corsair Key」的地名字样中心向东约 500 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation032"
+   },
+   {
+    "name": "金杜布隆 033｜Corsair Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation033",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Corsair Key」的地名字样中心向东约 500 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation033"
+   },
+   {
+    "name": "金杜布隆 034｜Corsair Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation034",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Corsair Key」的地名字样中心向东约 450 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation034"
+   },
+   {
+    "name": "金杜布隆 035｜Corsair Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation035",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Corsair Key」的地名字样中心向东南约 500 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation035"
+   },
+   {
+    "name": "金杜布隆 036｜Corsair Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation036",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Corsair Key」的地名字样中心向东南约 500 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation036"
+   },
+   {
+    "name": "金杜布隆 037｜Corsair Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation037",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Corsair Key」的地名字样中心向东南约 550 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation037"
+   },
+   {
+    "name": "金杜布隆 038｜Corsair Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation038",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Corsair Key」的地名字样中心向南约 650 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation038"
+   },
+   {
+    "name": "金杜布隆 039｜Corsair Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation039",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Corsair Key」的地名字样中心向南约 700 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation039"
+   },
+   {
+    "name": "金杜布隆 040｜Corsair Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation040",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Corsair Key」的地名字样中心向南约 750 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation040"
+   },
+   {
+    "name": "金杜布隆 041｜Shoeless Keys",
+    "sourceKey": "leo-doubloon-golddoubloonlocation041",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Shoeless Keys」的地名字样中心向东南约 900 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation041"
+   },
+   {
+    "name": "金杜布隆 042｜Shoeless Keys",
+    "sourceKey": "leo-doubloon-golddoubloonlocation042",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Shoeless Keys」的地名字样中心向东南约 900 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation042"
+   },
+   {
+    "name": "金杜布隆 043｜Shoeless Keys",
+    "sourceKey": "leo-doubloon-golddoubloonlocation043",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Shoeless Keys」的地名字样中心向东南约 1050 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation043"
+   },
+   {
+    "name": "金杜布隆 044｜Shoeless Keys",
+    "sourceKey": "leo-doubloon-golddoubloonlocation044",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Shoeless Keys」的地名字样中心向东南约 1300 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation044"
+   },
+   {
+    "name": "金杜布隆 045｜Shoeless Keys",
+    "sourceKey": "leo-doubloon-golddoubloonlocation045",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Shoeless Keys」的地名字样中心向东南约 1250 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation045"
+   },
+   {
+    "name": "金杜布隆 046｜Key Lento",
+    "sourceKey": "leo-doubloon-golddoubloonlocation046",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Key Lento」的地名字样中心向东约 1200 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation046"
+   },
+   {
+    "name": "金杜布隆 047｜Key Lento",
+    "sourceKey": "leo-doubloon-golddoubloonlocation047",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Key Lento」的地名字样中心向东约 1200 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation047"
+   },
+   {
+    "name": "金杜布隆 048｜Key Lento",
+    "sourceKey": "leo-doubloon-golddoubloonlocation048",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Key Lento」的地名字样中心向东约 1200 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation048"
+   },
+   {
+    "name": "金杜布隆 049｜Key Lento",
+    "sourceKey": "leo-doubloon-golddoubloonlocation049",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Key Lento」的地名字样中心向东约 1250 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation049"
+   },
+   {
+    "name": "金杜布隆 050｜Key Lento",
+    "sourceKey": "leo-doubloon-golddoubloonlocation050",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Key Lento」的地名字样中心向东约 1200 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation050"
+   },
+   {
+    "name": "金杜布隆 051｜Key Lento",
+    "sourceKey": "leo-doubloon-golddoubloonlocation051",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Key Lento」的地名字样中心向南约 750 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation051"
+   },
+   {
+    "name": "金杜布隆 052｜Key Lento",
+    "sourceKey": "leo-doubloon-golddoubloonlocation052",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Key Lento」的地名字样中心向南约 800 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation052"
+   },
+   {
+    "name": "金杜布隆 053｜Key Lento",
+    "sourceKey": "leo-doubloon-golddoubloonlocation053",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Key Lento」的地名字样中心向南约 800 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation053"
+   },
+   {
+    "name": "金杜布隆 054｜Key Lento",
+    "sourceKey": "leo-doubloon-golddoubloonlocation054",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Key Lento」的地名字样中心向南约 850 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation054"
+   },
+   {
+    "name": "金杜布隆 055｜Key Lento",
+    "sourceKey": "leo-doubloon-golddoubloonlocation055",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Key Lento」的地名字样中心向南约 800 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation055"
+   },
+   {
+    "name": "金杜布隆 056｜Abismo Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation056",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Abismo Key」的地名字样中心向东南约 950 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation056"
+   },
+   {
+    "name": "金杜布隆 057｜Abismo Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation057",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Abismo Key」的地名字样中心向东约 1050 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation057"
+   },
+   {
+    "name": "金杜布隆 058｜Abismo Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation058",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Abismo Key」的地名字样中心向东南约 950 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation058"
+   },
+   {
+    "name": "金杜布隆 059｜Abismo Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation059",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Abismo Key」的地名字样中心向东南约 950 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation059"
+   },
+   {
+    "name": "金杜布隆 060｜Abismo Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation060",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Abismo Key」的地名字样中心向东南约 950 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation060"
+   },
+   {
+    "name": "金杜布隆 061｜Abismo Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation061",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Abismo Key」的地名字样中心向东南约 900 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation061"
+   },
+   {
+    "name": "金杜布隆 062｜Abismo Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation062",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Abismo Key」的地名字样中心向东南约 750 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation062"
+   },
+   {
+    "name": "金杜布隆 063｜Maroon Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation063",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Maroon Key」的地名字样中心向东约 900 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation063"
+   },
+   {
+    "name": "金杜布隆 064｜Abismo Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation064",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Abismo Key」的地名字样中心向东北约 750 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation064"
+   },
+   {
+    "name": "金杜布隆 065｜Maroon Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation065",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Maroon Key」的地名字样中心向东南约 600 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation065"
+   },
+   {
+    "name": "金杜布隆 066｜Maroon Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation066",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Maroon Key」的地名字样中心向东约 750 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation066"
+   },
+   {
+    "name": "金杜布隆 067｜Maroon Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation067",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Maroon Key」的地名字样中心向东北约 350 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation067"
+   },
+   {
+    "name": "金杜布隆 068｜Maroon Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation068",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Maroon Key」的地名字样中心向东北约 180 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation068"
+   },
+   {
+    "name": "金杜布隆 069｜Maroon Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation069",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Maroon Key」的地名字样中心向北约 450 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation069"
+   },
+   {
+    "name": "金杜布隆 070｜Maroon Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation070",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Maroon Key」的地名字样中心向东北约 600 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation070"
+   },
+   {
+    "name": "金杜布隆 071｜Maroon Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation071",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Maroon Key」的地名字样中心向东北约 650 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation071"
+   },
+   {
+    "name": "金杜布隆 072｜Maroon Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation072",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Maroon Key」的地名字样中心向北约 900 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation072"
+   },
+   {
+    "name": "金杜布隆 073｜Maroon Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation073",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Maroon Key」的地名字样中心向北约 900 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation073"
+   },
+   {
+    "name": "金杜布隆 074｜Maroon Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation074",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Maroon Key」的地名字样中心向北约 850 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation074"
+   },
+   {
+    "name": "金杜布隆 075｜Maroon Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation075",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Maroon Key」的地名字样中心向北约 1100 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation075"
+   },
+   {
+    "name": "金杜布隆 076｜Leonida Bay",
+    "sourceKey": "leo-doubloon-golddoubloonlocation076",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Leonida Bay」的地名字样中心向西约 1600 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation076"
+   },
+   {
+    "name": "金杜布隆 077｜Leonida Bay",
+    "sourceKey": "leo-doubloon-golddoubloonlocation077",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Leonida Bay」的地名字样中心向西约 1450 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation077"
+   },
+   {
+    "name": "金杜布隆 078｜Leonida Bay",
+    "sourceKey": "leo-doubloon-golddoubloonlocation078",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Leonida Bay」的地名字样中心向西约 1350 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation078"
+   },
+   {
+    "name": "金杜布隆 079｜Leonida Bay",
+    "sourceKey": "leo-doubloon-golddoubloonlocation079",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Leonida Bay」的地名字样中心向西约 950 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation079"
+   },
+   {
+    "name": "金杜布隆 080｜Leonida Bay",
+    "sourceKey": "leo-doubloon-golddoubloonlocation080",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Leonida Bay」的地名字样中心向西约 950 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation080"
+   },
+   {
+    "name": "金杜布隆 081｜Henry J Edwards Airport",
+    "sourceKey": "leo-doubloon-golddoubloonlocation081",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Henry J Edwards Airport」的地名字样中心向西南约 1100 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation081"
+   },
+   {
+    "name": "金杜布隆 082｜Bobcat Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation082",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Bobcat Key」的地名字样中心向南约 800 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation082"
+   },
+   {
+    "name": "金杜布隆 083｜Bobcat Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation083",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Bobcat Key」的地名字样中心向西南约 350 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation083"
+   },
+   {
+    "name": "金杜布隆 084｜Bobcat Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation084",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Bobcat Key」的地名字样中心向西南约 350 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation084"
+   },
+   {
+    "name": "金杜布隆 085｜Bobcat Key",
+    "sourceKey": "leo-doubloon-golddoubloonlocation085",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Bobcat Key」的地名字样中心向西南约 350 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation085"
+   },
+   {
+    "name": "金杜布隆 086｜Bobcat Bight",
+    "sourceKey": "leo-doubloon-golddoubloonlocation086",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Bobcat Bight」的地名字样中心向西南约 550 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation086"
+   },
+   {
+    "name": "金杜布隆 087｜Bobcat Bight",
+    "sourceKey": "leo-doubloon-golddoubloonlocation087",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Bobcat Bight」的地名字样中心向西南约 400 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation087"
+   },
+   {
+    "name": "金杜布隆 088｜Capri Sound",
+    "sourceKey": "leo-doubloon-golddoubloonlocation088",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Capri Sound」的地名字样中心向南约 750 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation088"
+   },
+   {
+    "name": "金杜布隆 089｜Capri Sound",
+    "sourceKey": "leo-doubloon-golddoubloonlocation089",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Capri Sound」的地名字样中心向东南约 800 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation089"
+   },
+   {
+    "name": "金杜布隆 090｜Capri Sound",
+    "sourceKey": "leo-doubloon-golddoubloonlocation090",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Capri Sound」的地名字样中心向南约 250 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation090"
+   },
+   {
+    "name": "金杜布隆 091｜Capri Sound",
+    "sourceKey": "leo-doubloon-golddoubloonlocation091",
+    "region": "格拉斯里弗斯",
+    "location": "从地图上「Capri Sound」的地名字样中心向南约 220 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation091"
+   },
+   {
+    "name": "金杜布隆 092｜Capri Sound",
+    "sourceKey": "leo-doubloon-golddoubloonlocation092",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Capri Sound」的地名字样中心向北约 700 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation092"
+   },
+   {
+    "name": "金杜布隆 093｜Crude Islands",
+    "sourceKey": "leo-doubloon-golddoubloonlocation093",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Crude Islands」的地名字样中心向南约 700 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation093"
+   },
+   {
+    "name": "金杜布隆 094｜Crude Islands",
+    "sourceKey": "leo-doubloon-golddoubloonlocation094",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Crude Islands」的地名字样中心向南约 700 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation094"
+   },
+   {
+    "name": "金杜布隆 095｜Crude Islands",
+    "sourceKey": "leo-doubloon-golddoubloonlocation095",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Crude Islands」的地名字样中心向北约 170 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation095"
+   },
+   {
+    "name": "金杜布隆 096｜Crude Islands",
+    "sourceKey": "leo-doubloon-golddoubloonlocation096",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Crude Islands」的地名字样中心向北约 450 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation096"
+   },
+   {
+    "name": "金杜布隆 097｜Draper Bay",
+    "sourceKey": "leo-doubloon-golddoubloonlocation097",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Draper Bay」的地名字样中心向西南约 850 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation097"
+   },
+   {
+    "name": "金杜布隆 098｜Draper Bay",
+    "sourceKey": "leo-doubloon-golddoubloonlocation098",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Draper Bay」的地名字样中心向西南约 550 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation098"
+   },
+   {
+    "name": "金杜布隆 099｜Borrachero Sound",
+    "sourceKey": "leo-doubloon-golddoubloonlocation099",
+    "region": "盖尔霍恩港",
+    "location": "从地图上「Borrachero Sound」的地名字样中心向西北约 700 米。从标点附近的水面下潜，使用金属探测器缩小搜索范围。",
+    "sourceUrl": "https://thegtamap.com/locations/leonida-doubloon",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-doubloon&m=leo-doubloon-golddoubloonlocation099"
+   }
+  ]
+ },
+ {
+  "id": "messages-in-bottles",
+  "title": "瓶中信",
+  "total": 6,
+  "unit": "瓶",
+  "description": "六只瓶子散落在 Key Lento 附近的岛屿和沙洲。上岸后选「查看」阅读纸条。这里沿用 GTABase 地图编号，纸条另有自己的故事顺序。",
+  "sourceName": "GTABase",
+  "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=message-bottle",
+  "items": [
+   {
+    "name": "瓶中信 1｜Key Lento",
+    "sourceKey": "message-bottle-002",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Key Lento」的地名字样中心向西约 650 米。这处小岛在群岛西侧。上岸后沿浅滩找瓶子。",
+    "sourceUrl": "https://gta6wikidb.com/collectibles/messages-in-a-bottle/",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-message-bottle&m=leo-comm-message-bottle-002"
+   },
+   {
+    "name": "瓶中信 2｜Key Lento",
+    "sourceKey": "message-bottle-003",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Gambit Bay」的地名字样中心向西南约 450 米。在 Key Lento 西侧靠近小岛的岸边停船，走到水沙交界处。",
+    "sourceUrl": "https://gta6wikidb.com/collectibles/messages-in-a-bottle/",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-message-bottle&m=leo-comm-message-bottle-003"
+   },
+   {
+    "name": "瓶中信 3｜Key Lento",
+    "sourceKey": "message-bottle-004",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Gambit Bay」的地名字样中心向西南约 300 米。从 2 号瓶向北约 180 米，靠近下一段岛岸后上沙洲查看。",
+    "sourceUrl": "https://gta6wikidb.com/collectibles/messages-in-a-bottle/",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-message-bottle&m=leo-comm-message-bottle-004"
+   },
+   {
+    "name": "瓶中信 4｜Shoeless Keys",
+    "sourceKey": "message-bottle-005",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Gambit Bay」的地名字样中心向东北约 180 米。在 Key Lento 西北方向的小岛边靠岸，在浅水和沙地的边缘步行找瓶子。",
+    "sourceUrl": "https://gta6wikidb.com/collectibles/messages-in-a-bottle/",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-message-bottle&m=leo-comm-message-bottle-005"
+   },
+   {
+    "name": "瓶中信 5｜Shoeless Keys",
+    "sourceKey": "message-bottle-006",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Shoeless Keys」的地名字样中心向东南约 30 米。六个地点中最靠东北的一处，从 Shoeless Keys 一带的浅滩上岸寻找。",
+    "sourceUrl": "https://gta6wikidb.com/collectibles/messages-in-a-bottle/",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-message-bottle&m=leo-comm-message-bottle-006"
+   },
+   {
+    "name": "瓶中信 6｜Key Lento",
+    "sourceKey": "message-bottle-001",
+    "region": "莱奥尼达群岛",
+    "location": "从地图上「Maroon Key」的地名字样中心向东北约 1100 米。抵达岛屿南端后，绕到小山丘的东侧，在沙地上查看瓶子。",
+    "sourceUrl": "https://gta6wikidb.com/collectibles/messages-in-a-bottle/",
+    "mapUrl": "https://thegtamap.com/map?g=gta6&r=leonida&cat=leonida-message-bottle&m=leo-comm-message-bottle-001"
+   }
+  ]
+ }
+]

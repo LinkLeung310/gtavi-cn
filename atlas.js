@@ -34,7 +34,7 @@
     browse.hidden=Boolean(q);
     if (!q) return;
     try {
-      ready ||= fetch('/gtavi-cn/atlas-search.json?v=styles-1').then(r=>{if(!r.ok)throw Error();return r.json();});
+      ready ||= fetch('/gtavi-cn/atlas-search.json?v=progress-1').then(r=>{if(!r.ok)throw Error();return r.json();});
       rows ||= await ready;
     } catch {
       ready=undefined;browse.hidden=false;info.textContent='搜索索引暂时无法加载，可从下方分类查找。';return;
@@ -53,6 +53,7 @@
       const li=document.createElement('li'),a=document.createElement('a'),title=document.createElement('strong'),location=document.createElement('span');
       a.href=item.u;title.textContent=item.n;location.textContent=item.c+' · '+item.l;
       a.append(title,location);li.append(a);list.append(li);
+      if(item.k && window.collectionProgress) for(const p of item.parts||[{key:item.k}]) li.append(window.collectionProgress.button(p.key,p.label));
     }
     if(queryPage>1)pageButton('上一页',queryPage-1);
     if(queryPage<pages)pageButton('下一页',queryPage+1);

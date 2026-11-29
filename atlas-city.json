@@ -724,11 +724,11 @@
   {
     "id": "scan-utility",
     "title": "No Flusher 地面标记",
-    "total": null,
+    "total": 15,
     "unit": "处",
-    "description": "这些标记都在人行道上。GTA Network France 列出 15 处，PowerPyx 总表写有 23 处；现阶段保留两种统计口径。",
-    "sourceUrl": "https://www.gta6.fr/guide/lieux-waink.html",
-    "sourceName": "GTA Network France",
+    "description": "Vice-Dale 县共有 15 处 No Flusher 地面标记。找到人行道上的涂鸦后，用手机的 WAiNK 应用扫描。游戏进度菜单显示已扫描的数量，可以在这里逐个勾选，记住还要去哪条街。",
+    "sourceUrl": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/",
+    "sourceName": "PowerPyx · No Flusher 地面标记",
     "items": [
       {
         "name": "地面标记 9",

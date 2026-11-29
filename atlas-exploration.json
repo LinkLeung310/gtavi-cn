@@ -4,212 +4,24 @@
     "title": "隐藏火烈鸟",
     "total": 125,
     "unit": "只",
-    "description": "目标是黑白嘴的粉色摆件。击碎一只后，「收藏 → 探索」开始显示进度。以下合并有现场图的点位和记者在游戏中记录的方位；同一片沙滩的三只另有说明。",
-    "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
-    "sourceName": "PowerPyx",
+    "description": "要击碎的是白喙火烈鸟，旁边普通的粉色摆件可以留着。按五个县排列，遇到一群外形相近的鸟时，可对照每条的现场图。",
+    "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+    "sourceName": "LeonidaGuide · 实机作者见各图",
     "items": [
       {
-        "name": "Belpoint｜东南栈桥",
-        "location": "从贝尔角岛东南端走上伸向海面的木栈桥，摆件站在木板上。",
-        "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
+        "name": "001 · D-207 烛光房",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-001",
+        "location": "到 Mile Zero 空军基地西边的岛上，进入 D-207 地堡，有蜡烛照明的房间里就是目标。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-001",
         "images": [
           {
-            "url": "/gtavi-cn/assets/discoveries/collect-flamingo-6-2.jpg",
-            "alt": "Belpoint 东南侧伸入海面的木栈桥位置",
-            "credit": "PowerPyx",
-            "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-001.webp",
+            "alt": "D-207 烛光房的火烈鸟现场位置",
+            "credit": "vassillios16 · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
           },
-          {
-            "url": "/gtavi-cn/assets/discoveries/collect-flamingo-6-3.jpg",
-            "alt": "木栈桥上的火烈鸟摆件与周围环境",
-            "credit": "PowerPyx",
-            "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
-          }
-        ],
-        "guideUrl": "/gtavi-cn/guides/collectibles/belpoint-flamingo-dock.html"
-      },
-      {
-        "name": "Belpoint｜大白屋门前",
-        "location": "离开东南码头走向成排的住宅，检查最大那栋白屋面朝街道的外廊前。",
-        "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
-        "images": [
-          {
-            "url": "/gtavi-cn/assets/discoveries/collect-flamingo-8-2.jpg",
-            "alt": "火烈鸟所在住宅与东侧栈桥的相对位置",
-            "credit": "PowerPyx",
-            "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
-          },
-          {
-            "url": "/gtavi-cn/assets/discoveries/collect-flamingo-8-3.jpg",
-            "alt": "大屋外廊前方的火烈鸟现场",
-            "credit": "PowerPyx",
-            "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
-          }
-        ],
-        "guideUrl": "/gtavi-cn/guides/collectibles/belpoint-flamingo-white-house.html"
-      },
-      {
-        "name": "Belpoint｜小白屋墙角",
-        "location": "同一排房屋里还有一只。绕到较小的白色住宅侧面，沿外墙找到转角。",
-        "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
-        "images": [
-          {
-            "url": "/gtavi-cn/assets/atlas-exploration/flamingo-3.jpg",
-            "alt": "Belpoint｜小白屋墙角的火烈鸟所在位置",
-            "credit": "PowerPyx",
-            "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
-          }
-        ]
-      },
-      {
-        "name": "Belpoint｜燃烧的货柜内部",
-        "location": "走到东南海滩上冒火的货柜，从开口往箱内看，目标就在里面。",
-        "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
-        "images": [
-          {
-            "url": "/gtavi-cn/assets/atlas-exploration/flamingo-4.jpg",
-            "alt": "Belpoint｜燃烧的货柜内部的火烈鸟所在位置",
-            "credit": "PowerPyx",
-            "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
-          }
-        ]
-      },
-      {
-        "name": "Belpoint｜营地折椅",
-        "location": "留在冒火货柜旁，转向倒地的折叠椅。摆件立在火边的地面上。",
-        "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
-        "images": [
-          {
-            "url": "/gtavi-cn/assets/atlas-exploration/flamingo-5.jpg",
-            "alt": "Belpoint｜营地折椅的火烈鸟所在位置",
-            "credit": "PowerPyx",
-            "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
-          }
-        ]
-      },
-      {
-        "name": "Belpoint｜浅水里的黄货柜",
-        "location": "从火堆朝海里看，找到搁在浅水中的黄色货柜，检查它的顶部。",
-        "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
-        "images": [
-          {
-            "url": "/gtavi-cn/assets/atlas-exploration/flamingo-6.jpg",
-            "alt": "Belpoint｜浅水里的黄货柜的火烈鸟所在位置",
-            "credit": "PowerPyx",
-            "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
-          }
-        ]
-      },
-      {
-        "name": "Watson Bay｜汽车旅馆",
-        "location": "沿镇东侧抵达汽车旅馆。在主楼外侧向西南墙角走，摆件藏在路边垃圾中。",
-        "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
-        "images": [
-          {
-            "url": "/gtavi-cn/assets/discoveries/collect-flamingo-5-2.jpg",
-            "alt": "沃森湾汽车旅馆楼体与摆件所在拐角",
-            "credit": "PowerPyx",
-            "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
-          },
-          {
-            "url": "/gtavi-cn/assets/discoveries/collect-flamingo-5-3.jpg",
-            "alt": "墙根的摆件藏在旅馆外的杂物旁",
-            "credit": "PowerPyx",
-            "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
-          }
-        ],
-        "guideUrl": "/gtavi-cn/guides/collectibles/watson-bay-flamingo-motel.html"
-      },
-      {
-        "name": "La Perle｜C 形内院",
-        "location": "以 Tyrone 公寓为起点，到西北侧 C 形建筑。一层内院中央可见目标。",
-        "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
-        "images": [
-          {
-            "url": "/gtavi-cn/assets/discoveries/collect-flamingo-4-2.jpg",
-            "alt": "La Perle 火烈鸟所在建筑的街区近图",
-            "credit": "PowerPyx",
-            "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
-          },
-          {
-            "url": "/gtavi-cn/assets/discoveries/collect-flamingo-4-3.jpg",
-            "alt": "一层门边杂物中的粉色火烈鸟",
-            "credit": "PowerPyx",
-            "sourceUrl": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
-          }
-        ],
-        "guideUrl": "/gtavi-cn/guides/collectibles/la-perle-flamingo-courtyard.html"
-      },
-      {
-        "name": "Key Lento｜岛中央的庭院",
-        "location": "到 Key Lento 中部外观古怪的住宅，在花园里检查黑白喙的摆件。",
-        "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
-        "images": [
-          {
-            "url": "/gtavi-cn/assets/atlas-exploration/area-1.webp",
-            "alt": "Key Lento 周边地图（区域参考，具体目标见上方地标说明）",
-            "credit": "Rockstar Games / GTA6Wiki.eu",
-            "sourceUrl": "https://gta6wiki.eu/map/cocaine-flamingos/cocaine-flamingo-key-lento-eccentric-house/"
-          }
-        ]
-      },
-      {
-        "name": "Capri｜万圣节主题屋",
-        "location": "到 Tortoise Lake 南侧六条街组成的住宅区，在万圣节装饰屋的花园里找。",
-        "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
-        "images": [
-          {
-            "url": "/gtavi-cn/assets/atlas-exploration/area-2.webp",
-            "alt": "Capri 周边地图（区域参考，具体目标见上方地标说明）",
-            "credit": "Rockstar Games / GTA6Wiki.eu",
-            "sourceUrl": "https://gta6wiki.eu/map/cocaine-flamingos/cocaine-flamingo-capri-halloween-house/"
-          }
-        ]
-      },
-      {
-        "name": "Capri｜咖啡店西边",
-        "location": "以 Volcano Coffee Co 为起点向西，到无法入内的住宅查前院。",
-        "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
-        "images": [
-          {
-            "url": "/gtavi-cn/assets/atlas-exploration/area-3.webp",
-            "alt": "Capri 周边地图（区域参考，具体目标见上方地标说明）",
-            "credit": "Rockstar Games / GTA6Wiki.eu",
-            "sourceUrl": "https://gta6wiki.eu/map/cocaine-flamingos/cocaine-flamingo-capri-volcano-coffee/"
-          }
-        ]
-      },
-      {
-        "name": "Capri｜La Costa 店外",
-        "location": "从 Hair By Clair 向西南走两个街区，到 La Costa 门外。",
-        "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
-        "images": [
-          {
-            "url": "/gtavi-cn/assets/atlas-exploration/area-4.webp",
-            "alt": "Capri 周边地图（区域参考，具体目标见上方地标说明）",
-            "credit": "Rockstar Games / GTA6Wiki.eu",
-            "sourceUrl": "https://gta6wiki.eu/map/cocaine-flamingos/cocaine-flamingo-capri-la-costa/"
-          }
-        ]
-      },
-      {
-        "name": "Watson Bay｜北端住宅后院",
-        "location": "先到镇北端西侧的住宅，找到可捡 Chip 收藏卡的那家，再绕到隔壁屋后。",
-        "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
-        "images": [
-          {
-            "url": "/gtavi-cn/assets/atlas-exploration/area-5.webp",
-            "alt": "Watson Bay 周边地图（区域参考，具体目标见上方地标说明）",
-            "credit": "Rockstar Games / GTA6Wiki.eu",
-            "sourceUrl": "https://gta6wiki.eu/map/cocaine-flamingos/cocaine-flamingo-watson-bay-north-end/"
-          }
-        ]
-      },
-      {
-        "name": "Riquezas Keys｜雷达罩岛",
-        "location": "到群岛西南侧那座大岛。辨认出有雷达罩的岛后，到岛上的建筑内部找。",
-        "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
-        "images": [
           {
             "url": "/gtavi-cn/assets/atlas-exploration/area-6.webp",
             "alt": "Riquezas Keys 周边地图（区域参考，具体目标见上方地标说明）",
@@ -219,104 +31,67 @@
         ]
       },
       {
-        "name": "Cottonmouth Lake｜沙洲岛西侧",
-        "location": "在湖以南辨认沙洲最大的那座岛，沿岛的西侧搜索。",
-        "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
+        "name": "002 · 涂鸦房的窗边",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-002",
+        "location": "找墙上画满涂鸦的小破屋，进屋看窗边。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-002",
         "images": [
           {
-            "url": "/gtavi-cn/assets/atlas-exploration/area-7.webp",
-            "alt": "Cottonmouth Lake 周边地图（区域参考，具体目标见上方地标说明）",
-            "credit": "Rockstar Games / GTA6Wiki.eu",
-            "sourceUrl": "https://gta6wiki.eu/map/cocaine-flamingos/cocaine-flamingo-cottonmouth-sandbar-island/"
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-002.webp",
+            "alt": "涂鸦房的窗边的火烈鸟现场位置",
+            "credit": "vassillios16 · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
           }
         ]
       },
       {
-        "name": "Featherstone 北岛｜最北端",
-        "location": "抵达 Featherstone 群岛的北岛，顺岸走到全岛最北的尖端。",
-        "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
+        "name": "003 · 桥旁的浅滩",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-003",
+        "location": "从 Mile Zero 空军基地向东到桥边，下到沿岸碎石间的浅水里。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-003",
         "images": [
           {
-            "url": "/gtavi-cn/assets/atlas-exploration/area-8.webp",
-            "alt": "Featherstone 北岛 周边地图（区域参考，具体目标见上方地标说明）",
-            "credit": "Rockstar Games / GTA6Wiki.eu",
-            "sourceUrl": "https://gta6wiki.eu/map/cocaine-flamingos/cocaine-flamingo-featherstone-north-point/"
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-003.webp",
+            "alt": "桥旁的浅滩的火烈鸟现场位置",
+            "credit": "vassillios16 · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
           }
         ]
       },
       {
-        "name": "Featherstone 北岛｜东南岸",
-        "location": "从北岛北端沿东岸绕行，到岛的东南海岸找另一只。",
-        "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
+        "name": "004 · 蓝色海滩小屋",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-004",
+        "location": "沿沙滩找有太阳标志、屋顶装太阳能板的蓝色小屋，沿屋外查看。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-004",
         "images": [
           {
-            "url": "/gtavi-cn/assets/atlas-exploration/area-9.webp",
-            "alt": "Featherstone 北岛 周边地图（区域参考，具体目标见上方地标说明）",
-            "credit": "Rockstar Games / GTA6Wiki.eu",
-            "sourceUrl": "https://gta6wiki.eu/map/cocaine-flamingos/cocaine-flamingo-featherstone-south-east-coast/"
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-004.webp",
+            "alt": "蓝色海滩小屋的火烈鸟现场位置",
+            "credit": "vassillios16 · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
           }
         ]
       },
       {
-        "name": "Featherstone 北岛｜南岸",
-        "location": "继续沿北岛南部的海岸线检查，与东南岸的摆件分开计数。",
-        "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
+        "name": "005 · Abismo Key 鸟群",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-005",
+        "location": "走到 Abismo Key 沙滩的水线，在成群塑料火烈鸟之间辨认目标。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-005",
         "images": [
           {
-            "url": "/gtavi-cn/assets/atlas-exploration/area-10.webp",
-            "alt": "Featherstone 北岛 周边地图（区域参考，具体目标见上方地标说明）",
-            "credit": "Rockstar Games / GTA6Wiki.eu",
-            "sourceUrl": "https://gta6wiki.eu/map/cocaine-flamingos/cocaine-flamingo-featherstone-south-coast/"
-          }
-        ]
-      },
-      {
-        "name": "Meerwunder 沉船海滩｜第 1 只",
-        "location": "去 Featherstone 群岛东南岛的北岸。认出巨型 Meerwunder 沉船后，沿船旁的海滩搜索。",
-        "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
-        "note": "原作者在同一段海滩发现三只，未逐只标注坐标。",
-        "images": [
-          {
-            "url": "/gtavi-cn/assets/atlas-exploration/area-11.webp",
-            "alt": "Meerwunder 沉船海滩 周边地图（区域参考，具体目标见上方地标说明）",
-            "credit": "Rockstar Games / GTA6Wiki.eu",
-            "sourceUrl": "https://gta6wiki.eu/map/cocaine-flamingos/cocaine-flamingos-x3-meerwunder-beach/"
-          }
-        ]
-      },
-      {
-        "name": "Meerwunder 沉船海滩｜第 2 只",
-        "location": "与前一只在同一段沉船海滩，沿滩继续搜索，留意摧毁后增加的计数。",
-        "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
-        "note": "原作者在同一段海滩发现三只，未逐只标注坐标。",
-        "images": [
-          {
-            "url": "/gtavi-cn/assets/atlas-exploration/area-11.webp",
-            "alt": "Meerwunder 沉船海滩 周边地图（区域参考，具体目标见上方地标说明）",
-            "credit": "Rockstar Games / GTA6Wiki.eu",
-            "sourceUrl": "https://gta6wiki.eu/map/cocaine-flamingos/cocaine-flamingos-x3-meerwunder-beach/"
-          }
-        ]
-      },
-      {
-        "name": "Meerwunder 沉船海滩｜第 3 只",
-        "location": "这段海滩共有三只。沿船旁海滩回查遗漏，核对本次到访增加了三次进度。",
-        "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
-        "note": "原作者在同一段海滩发现三只，未逐只标注坐标。",
-        "images": [
-          {
-            "url": "/gtavi-cn/assets/atlas-exploration/area-11.webp",
-            "alt": "Meerwunder 沉船海滩 周边地图（区域参考，具体目标见上方地标说明）",
-            "credit": "Rockstar Games / GTA6Wiki.eu",
-            "sourceUrl": "https://gta6wiki.eu/map/cocaine-flamingos/cocaine-flamingos-x3-meerwunder-beach/"
-          }
-        ]
-      },
-      {
-        "name": "Abismo Key｜东南海岸",
-        "location": "绕到 Abismo Key 的东南侧海岸，沿海岸线找摆件。",
-        "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
-        "images": [
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-005.webp",
+            "alt": "Abismo Key 鸟群的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          },
           {
             "url": "/gtavi-cn/assets/atlas-exploration/area-12.webp",
             "alt": "Abismo Key 周边地图（区域参考，具体目标见上方地标说明）",
@@ -324,6 +99,1965 @@
             "sourceUrl": "https://gta6wiki.eu/map/cocaine-flamingos/cocaine-flamingo-abismo-key/"
           }
         ]
+      },
+      {
+        "name": "006 · 公鸡雕像后院",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-006",
+        "location": "在 The Wonder Whale 附近找摆满充气装饰的院子，检查大公鸡雕像旁边。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-006",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-006.webp",
+            "alt": "公鸡雕像后院的火烈鸟现场位置",
+            "credit": "vassillios16 · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "007 · 群岛防波堤",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-007",
+        "location": "从岩石垒成的防波堤涉水走几步，摆件在近岸清水里。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-007",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-007.webp",
+            "alt": "群岛防波堤的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "008 · Key Lento 木围栏",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-008",
+        "location": "进住宅后院，沿木围栏找开红花的灌木，目标混在旁边的装饰鸟里。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-008",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-008.webp",
+            "alt": "Key Lento 木围栏的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "009 · 前院信箱",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-009",
+        "location": "走进住宅前院，在靠路一侧的信箱旁寻找。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-009",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-009.webp",
+            "alt": "前院信箱的火烈鸟现场位置",
+            "credit": "vassillios16 · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "010 · Arrow 加油站旁",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-010",
+        "location": "从 Key Lento 的 Arrow 加油站步行到附近草地，查看棕榈树阴影下方。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-010",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-010.webp",
+            "alt": "Arrow 加油站旁的火烈鸟现场位置",
+            "credit": "vassillios16 · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "011 · Gambit Bay 泻湖",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-011",
+        "location": "走到浑浊泻湖的浅水区，这一只混在真正的火烈鸟之间。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-011",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-011.webp",
+            "alt": "Gambit Bay 泻湖的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "012 · 沙丘露营地",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-012",
+        "location": "在沙丘营地找到旧皮卡，检查车旁的桌子周围。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-012",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-012.webp",
+            "alt": "沙丘露营地的火烈鸟现场位置",
+            "credit": "vassillios16 · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "013 · 机场涂鸦棚屋",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-013",
+        "location": "绕到 Mariana 机场附近涂鸦棚的背面，在纸箱和垃圾袋之间找。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-013",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-013.webp",
+            "alt": "机场涂鸦棚屋的火烈鸟现场位置",
+            "credit": "vassillios16 · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "014 · Gullet Marsh 芦苇",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-014",
+        "location": "沿沼泽水边找芦苇丛，目标在漂浮的装饰鸟之间。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-014",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-014.webp",
+            "alt": "Gullet Marsh 芦苇的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "015 · Gullet Marsh 木箱",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-015",
+        "location": "在沼泽岸边找木箱，这一只藏在箱子里面。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-015",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-015.webp",
+            "alt": "Gullet Marsh 木箱的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "016 · Watson Bay 木屋花池",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-016",
+        "location": "在旧木屋外找到长椅，看长椅旁贴墙的花池。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-016",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-016.webp",
+            "alt": "Watson Bay 木屋花池的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "017 · Watson Bay 施工沟",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-017",
+        "location": "穿过条纹路障，沿锥桶旁的开挖处下到沟底。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-017",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-017.webp",
+            "alt": "Watson Bay 施工沟的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "018 · Watson Bay 冲浪店",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-018",
+        "location": "沿店旁小巷经过绿色垃圾桶，一直走到尽头的墙边。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-018",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-018.webp",
+            "alt": "Watson Bay 冲浪店的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "019 · Watson Bay 高脚屋",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-019",
+        "location": "走到架空的房子下方，两把黄色折叠椅旁边就是目标。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-019",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-019.webp",
+            "alt": "Watson Bay 高脚屋的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "020 · Watson Bay 白屋门廊",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-020",
+        "location": "找到白色木屋的前门，在门边长椅附近找。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-020",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-020.webp",
+            "alt": "Watson Bay 白屋门廊的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "021 · 积水洞口",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-021",
+        "location": "从围着交通桶的塌坑下水，检查洞口内侧的绿色水面。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-021",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-021.webp",
+            "alt": "积水洞口的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "022 · Capri 万圣节前院",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-022",
+        "location": "在南瓜、干草和棺材装点的前院里，沿着警戒线查看。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-022",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-022.webp",
+            "alt": "Capri 万圣节前院的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/area-2.webp",
+            "alt": "Capri 周边地图（区域参考，具体目标见上方地标说明）",
+            "credit": "Rockstar Games / GTA6Wiki.eu",
+            "sourceUrl": "https://gta6wiki.eu/map/cocaine-flamingos/cocaine-flamingo-capri-halloween-house/"
+          }
+        ]
+      },
+      {
+        "name": "023 · Capri 的 La Costa 餐厅",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-023",
+        "location": "在 La Costa 正门外的草坪上找。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-023",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-023.webp",
+            "alt": "Capri 的 La Costa 餐厅的火烈鸟现场位置",
+            "credit": "vassillios16 · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/area-4.webp",
+            "alt": "Capri 周边地图（区域参考，具体目标见上方地标说明）",
+            "credit": "Rockstar Games / GTA6Wiki.eu",
+            "sourceUrl": "https://gta6wiki.eu/map/cocaine-flamingos/cocaine-flamingo-capri-la-costa/"
+          }
+        ]
+      },
+      {
+        "name": "024 · Capri 孔雀花园",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-024",
+        "location": "找到摆着孔雀和一群火烈鸟的住宅前院，在装饰鸟之间辨认。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-024",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-024.webp",
+            "alt": "Capri 孔雀花园的火烈鸟现场位置",
+            "credit": "vassillios16 · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "025 · Capri 粉墙通道",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-025",
+        "location": "沿带泳池和烧烤炉的临水住宅外侧走，查看贴着粉墙的窄通道。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-025",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-025.webp",
+            "alt": "Capri 粉墙通道的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "026 · Capri 特卖商店",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-026",
+        "location": "认准门上的 Big Sale 招牌，在门口花盆与装饰鸟之间找。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-026",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-026.webp",
+            "alt": "Capri 特卖商店的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "027 · Capri 桥下",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-027",
+        "location": "从桥侧下到水边，看桥底混凝土支柱之间。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-027",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-027.webp",
+            "alt": "Capri 桥下的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "028 · Capri 西边栈桥",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-028",
+        "location": "沿西侧海滩走上木栈桥，在桥面寻找。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-028",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-028.webp",
+            "alt": "Capri 西边栈桥的火烈鸟现场位置",
+            "credit": "vassillios16 · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "029 · 高脚屋楼梯",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-029",
+        "location": "走到高脚屋底下，检查楼梯旁的地面。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-029",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-029.webp",
+            "alt": "高脚屋楼梯的火烈鸟现场位置",
+            "credit": "vassillios16 · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "030 · 绿幕沙滩棚屋",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-030",
+        "location": "在海边找到挂着绿幕的棚屋，沿营火一侧查看。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-030",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-030.webp",
+            "alt": "绿幕沙滩棚屋的火烈鸟现场位置",
+            "credit": "vassillios16 · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "031 · Capri 西侧灯塔",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-031",
+        "location": "进灯塔爬梯到顶，沿灯室外围的平台绕行。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-031",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-031.webp",
+            "alt": "Capri 西侧灯塔的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "032 · 侧翻的湖畔房车",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-032",
+        "location": "沿湖岸找到翻倒的拖挂房车，检查橙色救生圈旁。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-032",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-032.webp",
+            "alt": "侧翻的湖畔房车的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "033 · 沙滩敞口棚",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-033",
+        "location": "进海滩上的小棚子，从敞开的入口查看棚内。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-033",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-033.webp",
+            "alt": "沙滩敞口棚的火烈鸟现场位置",
+            "credit": "vassillios16 · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "034 · Belpoint 水上货柜",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-034",
+        "location": "找到离岸泡在水里的集装箱，爬上箱顶查看。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-034",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-034.webp",
+            "alt": "Belpoint 水上货柜的火烈鸟现场位置",
+            "credit": "vassillios16 · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "035 · 沙滩躺椅",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-035",
+        "location": "走到沙滩上摆椅子的地方，检查椅子之间的沙地。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-035",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-035.webp",
+            "alt": "沙滩躺椅的火烈鸟现场位置",
+            "credit": "vassillios16 · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "036 · 栈桥下的捕虾笼",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-036",
+        "location": "从沙滩走到木栈桥下，搜索捕虾笼与箱子之间。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-036",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-036.webp",
+            "alt": "栈桥下的捕虾笼的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "037 · 沙滩浅水池",
+        "region": "玛丽亚纳县",
+        "sourceKey": "flamingo-037",
+        "location": "在沙滩浅水池里找漂浮的木箱，查看箱子旁边。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-037",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-037.webp",
+            "alt": "沙滩浅水池的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "038 · Hamlet 绿屋前院",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-038",
+        "location": "沿绿色住宅的围栏走，进前院后查看栏杆内侧。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-038",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-038.webp",
+            "alt": "Hamlet 绿屋前院的火烈鸟现场位置",
+            "credit": "Miami · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "039 · Hamlet 百叶窗",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-039",
+        "location": "沿住宅外墙找到装有百叶窗的窗户，检查窗下。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-039",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-039.webp",
+            "alt": "Hamlet 百叶窗的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "040 · South Vice-Dale 空地",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-040",
+        "location": "在堆放废物的空地里，从杂物之间寻找。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-040",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-040.webp",
+            "alt": "South Vice-Dale 空地的火烈鸟现场位置",
+            "credit": "Miami · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "041 · 砾石坡脚",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-041",
+        "location": "沿碎石斜坡走到绿色水面，目标混在水边的装饰鸟之中。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-041",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-041.webp",
+            "alt": "砾石坡脚的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "042 · 棋子仓棚",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-042",
+        "location": "进土路边敞开的棚子，看大号棋子和石制花器旁边。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-042",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-042.webp",
+            "alt": "棋子仓棚的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "043 · 门口空调下",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-043",
+        "location": "在住宅正门旁找到花池，再看外墙空调的正下方。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-043",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-043.webp",
+            "alt": "门口空调下的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "044 · 旧电视堆",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-044",
+        "location": "在路旁荒地找到堆在一起的电视、轮胎与垃圾袋，检查旁边草丛。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-044",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-044.webp",
+            "alt": "旧电视堆的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "045 · 双红心砖屋",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-045",
+        "location": "在 South Vice-Dale 找挂着两颗红心的砖墙白屋，走进前花园。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-045",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-045.webp",
+            "alt": "双红心砖屋的火烈鸟现场位置",
+            "credit": "Miami · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "046 · Southside 廊柱",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-046",
+        "location": "进住宅花园，仔细查看门廊立柱与棕榈之间。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-046",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-046.webp",
+            "alt": "Southside 廊柱的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "047 · Southside 铁窗住宅",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-047",
+        "location": "找到有防盗窗的房子，检查入户台阶旁的草坪。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-047",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-047.webp",
+            "alt": "Southside 铁窗住宅的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "048 · 海洋馆绿箱旁",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-048",
+        "location": "沿 Vice City Oceanarium 的栏杆找绿色木箱，先收箱子侧面这只。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-048",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-048.webp",
+            "alt": "海洋馆绿箱旁的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "049 · 海洋馆绿箱后",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-049",
+        "location": "沿海洋馆栏杆继续走几步，绕到绿色木箱后方检查另一只。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-049",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-049.webp",
+            "alt": "海洋馆绿箱后的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "050 · 海洋馆红树林",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-050",
+        "location": "从海洋馆往岸边走，进入贴着海岸生长的红树林。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-050",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-050.webp",
+            "alt": "海洋馆红树林的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "051 · Downtown 摩天轮",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-051",
+        "location": "进码头公园，往摩天轮方向寻找。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-051",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-051.webp",
+            "alt": "Downtown 摩天轮的火烈鸟现场位置",
+            "credit": "Miami · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "052 · Little Cuba 庭院灯",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-052",
+        "location": "在住宅前的草地上找一排发光灯笼，查看灯旁。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-052",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-052.webp",
+            "alt": "Little Cuba 庭院灯的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "053 · Rockridge 仓库走廊",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-053",
+        "location": "从卷帘门进入仓库，经后屋进入走廊，查看楼梯边。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-053",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-053.webp",
+            "alt": "Rockridge 仓库走廊的火烈鸟现场位置",
+            "credit": "Miami · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "054 · 水边乱石",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-054",
+        "location": "沿岸边石堆查看，目标混在散落的塑料鸟之间。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-054",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-054.webp",
+            "alt": "水边乱石的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "055 · 酒吧音箱后院",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-055",
+        "location": "进酒吧后院，找到音箱，在棕榈盆栽和蓝色垃圾桶之间找。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-055",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-055.webp",
+            "alt": "酒吧音箱后院的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "056 · 黄桩窄巷",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-056",
+        "location": "沿巷内的绿色垃圾桶走，在黄色立柱附近查看。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-056",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-056.webp",
+            "alt": "黄桩窄巷的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "057 · 木栅巷内旧柜子",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-057",
+        "location": "从两排木围栏之间进入，在顶上放有花园小矮人的旧柜里找。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-057",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-057.webp",
+            "alt": "木栅巷内旧柜子的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "058 · 绿屋与棕榈夹道",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-058",
+        "location": "贴绿屋外墙走进棕榈树后的窄缝，看空调外机旁。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-058",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-058.webp",
+            "alt": "绿屋与棕榈夹道的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "059 · La Perle 背巷",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-059",
+        "location": "走进较暗的后巷，沿墙找到几台空调，检查下方。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-059",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-059.webp",
+            "alt": "La Perle 背巷的火烈鸟现场位置",
+            "credit": "Miami · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "060 · Crosstown 红花灌木",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-060",
+        "location": "在杂草地找到开红花的灌木，低头看灌木下面。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-060",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-060.webp",
+            "alt": "Crosstown 红花灌木的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "061 · Crosstown 废冰箱",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-061",
+        "location": "沿挂着蓝色篷布的围栏进空地，找门敞开的旧冰箱旁边。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-061",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-061.webp",
+            "alt": "Crosstown 废冰箱的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "062 · Crosstown 招租空地",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-062",
+        "location": "走到 Sale or Lease 牌后方，查看废旧家具之间。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-062",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-062.webp",
+            "alt": "Crosstown 招租空地的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "063 · Bayside 花园折椅",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-063",
+        "location": "在前院小径旁找条纹折叠椅，目标在椅边的鸟群里。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-063",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-063.webp",
+            "alt": "Bayside 花园折椅的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "064 · Vespucci Island 海堤",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-064",
+        "location": "认准 For Sale 地产牌，从堤顶到下方水边找。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-064",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-064.webp",
+            "alt": "Vespucci Island 海堤的火烈鸟现场位置",
+            "credit": "Miami · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "065 · Washington Beach 花坛",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-065",
+        "location": "在住宅正面的花坛中，贴着灌木根部查看。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-065",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-065.webp",
+            "alt": "Washington Beach 花坛的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "066 · The Atoll 双躺椅",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-066",
+        "location": "在前院找到两把木躺椅，检查躺椅和信箱一带。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-066",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-066.webp",
+            "alt": "The Atoll 双躺椅的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "067 · Ocean View 旁的旅馆",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-067",
+        "location": "到 Ocean View Hotel 附近的汽车旅馆，上楼沿外廊走到尽头的房门。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-067",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-067.webp",
+            "alt": "Ocean View 旁的旅馆的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "068 · Ocean Beach 棕榈花池",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-068",
+        "location": "沿建筑外墙找种着棕榈的花池，看树下。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-068",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-068.webp",
+            "alt": "Ocean Beach 棕榈花池的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "069 · 芭蕾歌剧院广场",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-069",
+        "location": "走到 Galina Ballet Opera House 的铺砖广场，在花池拐角的长椅后面找。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-069",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-069.webp",
+            "alt": "芭蕾歌剧院广场的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "070 · Bayside 围墙庭院",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-070",
+        "location": "进入摆满盆栽和鸟浴盆的院子，绕到盆栽后方。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-070",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-070.webp",
+            "alt": "Bayside 围墙庭院的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "071 · 运河木码头",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-071",
+        "location": "从运河岸踏上木码头，留意周围水面漂着装饰鸟的位置。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-071",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-071.webp",
+            "alt": "运河木码头的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "072 · 灰色设备箱",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-072",
+        "location": "在摆有遮阳伞和小矮人的院中，绕到铁丝围栏旁的灰箱后。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-072",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-072.webp",
+            "alt": "灰色设备箱的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "073 · 废料堆塑料椅",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-073",
+        "location": "找到大堆碎石废料，检查塑料椅和垃圾袋之间。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-073",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-073.webp",
+            "alt": "废料堆塑料椅的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "074 · Little Cuba 维修台",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-074",
+        "location": "进车库，找到有舷外机的工作台，在火烈鸟零件中查看。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-074",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-074.webp",
+            "alt": "Little Cuba 维修台的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "075 · Little Cuba 黄屋",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-075",
+        "location": "看到草坪上的蘑菇装饰后，到黄墙旁的红花花坛里找。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-075",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-075.webp",
+            "alt": "Little Cuba 黄屋的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "076 · Peacock Bay 瀑布花园",
+        "region": "维斯戴尔县",
+        "sourceKey": "flamingo-076",
+        "location": "进有假山池和瀑布的花园，绕到池后红花丛中。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-076",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-076.webp",
+            "alt": "Peacock Bay 瀑布花园的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "077 · 沼泽营地扶手椅",
+        "region": "凯利县",
+        "sourceKey": "flamingo-077",
+        "location": "在湿地营地找到丢弃的旧椅和床垫，查看两者旁的杂物。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-077",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-077.webp",
+            "alt": "沼泽营地扶手椅的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "078 · 柏树林睡莲",
+        "region": "凯利县",
+        "sourceKey": "flamingo-078",
+        "location": "从沼泽岸边涉水，在柏树之间有睡莲的水面寻找。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-078",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-078.webp",
+            "alt": "柏树林睡莲的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "079 · 泥地装饰鸟群",
+        "region": "凯利县",
+        "sourceKey": "flamingo-079",
+        "location": "走到挤满装饰鸟的一片泥地，逐一检查密集的鸟群。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-079",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-079.webp",
+            "alt": "泥地装饰鸟群的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "080 · 鹈鹕雕像车库",
+        "region": "凯利县",
+        "sourceKey": "flamingo-080",
+        "location": "在车库工作台上找到鹈鹕雕像，低头看旁边的红桶。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-080",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-080.webp",
+            "alt": "鹈鹕雕像车库的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "081 · 糖厂附近白门廊",
+        "region": "凯利县",
+        "sourceKey": "flamingo-081",
+        "location": "在 Allied Crystal 糖厂附近找白色木门廊，检查栏杆外的花坛。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-081",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-081.webp",
+            "alt": "糖厂附近白门廊的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "082 · 木屋锯凳",
+        "region": "凯利县",
+        "sourceKey": "flamingo-082",
+        "location": "沿门廊台阶走到草地，找木制锯凳旁边。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-082",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-082.webp",
+            "alt": "木屋锯凳的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "083 · 绿屋防盗窗下",
+        "region": "凯利县",
+        "sourceKey": "flamingo-083",
+        "location": "沿前院小径进入花坛，查看绿色住宅的铁窗下面。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-083",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-083.webp",
+            "alt": "绿屋防盗窗下的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "084 · 排水管与白椅",
+        "region": "凯利县",
+        "sourceKey": "flamingo-084",
+        "location": "沿平房正面外墙寻找，目标在白色塑料椅与排水管之间。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-084",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-084.webp",
+            "alt": "排水管与白椅的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "085 · 黄屋花园小矮人",
+        "region": "凯利县",
+        "sourceKey": "flamingo-085",
+        "location": "沿黄色住宅侧墙寻找，在花园矮人饰物和垃圾桶旁查看。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-085",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-085.webp",
+            "alt": "黄屋花园小矮人的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "086 · 砖房纱窗",
+        "region": "凯利县",
+        "sourceKey": "flamingo-086",
+        "location": "挤进砖房侧面的窄道，在装纱网的窗户下面找。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-086",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-086.webp",
+            "alt": "砖房纱窗的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "087 · 白色庭院餐桌",
+        "region": "凯利县",
+        "sourceKey": "flamingo-087",
+        "location": "在前院找到白色桌椅，再搜索旁边的花坛。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-087",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-087.webp",
+            "alt": "白色庭院餐桌的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "088 · 防盗门后的纸箱",
+        "region": "凯利县",
+        "sourceKey": "flamingo-088",
+        "location": "绕到有防盗门和铁窗的房子后面，看旧箱子和杂物之间。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-088",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-088.webp",
+            "alt": "防盗门后的纸箱的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "089 · 铁网旁的空书架",
+        "region": "凯利县",
+        "sourceKey": "flamingo-089",
+        "location": "进入院子，在铁丝网旁找到空书架与旧椅子。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-089",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-089.webp",
+            "alt": "铁网旁的空书架的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "090 · 草坪火烈鸟群",
+        "region": "凯利县",
+        "sourceKey": "flamingo-090",
+        "location": "在摆满装饰鸟的草坪上，与现场图对照辨认目标。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-090",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-090.webp",
+            "alt": "草坪火烈鸟群的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "091 · 后院冷藏箱",
+        "region": "凯利县",
+        "sourceKey": "flamingo-091",
+        "location": "走到屋后混凝土地面，找冷藏箱和一对拐杖。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-091",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-091.webp",
+            "alt": "后院冷藏箱的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "092 · 池塘木桩",
+        "region": "凯利县",
+        "sourceKey": "flamingo-092",
+        "location": "从岸边沿池塘找木桩，目标在桩旁的水里。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-092",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-092.webp",
+            "alt": "池塘木桩的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "093 · 碎石堆倒货架",
+        "region": "凯利县",
+        "sourceKey": "flamingo-093",
+        "location": "在碎石旁找到倒下的金属架和锥桶，查看两者附近。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-093",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-093.webp",
+            "alt": "碎石堆倒货架的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "094 · 白围栏空泳池",
+        "region": "凯利县",
+        "sourceKey": "flamingo-094",
+        "location": "进白色围栏后院，走到地面上架起的泳池，检查池底。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-094",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-094.webp",
+            "alt": "白围栏空泳池的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "095 · 岸边岩洞凹处",
+        "region": "莱昂纳德县",
+        "sourceKey": "flamingo-095",
+        "location": "沿岸边的岩石查看凹陷内部。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-095",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-095.webp",
+            "alt": "岸边岩洞凹处的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "096 · 海岸深岩缝",
+        "region": "莱昂纳德县",
+        "sourceKey": "flamingo-096",
+        "location": "沿岩岸寻找深裂缝，往裂缝底部查看。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-096",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-096.webp",
+            "alt": "海岸深岩缝的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "097 · 生锈船骸",
+        "region": "莱昂纳德县",
+        "sourceKey": "flamingo-097",
+        "location": "走进搁在沙滩上的船体骨架，沿铁架内部找。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-097",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-097.webp",
+            "alt": "生锈船骸的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "098 · 倒伏树干",
+        "region": "莱昂纳德县",
+        "sourceKey": "flamingo-098",
+        "location": "沿水边找到倒下的树，在树干旁一群装饰鸟之间寻找。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-098",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-098.webp",
+            "alt": "倒伏树干的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "099 · Lake Leonida 木划艇",
+        "region": "莱昂纳德县",
+        "sourceKey": "flamingo-099",
+        "location": "沿湖岸找到旧划艇与盘起的绳子，在船旁查看。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-099",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-099.webp",
+            "alt": "Lake Leonida 木划艇的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "100 · Belville 蓝屋",
+        "region": "莱昂纳德县",
+        "sourceKey": "flamingo-100",
+        "location": "绕到蓝屋侧面，沿墙边灌木查看。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-100",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-100.webp",
+            "alt": "Belville 蓝屋的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "101 · Belville 喷淋草坪",
+        "region": "莱昂纳德县",
+        "sourceKey": "flamingo-101",
+        "location": "在前院找正在喷水的洒水器，目标就在水雾覆盖的草坪里。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-101",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-101.webp",
+            "alt": "Belville 喷淋草坪的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "102 · Belville 蘑菇庭院",
+        "region": "莱昂纳德县",
+        "sourceKey": "flamingo-102",
+        "location": "进入围栏后院，查看蘑菇造型装饰旁边。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-102",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-102.webp",
+            "alt": "Belville 蘑菇庭院的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "103 · Waning Sands 纱网泳池",
+        "region": "莱昂纳德县",
+        "sourceKey": "flamingo-103",
+        "location": "在住宅花园找到有网罩的泳池，沿池边找。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-103",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-103.webp",
+            "alt": "Waning Sands 纱网泳池的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "104 · Waning Sands 鸟浴盆",
+        "region": "莱昂纳德县",
+        "sourceKey": "flamingo-104",
+        "location": "进围住的后院，经过鸟浴盆，找洒水器旁的装饰鸟。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-104",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-104.webp",
+            "alt": "Waning Sands 鸟浴盆的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "105 · Waning Sands 屋后水渠",
+        "region": "莱昂纳德县",
+        "sourceKey": "flamingo-105",
+        "location": "沿住宅后面的浅渠查看，目标混在水面漂浮的塑料鸟之中。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-105",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-105.webp",
+            "alt": "Waning Sands 屋后水渠的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "106 · Waning Sands 砖道",
+        "region": "莱昂纳德县",
+        "sourceKey": "flamingo-106",
+        "location": "沿住宅正面的砖铺小径，检查小树底下。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-106",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-106.webp",
+            "alt": "Waning Sands 砖道的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "107 · Waning Sands 粉色车库",
+        "region": "莱昂纳德县",
+        "sourceKey": "flamingo-107",
+        "location": "进粉色车库，看柜台上的运动鞋和鸡尾酒旁边。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-107",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-107.webp",
+            "alt": "Waning Sands 粉色车库的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "108 · Waning Sands 粉花步道",
+        "region": "莱昂纳德县",
+        "sourceKey": "flamingo-108",
+        "location": "沿步道查看开满粉色花朵的花圃。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-108",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-108.webp",
+            "alt": "Waning Sands 粉花步道的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "109 · 楼旁排水盖",
+        "region": "卢莫克斯县",
+        "sourceKey": "flamingo-109",
+        "location": "从旧轮胎堆沿建筑侧墙走几步，查看木桩和排水盖旁。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-109",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-109.webp",
+            "alt": "楼旁排水盖的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "110 · 岸边巨石",
+        "region": "卢莫克斯县",
+        "sourceKey": "flamingo-110",
+        "location": "绕到岸边大石头后面，在石头后的灌木中查看。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-110",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-110.webp",
+            "alt": "岸边巨石的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "111 · Meerwunder 船舷",
+        "region": "卢莫克斯县",
+        "sourceKey": "flamingo-111",
+        "location": "到 Featherstone 群岛的搁浅货轮，沿生锈船身边的浅水找。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-111",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-111.webp",
+            "alt": "Meerwunder 船舷的火烈鸟现场位置",
+            "credit": "Postmode · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "112 · Bilgeco 货柜顶",
+        "region": "卢莫克斯县",
+        "sourceKey": "flamingo-112",
+        "location": "在 Meerwunder 附近找到泡在水里的 Bilgeco 货柜，借相邻货柜爬上箱顶。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-112",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-112.webp",
+            "alt": "Bilgeco 货柜顶的火烈鸟现场位置",
+            "credit": "Postmode · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "113 · 集装箱沙滩",
+        "region": "卢莫克斯县",
+        "sourceKey": "flamingo-113",
+        "location": "沿一排集装箱走到布满倒伏装饰鸟的沙滩，靠近鸟群查看。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-113",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-113.webp",
+            "alt": "集装箱沙滩的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "114 · 搁浅小船的沙洲",
+        "region": "卢莫克斯县",
+        "sourceKey": "flamingo-114",
+        "location": "涉水走到小船搁浅的沙洲，在密集的装饰鸟之间找。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-114",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-114.webp",
+            "alt": "搁浅小船的沙洲的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "115 · Bilgeco 货柜水道",
+        "region": "卢莫克斯县",
+        "sourceKey": "flamingo-115",
+        "location": "进入 Bilgeco 集装箱之间的积水通道，目标就在水中。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-115",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-115.webp",
+            "alt": "Bilgeco 货柜水道的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "116 · 沙滩水线",
+        "region": "卢莫克斯县",
+        "sourceKey": "flamingo-116",
+        "location": "走到这段沙滩的水边，在成群的塑料鸟中辨认。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-116",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-116.webp",
+            "alt": "沙滩水线的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "117 · 近岸浅水鸟群",
+        "region": "卢莫克斯县",
+        "sourceKey": "flamingo-117",
+        "location": "从岸边涉入浅水，查看聚集在水里的装饰鸟。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-117",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-117.webp",
+            "alt": "近岸浅水鸟群的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "118 · 沙洲旁的浅水",
+        "region": "卢莫克斯县",
+        "sourceKey": "flamingo-118",
+        "location": "走到沙洲边缘，在旁边浅水里的鸟群中找。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-118",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-118.webp",
+            "alt": "沙洲旁的浅水的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "119 · 红白快艇",
+        "region": "卢莫克斯县",
+        "sourceKey": "flamingo-119",
+        "location": "沿岩岸找到搁浅的红白快艇，检查船边。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-119",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-119.webp",
+            "alt": "红白快艇的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "120 · 岩岸洞口",
+        "region": "卢莫克斯县",
+        "sourceKey": "flamingo-120",
+        "location": "在水边找能进入的岩洞，目标在刚进洞的一群火烈鸟中。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-120",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-120.webp",
+            "alt": "岩岸洞口的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "121 · 临水小洞",
+        "region": "卢莫克斯县",
+        "sourceKey": "flamingo-121",
+        "location": "沿岸找到小洞口，进去后查看里面密集的鸟群。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-121",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-121.webp",
+            "alt": "临水小洞的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "122 · 卵石滩水线",
+        "region": "卢莫克斯县",
+        "sourceKey": "flamingo-122",
+        "location": "沿鹅卵石海滩走到水线，在分散的装饰鸟中查看。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-122",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-122.webp",
+            "alt": "卵石滩水线的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "123 · Moreau 沙滩球",
+        "region": "卢莫克斯县",
+        "sourceKey": "flamingo-123",
+        "location": "在 Moreau 附近沿岸找平坦岩石，查看沙滩球旁边。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-123",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-123.webp",
+            "alt": "Moreau 沙滩球的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "124 · 废品营地躺椅",
+        "region": "卢莫克斯县",
+        "sourceKey": "flamingo-124",
+        "location": "在旧轮胎和空心砖之间找到白色木躺椅，检查椅子旁。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-124",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-124.webp",
+            "alt": "废品营地躺椅的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      },
+      {
+        "name": "125 · 木栈道后的水洞",
+        "region": "卢莫克斯县",
+        "sourceKey": "flamingo-125",
+        "location": "到栈道后方的洞口，涉水并游进深处，在垃圾袋之间找。",
+        "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations",
+        "mapUrl": "https://leonidaguide.com/map#cocaine-flamingo-125",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/flamingo-125.webp",
+            "alt": "木栈道后的水洞的火烈鸟现场位置",
+            "credit": "Game Guides Channel · LeonidaGuide",
+            "sourceUrl": "https://leonidaguide.com/guides/gta-6-cocaine-flamingo-locations"
+          }
+        ]
+      }
+    ],
+    "videos": [
+      {
+        "title": "玛丽亚纳县火烈鸟全路线",
+        "url": "https://www.youtube.com/watch?v=PH1tBwa6S1g",
+        "credit": "Game Guides Channel"
+      },
+      {
+        "title": "维斯戴尔县火烈鸟全路线",
+        "url": "https://www.youtube.com/watch?v=hL8Pu8PQEZM",
+        "credit": "Game Guides Channel"
+      },
+      {
+        "title": "凯利县火烈鸟全路线",
+        "url": "https://www.youtube.com/watch?v=1XlLsE_uwqg",
+        "credit": "Game Guides Channel"
+      },
+      {
+        "title": "莱昂纳德县火烈鸟全路线",
+        "url": "https://www.youtube.com/watch?v=4jruy49TKPQ",
+        "credit": "Game Guides Channel"
+      },
+      {
+        "title": "卢莫克斯县火烈鸟全路线",
+        "url": "https://www.youtube.com/watch?v=X4GLECSSHfk",
+        "credit": "Game Guides Channel"
       }
     ]
   },
@@ -497,7 +2231,7 @@
     "title": "书刊与漫画",
     "total": 27,
     "unit": "种",
-    "description": "同名读物可能有多处副本；翻阅一次即可。先读章节结束后会关闭的住所和旅馆。此处整理了 27 个不同刊名，其中最后四种来自地图标注，仍缺游戏收藏菜单逐一对照。",
+    "description": "按游戏图鉴收录 27 种普通书刊与漫画。遇到同名书刊时，读过其中一处即可；部分住宅随剧情关闭，可改去仍开放的位置。",
     "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
     "sourceName": "PowerPyx",
     "items": [
@@ -505,7 +2239,7 @@
         "name": "Ashes of Glory",
         "location": "第一章到 Key Lento 杰森的卧室，检查床边靠窗的小桌。",
         "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
-        "note": "杰森原住处在第一章后关闭。",
+        "note": "错过第一章也能补读。La Perle 的 Tyrone 公寓以北有栋住宅，另一本就放在厨房桌上。",
         "images": [
           {
             "url": "/gtavi-cn/assets/discoveries/collect-mag-41.jpg",
@@ -529,7 +2263,9 @@
             "credit": "简轶",
             "page": 5
           }
-        ]
+        ],
+        "mapId": "mag-ashes-of-glory",
+        "mapUrl": "https://warppipes.com/en/gta-6/magazines-books-comics/mag-ashes-of-glory"
       },
       {
         "name": "Lethal by Design",
@@ -552,7 +2288,9 @@
             "credit": "简轶",
             "page": 3
           }
-        ]
+        ],
+        "mapId": "mag-lethal-by-design",
+        "mapUrl": "https://warppipes.com/en/gta-6/magazines-books-comics/mag-lethal-by-design"
       },
       {
         "name": "Orca: A Whole Different Animal",
@@ -575,7 +2313,9 @@
             "credit": "简轶",
             "page": 4
           }
-        ]
+        ],
+        "mapId": "mag-orca",
+        "mapUrl": "https://warppipes.com/en/gta-6/magazines-books-comics/mag-orca"
       },
       {
         "name": "Off the Hook",
@@ -598,7 +2338,9 @@
             "credit": "简轶",
             "page": 2
           }
-        ]
+        ],
+        "mapId": "mag-off-the-hook",
+        "mapUrl": "https://warppipes.com/en/gta-6/magazines-books-comics/mag-off-the-hook"
       },
       {
         "name": "Body Copy",
@@ -621,7 +2363,9 @@
             "credit": "简轶",
             "page": 1
           }
-        ]
+        ],
+        "mapId": "mag-body-copy",
+        "mapUrl": "https://warppipes.com/en/gta-6/magazines-books-comics/mag-body-copy"
       },
       {
         "name": "RX Men",
@@ -634,7 +2378,9 @@
             "credit": "PowerPyx",
             "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
           }
-        ]
+        ],
+        "mapId": "mag-rx-men",
+        "mapUrl": "https://warppipes.com/en/gta-6/magazines-books-comics/mag-rx-men"
       },
       {
         "name": "Help Me Help You Help Me",
@@ -648,7 +2394,9 @@
             "credit": "PowerPyx",
             "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
           }
-        ]
+        ],
+        "mapId": "mag-help-me-help-you-help-me",
+        "mapUrl": "https://warppipes.com/en/gta-6/magazines-books-comics/mag-help-me-help-you-help-me"
       },
       {
         "name": "Children of Wizard Wang",
@@ -662,7 +2410,9 @@
             "credit": "PowerPyx",
             "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
           }
-        ]
+        ],
+        "mapId": "mag-children-of-wizard-wang",
+        "mapUrl": "https://warppipes.com/en/gta-6/magazines-books-comics/mag-children-of-wizard-wang"
       },
       {
         "name": "Dicked Down Deep in Space",
@@ -675,7 +2425,9 @@
             "credit": "PowerPyx",
             "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
           }
-        ]
+        ],
+        "mapId": "mag-dicked-down-in-deep-space",
+        "mapUrl": "https://warppipes.com/en/gta-6/magazines-books-comics/mag-dicked-down-in-deep-space"
       },
       {
         "name": "Passion B.C.",
@@ -689,7 +2441,9 @@
             "credit": "PowerPyx",
             "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
           }
-        ]
+        ],
+        "mapId": "mag-passion-bc",
+        "mapUrl": "https://warppipes.com/en/gta-6/magazines-books-comics/mag-passion-bc"
       },
       {
         "name": "Two Pricks in the Bush",
@@ -703,11 +2457,13 @@
             "credit": "PowerPyx",
             "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
           }
-        ]
+        ],
+        "mapId": "mag-two-pricks-in-the-bush",
+        "mapUrl": "https://warppipes.com/en/gta-6/magazines-books-comics/mag-two-pricks-in-the-bush"
       },
       {
         "name": "Remote Strike",
-        "location": "第四章以露西亚推进至开放 Ajax Gym 创伤训练区后，去 Washington Beach 的 Penmarch Isle，查看房内台球桌。",
+        "location": "第四章以露西亚推进至开放 Ajax Gym 创伤训练区后，去 Washington Beach 的 Penmarch Isle，查看房内台球桌。 互动地图标有另一处读点。也可以在城西 Jackson Firearms 武器店读到。",
         "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
         "images": [
           {
@@ -716,11 +2472,13 @@
             "credit": "PowerPyx",
             "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
           }
-        ]
+        ],
+        "mapId": "mag-remote-strike",
+        "mapUrl": "https://warppipes.com/en/gta-6/magazines-books-comics/mag-remote-strike"
       },
       {
         "name": "Foiled",
-        "location": "在 Belville 镇北住宅排，找到 Andy 住处以西能进入的车库；检查车库里的床铺。",
+        "location": "在 Belville 镇北住宅排，找到 Andy 住处以西能进入的车库；检查车库里的床铺。 互动地图标有另一处读点。去 Port Gellhorn 以南的 Eager Beaver Express 加油站，进入商店看杂志架。",
         "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
         "images": [
           {
@@ -729,7 +2487,9 @@
             "credit": "PowerPyx",
             "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
           }
-        ]
+        ],
+        "mapId": "mag-foiled",
+        "mapUrl": "https://warppipes.com/en/gta-6/magazines-books-comics/mag-foiled"
       },
       {
         "name": "The Johnsons · 第 1 期",
@@ -742,7 +2502,9 @@
             "credit": "PowerPyx",
             "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
           }
-        ]
+        ],
+        "mapId": "mag-the-johnsons",
+        "mapUrl": "https://warppipes.com/en/gta-6/magazines-books-comics/mag-the-johnsons"
       },
       {
         "name": "The Cowboy’s Prayer Is to Die Young",
@@ -755,7 +2517,9 @@
             "credit": "PowerPyx",
             "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
           }
-        ]
+        ],
+        "mapId": "mag-cowboys-prayer",
+        "mapUrl": "https://warppipes.com/en/gta-6/magazines-books-comics/mag-cowboys-prayer"
       },
       {
         "name": "Ratface · 第 1 期",
@@ -768,11 +2532,13 @@
             "credit": "PowerPyx",
             "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
           }
-        ]
+        ],
+        "mapId": "mag-ratface",
+        "mapUrl": "https://warppipes.com/en/gta-6/magazines-books-comics/mag-ratface"
       },
       {
         "name": "Special Friends Force · 第 1 期",
-        "location": "与 Ratface 在同一家 La Perle 的 Xero Food Mart。再次查看杂志架选择另一张封面。",
+        "location": "与 Ratface 在同一家 La Perle 的 Xero Food Mart。再次查看杂志架选择另一张封面。 互动地图标有另一处读点。在 Crosstown 北部、I-97 以东的 Xero 加油站商店里也能读到。",
         "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
         "note": "两本分开阅读才分别计数。",
         "images": [
@@ -782,11 +2548,13 @@
             "credit": "PowerPyx",
             "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
           }
-        ]
+        ],
+        "mapId": "mag-special-friends-force",
+        "mapUrl": "https://warppipes.com/en/gta-6/magazines-books-comics/mag-special-friends-force"
       },
       {
         "name": "Lights, Camera, Affirmative Action",
-        "location": "第五章去 Tequesta Retreat 的 Pegassi Residences。在顶层公寓内继续上到 Penthouse Level 3，检查桌面。",
+        "location": "第五章去 Tequesta Retreat 的 Pegassi Residences。在顶层公寓内继续上到 Penthouse Level 3，检查桌面。 互动地图标有另一处读点。去 Stockyard，找院墙上绘有涂鸦的仓库，到楼上的办公室。",
         "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
         "images": [
           {
@@ -795,11 +2563,13 @@
             "credit": "PowerPyx",
             "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
           }
-        ]
+        ],
+        "mapId": "mag-lights-camera-affirmative-action",
+        "mapUrl": "https://warppipes.com/en/gta-6/magazines-books-comics/mag-lights-camera-affirmative-action"
       },
       {
         "name": "High Rollerz · 第 37 期",
-        "location": "进入 Crosstown 的 Jack of Hearts，走到二楼录音棚外走廊的西端，在电子琴旁的桌子上找。",
+        "location": "进入 Crosstown 的 Jack of Hearts，走到二楼录音棚外走廊的西端，在电子琴旁的桌子上找。 互动地图标有另一处读点。去 Capri 北边的 LTD 加油站，进商店阅读。",
         "sourceUrl": "https://www.pushsquare.com/guides/gta-6-magazines-books-and-comics-locations",
         "images": [
           {
@@ -808,7 +2578,9 @@
             "credit": "PowerPyx",
             "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
           }
-        ]
+        ],
+        "mapId": "mag-high-rollerz",
+        "mapUrl": "https://warppipes.com/en/gta-6/magazines-books-comics/mag-high-rollerz"
       },
       {
         "name": "¡BOMBAZO! · 第 2342 期",
@@ -821,11 +2593,13 @@
             "credit": "PowerPyx",
             "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
           }
-        ]
+        ],
+        "mapId": "mag-bombazo",
+        "mapUrl": "https://warppipes.com/en/gta-6/magazines-books-comics/mag-bombazo"
       },
       {
         "name": "11:59 Survivalist Culture",
-        "location": "进入 Mount Kalaga 国家公园，在水库以东、Dawson Dam 附近的树林里找瞭望台。沿梯子上到平台。",
+        "location": "进入 Mount Kalaga 国家公园，在水库以东、Dawson Dam 附近的树林里找瞭望台。沿梯子上到平台。 互动地图标有另一处读点。另一处在 Port Gellhorn 以南加油站的 Eager Beaver Express 商店里。",
         "sourceUrl": "https://www.pushsquare.com/guides/gta-6-magazines-books-and-comics-locations",
         "images": [
           {
@@ -834,11 +2608,13 @@
             "credit": "Rockstar Games / GTA6Wiki.eu / GTA Wiki",
             "sourceUrl": "https://gta6wiki.eu/map/magazine/11-59-1/"
           }
-        ]
+        ],
+        "mapId": "mag-11-59",
+        "mapUrl": "https://warppipes.com/en/gta-6/magazines-books-comics/mag-11-59"
       },
       {
         "name": "Pêche · 第 69 期",
-        "location": "沿 Key Lento 的 Dolphin Dr 找派对屋，登楼进门，在左侧第一间卧室的床上读杂志。",
+        "location": "沿 Key Lento 的 Dolphin Dr 找派对屋，登楼进门，在左侧第一间卧室的床上读杂志。 互动地图标有另一处读点。在 Hamlet，去 Boone Speedway 东北的 Righto Cash & Carry 商店。",
         "sourceUrl": "https://www.pushsquare.com/guides/gta-6-magazines-books-and-comics-locations",
         "images": [
           {
@@ -847,11 +2623,13 @@
             "credit": "Rockstar Games / GTA6Wiki.eu / GTA Wiki",
             "sourceUrl": "https://gta6wiki.eu/map/magazine/peche-2/"
           }
-        ]
+        ],
+        "mapId": "mag-peche",
+        "mapUrl": "https://warppipes.com/en/gta-6/magazines-books-comics/mag-peche"
       },
       {
         "name": "Trigger Happy · 第 99 期",
-        "location": "去 Key Lento 的 Sunset Dr，沿台阶进入临水白屋。杂志放在餐桌一角。",
+        "location": "去 Key Lento 的 Sunset Dr，沿台阶进入临水白屋。杂志放在餐桌一角。 互动地图标有另一处读点。另一本在 Port Gellhorn 西边，Gellhorn Ave 附近的红白活动房里。",
         "sourceUrl": "https://www.pushsquare.com/guides/gta-6-magazines-books-and-comics-locations",
         "images": [
           {
@@ -860,63 +2638,157 @@
             "credit": "Rockstar Games / GTA6Wiki.eu / GTA Wiki",
             "sourceUrl": "https://gta6wiki.eu/map/magazine/trigger-happy-2/"
           }
-        ]
+        ],
+        "mapId": "mag-trigger-happy",
+        "mapUrl": "https://warppipes.com/en/gta-6/magazines-books-comics/mag-trigger-happy"
       },
       {
-        "name": "Drive Shaft",
-        "location": "去 Draper Island 中部铁路边的堆箱场。爬到上层黄色货柜，检查货柜深处啤酒托盘的顶部。",
-        "sourceUrl": "https://gta6tracker.org/l/drive-shaft-1",
-        "note": "社区地图登记为 Drive Shaft 1。",
+        "name": "Driveshaft",
+        "region": "Vice City · Southside",
+        "location": "到 Southside 的 Xero Food Mart，在店内杂志架阅读。 互动地图标有另一处读点。去 Crosstown 中部的 Dolos Exotic Car Rental，在展厅后方办公室找。",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
         "images": [
           {
-            "url": "/gtavi-cn/assets/atlas-exploration/mag-24.webp",
-            "alt": "Drive Shaft 地图定位，圈内为读物所在的位置",
-            "credit": "Rockstar Games / GTA6Wiki.eu / GTA Wiki",
-            "sourceUrl": "https://gta6wiki.eu/map/magazine/drive-shaft-1/"
+            "url": "/gtavi-cn/assets/atlas-exploration/field/book-driveshaft-1.webp",
+            "alt": "Driveshaft · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/book-driveshaft-2.webp",
+            "alt": "Driveshaft · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/book-driveshaft-3.webp",
+            "alt": "Driveshaft · 位置与现场图 3",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/book-driveshaft-4.webp",
+            "alt": "Driveshaft · 位置与现场图 4",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
           }
-        ]
+        ],
+        "mapId": "mag-drive-shaft",
+        "mapUrl": "https://warppipes.com/en/gta-6/magazines-books-comics/mag-drive-shaft"
       },
       {
         "name": "Endowed",
-        "location": "去 Waning Sands 南部湖畔的白色别墅，在客厅书架左半边，从底下往上数第二层。",
-        "sourceUrl": "https://gta6tracker.org/l/endowed-2",
-        "note": "社区地图登记为 Endowed 2。",
+        "region": "Vice Beach · Leaf Links",
+        "location": "到 Leaf Links 最北面的住宅，沿屋侧前往后院，在泳池旁的沙发上找。 互动地图标有另一处读点。去 Vespucci Island 西北端的大型现代别墅，里面也有一本。",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
         "images": [
           {
-            "url": "/gtavi-cn/assets/atlas-exploration/mag-25.webp",
-            "alt": "Endowed 地图定位，圈内为读物所在的位置",
-            "credit": "Rockstar Games / GTA6Wiki.eu / GTA Wiki",
-            "sourceUrl": "https://gta6wiki.eu/map/magazine/endowed-2/"
+            "url": "/gtavi-cn/assets/atlas-exploration/field/book-endowed-1.webp",
+            "alt": "Endowed · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/book-endowed-2.webp",
+            "alt": "Endowed · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/book-endowed-3.webp",
+            "alt": "Endowed · 位置与现场图 3",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/book-endowed-4.webp",
+            "alt": "Endowed · 位置与现场图 4",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
           }
-        ]
+        ],
+        "mapId": "mag-endowed",
+        "mapUrl": "https://warppipes.com/en/gta-6/magazines-books-comics/mag-endowed"
       },
       {
         "name": "Manly Gaze",
-        "location": "沿 SR-73 到 Manifest Canyon 西部的 Farmer Scrumpy’s Red Apple Orchard。去后方小房间，查看桶顶。",
-        "sourceUrl": "https://gta6tracker.org/l/manly-gaze",
-        "note": "社区地图登记为 Manly Gaze。",
+        "region": "凯利县 · Manifest Canyon",
+        "location": "去 Farmer Scrumpy’s Apple Orchard，绕到主楼背面。踩拖拉机进上方敞开的门，进屋看木桶。",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
         "images": [
           {
-            "url": "/gtavi-cn/assets/atlas-exploration/mag-26.webp",
-            "alt": "Manly Gaze 地图定位，圈内为读物所在的位置",
-            "credit": "Rockstar Games / GTA6Wiki.eu / GTA Wiki",
-            "sourceUrl": "https://gta6wiki.eu/map/magazine/manly-gaze/"
+            "url": "/gtavi-cn/assets/atlas-exploration/field/book-manly-gaze-1.webp",
+            "alt": "Manly Gaze · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/book-manly-gaze-2.webp",
+            "alt": "Manly Gaze · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/book-manly-gaze-3.webp",
+            "alt": "Manly Gaze · 位置与现场图 3",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/book-manly-gaze-4.webp",
+            "alt": "Manly Gaze · 位置与现场图 4",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/book-manly-gaze-5.webp",
+            "alt": "Manly Gaze · 位置与现场图 5",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
           }
-        ]
+        ],
+        "mapId": "mag-manly-gaze",
+        "mapUrl": "https://warppipes.com/en/gta-6/magazines-books-comics/mag-manly-gaze"
       },
       {
-        "name": "ED Comics: The Fornicator",
-        "location": "到图中标出的加油站，在入口找口香糖售卖机。漫画放在机器左边的灰色垃圾桶上。",
-        "note": "使用 GTABase 的现场描述和社区地图定位，两站的地区标签不同。",
-        "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=comics",
+        "name": "Law and Litigation in Leonida",
+        "region": "维斯戴尔县 · Hamlet",
+        "location": "从 Mariana’s Cafeteria 往西找成排公寓，进入中间那栋。二楼左户进门后，书在左手边桌上。",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
         "images": [
           {
-            "url": "/gtavi-cn/assets/atlas-exploration/mag-27.webp",
-            "alt": "ED Comics 漫画的社区地图定位，现场可用加油站入口的口香糖机核对",
-            "credit": "Rockstar Games / GTA6Wiki.eu / GTA Wiki",
-            "sourceUrl": "https://gta6wiki.eu/map/comics/ed-comics-the-fornicator/"
+            "url": "/gtavi-cn/assets/atlas-exploration/field/book-law-and-litigation-in-leonida-1.webp",
+            "alt": "Law and Litigation in Leonida · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/book-law-and-litigation-in-leonida-2.webp",
+            "alt": "Law and Litigation in Leonida · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/book-law-and-litigation-in-leonida-3.webp",
+            "alt": "Law and Litigation in Leonida · 位置与现场图 3",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/book-law-and-litigation-in-leonida-4.webp",
+            "alt": "Law and Litigation in Leonida · 位置与现场图 4",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/book-law-and-litigation-in-leonida-5.webp",
+            "alt": "Law and Litigation in Leonida · 位置与现场图 5",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
           }
-        ]
+        ],
+        "mapId": "mag-law-and-litigation-in-leonida",
+        "mapUrl": "https://warppipes.com/en/gta-6/magazines-books-comics/mag-law-and-litigation-in-leonida"
       }
     ],
     "videos": [
@@ -934,15 +2806,15 @@
     "title": "冥想地点",
     "total": 10,
     "unit": "处",
-    "description": "10 个不同地点对应游戏中的 18 次冥想。家中教学和山顶各记一次，中间八处分别用杰森、露西亚完成。地图的探索筛选可显示已发现的冥想图标。",
+    "description": "游戏共记录 18 次冥想。教学由杰森完成一次，接下来的八处各有杰森和露西亚两项进度，可按角色分别保存。卡拉加山顶的最终冥想由两人一同完成，计一次。",
     "sourceUrl": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
     "sourceName": "PowerPyx",
     "items": [
       {
         "name": "杰森家阳台｜Jason’s House",
         "location": "第一章在 Key Lento 的家中听露西亚提起冥想。跟她到摆着健身器材的阳台，对话并接受邀请。",
-        "sourceUrl": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
-        "note": "本次教学只在第一章出现。",
+        "sourceUrl": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-meditation-spots/",
+        "note": "第一章的阳台教学由杰森接受。错过后，第二章能切换两位主角时，露西亚会发短信，地图出现替代的教学地点；完成任一处即可。",
         "images": [
           {
             "url": "/gtavi-cn/assets/atlas-exploration/meditation-1.jpg",
@@ -950,6 +2822,9 @@
             "credit": "PowerPyx",
             "sourceUrl": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/"
           }
+        ],
+        "progressCharacters": [
+          "jason"
         ]
       },
       {
@@ -964,6 +2839,10 @@
             "credit": "PowerPyx",
             "sourceUrl": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/"
           }
+        ],
+        "progressCharacters": [
+          "jason",
+          "lucia"
         ]
       },
       {
@@ -978,6 +2857,10 @@
             "credit": "PowerPyx",
             "sourceUrl": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/"
           }
+        ],
+        "progressCharacters": [
+          "jason",
+          "lucia"
         ]
       },
       {
@@ -992,6 +2875,10 @@
             "credit": "PowerPyx",
             "sourceUrl": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/"
           }
+        ],
+        "progressCharacters": [
+          "jason",
+          "lucia"
         ]
       },
       {
@@ -1006,6 +2893,10 @@
             "credit": "PowerPyx",
             "sourceUrl": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/"
           }
+        ],
+        "progressCharacters": [
+          "jason",
+          "lucia"
         ]
       },
       {
@@ -1020,6 +2911,10 @@
             "credit": "PowerPyx",
             "sourceUrl": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/"
           }
+        ],
+        "progressCharacters": [
+          "jason",
+          "lucia"
         ]
       },
       {
@@ -1034,6 +2929,10 @@
             "credit": "PowerPyx",
             "sourceUrl": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/"
           }
+        ],
+        "progressCharacters": [
+          "jason",
+          "lucia"
         ]
       },
       {
@@ -1048,6 +2947,10 @@
             "credit": "PowerPyx",
             "sourceUrl": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/"
           }
+        ],
+        "progressCharacters": [
+          "jason",
+          "lucia"
         ]
       },
       {
@@ -1062,6 +2965,10 @@
             "credit": "PowerPyx",
             "sourceUrl": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/"
           }
+        ],
+        "progressCharacters": [
+          "jason",
+          "lucia"
         ]
       },
       {
@@ -1076,6 +2983,9 @@
             "credit": "PowerPyx",
             "sourceUrl": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/"
           }
+        ],
+        "progressCharacters": [
+          "together"
         ]
       }
     ],
@@ -1094,46 +3004,39 @@
     "title": "Kenton 的沉船寻宝",
     "total": 7,
     "unit": "处",
-    "description": "收到 Kenton 的新一批潜点后，在地图选择船名。遗物和宝箱需要搜索；每艘船可以打捞多件。下列清单便于上岸前按船核对。",
-    "sourceUrl": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+    "description": "第一章 Island Dreams 的 Del Ocio 是教学潜点。正式七套另计，需找齐潜点中的每件宝物。完成前批潜点、交货并推进 Kenton 的联络任务，下一批坐标才会出现。",
+    "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
     "sourceName": "PowerPyx",
     "items": [
       {
-        "name": "Nuestra Señora del Ocio",
-        "location": "从 Key Lento 的 Island Dreams 码头向东北出海，越过小岛抵达教学潜点。沿礁谷游到木船的轮廓处。",
-        "sourceUrl": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures",
-        "note": "这处潜点共计十枚金币。第一章教学时先拿到的也计入。",
+        "name": "山猫潜点 · Bobcat Dive Site",
+        "region": "玛丽亚纳县",
+        "location": "从 Capri 向南出海。完成 Maritime Dispute 并向 Kenton 交付上一批宝物后，按他发来的潜点标记下潜。",
+        "mapId": "epave-1098982",
+        "sourceKey": "kenton-site-6",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+        "note": "本套共 6 件。潜入后装备金属探测器，按下方宝物清单逐件寻找。",
         "images": [
           {
-            "url": "/gtavi-cn/assets/discoveries/more-del-ocio-map.jpg",
-            "alt": "清空潜点后的地图卡片标出了 Del Ocio 与 Key Lento 的相对位置。",
-            "credit": "GTA BOOM",
-            "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
-          },
-          {
-            "url": "/gtavi-cn/assets/discoveries/more-del-ocio-dig.jpg",
-            "alt": "船壳东侧的沙地出现 Search 挖掘提示。",
-            "credit": "GTA BOOM",
-            "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
-          }
-        ],
-        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-del-ocio.html",
-        "videos": [
-          {
-            "title": "安逸圣母号",
-            "url": "https://www.bilibili.com/video/BV1Zesh62Eus/?p=3",
-            "bvid": "BV1Zesh62Eus",
-            "credit": "小莫Leo",
-            "page": 3
+            "url": "/gtavi-cn/assets/atlas-exploration/field/kenton-6-1.webp",
+            "alt": "Bobcat Dive Site · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
           }
         ]
       },
       {
         "name": "Nuestra Señora de la Noche",
         "location": "从 Key Lento 的尖端向东南驶出，找 Abismo Key 潜点以北的残骸。下潜后沿船舷寻木桶和渔网。",
-        "sourceUrl": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures",
-        "note": "共七件：烛台、龙纹烟斗、象牙圣像、锡制护手、紫色宝石、蛇纹石像及一枚染色金币。",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+        "note": "本套共 7 件。潜入后装备金属探测器，按下方宝物清单逐件寻找。",
         "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/kenton-2-1.webp",
+            "alt": "Nuestra Señora de la Noche · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
           {
             "url": "/gtavi-cn/assets/discoveries/more-wreck-map.jpg",
             "alt": "地图上的 La Noche 潜区及七件宝藏计数。",
@@ -1156,14 +3059,22 @@
             "credit": "黑白反转曲",
             "page": 1
           }
-        ]
+        ],
+        "mapId": "epave-1098976",
+        "sourceKey": "kenton-site-2"
       },
       {
         "name": "Nuestra Señora de la Ética Laxa",
         "location": "去 Abismo Key 外海、La Noche 以南的另一处残骸。船身中段的缺口和紫色海扇是识别点。",
-        "sourceUrl": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures",
-        "note": "共五件：鼻烟盒、受损金币、仪式用匙、金杯和金吊坠。",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+        "note": "本套共 5 件。潜入后装备金属探测器，按下方宝物清单逐件寻找。",
         "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/kenton-1-1.webp",
+            "alt": "Nuestra Señora de la Ética Laxa · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
           {
             "url": "/gtavi-cn/assets/discoveries/more-etica-laxa-map.jpg",
             "alt": "选中南侧的 Ética Laxa 潜区。",
@@ -1186,14 +3097,22 @@
             "credit": "黑白反转曲",
             "page": 1
           }
-        ]
+        ],
+        "mapId": "epave-1098975",
+        "sourceKey": "kenton-site-1"
       },
       {
         "name": "Nuestra Señora Lujuriosa",
         "location": "在 Key Lento 东南岛链的两座小岛之间抛锚。下水游到沉船西部的裸露船肋。",
-        "sourceUrl": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures",
-        "note": "共六件：仪式碗、仪式刀、金羊驼、金雕像、嵌玉酒杯与闪亮金币。",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+        "note": "本套共 6 件。潜入后装备金属探测器，按下方宝物清单逐件寻找。",
         "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/kenton-4-1.webp",
+            "alt": "Nuestra Señora Lujuriosa · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
           {
             "url": "/gtavi-cn/assets/discoveries/more-lujuriosa-map.jpg",
             "alt": "两座近海小岛之间选中的 Lujuriosa 潜区，卡片标有六件宝藏。",
@@ -1210,14 +3129,22 @@
             "credit": "黑白反转曲",
             "page": 1
           }
-        ]
+        ],
+        "mapId": "epave-1098978",
+        "sourceKey": "kenton-site-4"
       },
       {
         "name": "Urca de Cinco Torres",
         "location": "选 Key Lento 东南海域钩形岛东侧的潜区。下潜后，船体西侧有一排直立的船肋。",
-        "sourceUrl": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures",
-        "note": "共六件：仪式面具、仪式盘、金手套、嵌玉杯、锈蚀金币与项链。",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+        "note": "本套共 6 件。潜入后装备金属探测器，按下方宝物清单逐件寻找。",
         "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/kenton-3-1.webp",
+            "alt": "Urca de Cinco Torres · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
           {
             "url": "/gtavi-cn/assets/discoveries/more-torres-map.jpg",
             "alt": "Cinco Torres 的地图卡片与钩形小岛东侧的搜索区。",
@@ -1240,14 +3167,22 @@
             "credit": "黑白反转曲",
             "page": 1
           }
-        ]
+        ],
+        "mapId": "epave-1098977",
+        "sourceKey": "kenton-site-3"
       },
       {
         "name": "Urca de Santa Sierra",
         "location": "前往 Key Lento 以东较远的海域；沿标记游向残帆，再到船身北部寻找残木和宝箱。",
-        "sourceUrl": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures",
-        "note": "共六件：黄铜望远镜、分规、怀表、船钟、银酒壶与磨损金币。",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+        "note": "本套共 6 件。潜入后装备金属探测器，按下方宝物清单逐件寻找。",
         "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/kenton-5-1.webp",
+            "alt": "Urca de Santa Sierra · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
           {
             "url": "/gtavi-cn/assets/discoveries/more-sierra-map.jpg",
             "alt": "地图上位于远海的 Santa Sierra 潜区及其六件宝藏计数。",
@@ -1263,6 +3198,25 @@
             "bvid": "BV1Lzsh65EBu",
             "credit": "黑白反转曲",
             "page": 1
+          }
+        ],
+        "mapId": "epave-1098979",
+        "sourceKey": "kenton-site-5"
+      },
+      {
+        "name": "贝尔角海峡 · Belpoint Strait",
+        "region": "玛丽亚纳县",
+        "location": "从 Capri 朝西南一带的 Belpoint 海峡航行。收到 Kenton 最后一批坐标后，在海面取出潜水装备，下潜按图搜索。",
+        "mapId": "epave-1098981",
+        "sourceKey": "kenton-site-7",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+        "note": "本套共 5 件。潜入后装备金属探测器，按下方宝物清单逐件寻找。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/kenton-7-1.webp",
+            "alt": "Belpoint Strait · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
           }
         ]
       }
@@ -1282,15 +3236,27 @@
     "title": "水下发现",
     "total": 33,
     "unit": "处",
-    "description": "潜近遗址能触发一次水下发现；捡到同船的多枚金币不会把同一个地方变成多处发现。已定位的六处也属于 Kenton 寻宝，两个进度分别查看。",
-    "sourceUrl": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures",
-    "sourceName": "Push Square",
+    "description": "水下发现按抵达地点登记。带上潜水装备，在地图标点附近下潜靠近遗迹；可在游戏的「进度 → 收藏 → 探索」核对总数。",
+    "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+    "sourceName": "PowerPyx",
     "items": [
       {
-        "name": "Nuestra Señora del Ocio",
+        "name": "闲暇圣母号 · Nuestra Señora del Ocio",
         "location": "从 Key Lento 的 Island Dreams 码头向东北出海，越过小岛抵达教学潜点。沿礁谷游到木船的轮廓处。",
-        "sourceUrl": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
         "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-22-1.webp",
+            "alt": "闲暇圣母号 · Nuestra Señora del Ocio · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-22-2.webp",
+            "alt": "闲暇圣母号 · Nuestra Señora del Ocio · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
           {
             "url": "/gtavi-cn/assets/discoveries/more-del-ocio-map.jpg",
             "alt": "清空潜点后的地图卡片标出了 Del Ocio 与 Key Lento 的相对位置。",
@@ -1298,13 +3264,28 @@
             "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
           }
         ],
-        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-del-ocio.html"
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-del-ocio.html",
+        "mapId": "decouverte-sous-marine-1098951",
+        "sourceKey": "underwater-22",
+        "region": "玛丽亚纳县"
       },
       {
-        "name": "Nuestra Señora de la Noche",
+        "name": "夜之圣母号 · Nuestra Señora de la Noche",
         "location": "从 Key Lento 的尖端向东南驶出，找 Abismo Key 潜点以北的残骸。下潜后沿船舷寻木桶和渔网。",
-        "sourceUrl": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
         "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-06-1.webp",
+            "alt": "夜之圣母号 · Nuestra Señora de la Noche · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-06-2.webp",
+            "alt": "夜之圣母号 · Nuestra Señora de la Noche · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
           {
             "url": "/gtavi-cn/assets/discoveries/more-wreck-map.jpg",
             "alt": "地图上的 La Noche 潜区及七件宝藏计数。",
@@ -1312,13 +3293,28 @@
             "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
           }
         ],
-        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-la-noche.html"
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-la-noche.html",
+        "mapId": "decouverte-sous-marine-1098970",
+        "sourceKey": "underwater-06",
+        "region": "玛丽亚纳县"
       },
       {
-        "name": "Nuestra Señora de la Ética Laxa",
+        "name": "宽律圣母号 · Nuestra Señora de la Ética Laxa",
         "location": "去 Abismo Key 外海、La Noche 以南的另一处残骸。船身中段的缺口和紫色海扇是识别点。",
-        "sourceUrl": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
         "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-05-1.webp",
+            "alt": "宽律圣母号 · Nuestra Señora de la Ética Laxa · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-05-2.webp",
+            "alt": "宽律圣母号 · Nuestra Señora de la Ética Laxa · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
           {
             "url": "/gtavi-cn/assets/discoveries/more-etica-laxa-map.jpg",
             "alt": "选中南侧的 Ética Laxa 潜区。",
@@ -1326,13 +3322,28 @@
             "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
           }
         ],
-        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-etica-laxa.html"
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-etica-laxa.html",
+        "mapId": "decouverte-sous-marine-1098942",
+        "sourceKey": "underwater-05",
+        "region": "玛丽亚纳县"
       },
       {
-        "name": "Nuestra Señora Lujuriosa",
+        "name": "欲望圣母号 · Nuestra Señora Lujuriosa",
         "location": "在 Key Lento 东南岛链的两座小岛之间抛锚。下水游到沉船西部的裸露船肋。",
-        "sourceUrl": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
         "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-08-1.webp",
+            "alt": "欲望圣母号 · Nuestra Señora Lujuriosa · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-08-2.webp",
+            "alt": "欲望圣母号 · Nuestra Señora Lujuriosa · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
           {
             "url": "/gtavi-cn/assets/discoveries/more-lujuriosa-map.jpg",
             "alt": "两座近海小岛之间选中的 Lujuriosa 潜区，卡片标有六件宝藏。",
@@ -1340,13 +3351,28 @@
             "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
           }
         ],
-        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-lujuriosa.html"
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-lujuriosa.html",
+        "mapId": "decouverte-sous-marine-1098965",
+        "sourceKey": "underwater-08",
+        "region": "玛丽亚纳县"
       },
       {
-        "name": "Urca de Cinco Torres",
+        "name": "五塔号 · Urca de Cinco Torres",
         "location": "选 Key Lento 东南海域钩形岛东侧的潜区。下潜后，船体西侧有一排直立的船肋。",
-        "sourceUrl": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
         "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-09-1.webp",
+            "alt": "五塔号 · Urca de Cinco Torres · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-09-2.webp",
+            "alt": "五塔号 · Urca de Cinco Torres · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
           {
             "url": "/gtavi-cn/assets/discoveries/more-torres-map.jpg",
             "alt": "Cinco Torres 的地图卡片与钩形小岛东侧的搜索区。",
@@ -1354,13 +3380,28 @@
             "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
           }
         ],
-        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-cinco-torres.html"
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-cinco-torres.html",
+        "mapId": "decouverte-sous-marine-1098964",
+        "sourceKey": "underwater-09",
+        "region": "玛丽亚纳县"
       },
       {
-        "name": "Urca de Santa Sierra",
+        "name": "圣塞拉号 · Urca de Santa Sierra",
         "location": "前往 Key Lento 以东较远的海域；沿标记游向残帆，再到船身北部寻找残木和宝箱。",
-        "sourceUrl": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
         "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-11-1.webp",
+            "alt": "圣塞拉号 · Urca de Santa Sierra · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-11-2.webp",
+            "alt": "圣塞拉号 · Urca de Santa Sierra · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
           {
             "url": "/gtavi-cn/assets/discoveries/more-sierra-map.jpg",
             "alt": "地图上位于远海的 Santa Sierra 潜区及其六件宝藏计数。",
@@ -1368,7 +3409,604 @@
             "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
           }
         ],
-        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-santa-sierra.html"
+        "guideUrl": "/gtavi-cn/guides/collectibles/wreck-santa-sierra.html",
+        "mapId": "decouverte-sous-marine-1098968",
+        "sourceKey": "underwater-11",
+        "region": "玛丽亚纳县"
+      },
+      {
+        "name": "伯格设施 1 号 · Burg Facility 1",
+        "mapId": "decouverte-sous-marine-1098973",
+        "sourceKey": "underwater-01",
+        "region": "玛丽亚纳县",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+        "location": "以 Watson Bay 为参照，前往其西南侧的水下标记。对照下方地图，将船停在标点上方，潜入水中靠近伯格设施 1 号，直至游戏登记发现。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-01-1.webp",
+            "alt": "伯格设施 1 号 · Burg Facility 1 · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-01-2.webp",
+            "alt": "伯格设施 1 号 · Burg Facility 1 · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          }
+        ]
+      },
+      {
+        "name": "沉没的大帆船 · Wrecked Galleon",
+        "mapId": "decouverte-sous-marine-1098974",
+        "sourceKey": "underwater-02",
+        "region": "玛丽亚纳县",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+        "location": "以 Key Lento 为参照，前往其西南侧的水下标记。对照下方地图，将船停在标点上方，潜入水中靠近沉没的大帆船，直至游戏登记发现。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-02-1.webp",
+            "alt": "沉没的大帆船 · Wrecked Galleon · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-02-2.webp",
+            "alt": "沉没的大帆船 · Wrecked Galleon · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          }
+        ]
+      },
+      {
+        "name": "坠海的私人喷气机 · Downed Private Jet",
+        "mapId": "decouverte-sous-marine-1098972",
+        "sourceKey": "underwater-03",
+        "region": "玛丽亚纳县",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+        "location": "以 Key Lento 为参照，前往其西南侧的水下标记。对照下方地图，将船停在标点上方，潜入水中靠近坠海的私人喷气机，直至游戏登记发现。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-03-1.webp",
+            "alt": "坠海的私人喷气机 · Downed Private Jet · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-03-2.webp",
+            "alt": "坠海的私人喷气机 · Downed Private Jet · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          }
+        ]
+      },
+      {
+        "name": "珊瑚养殖场 · Coral Farm",
+        "mapId": "decouverte-sous-marine-1098971",
+        "sourceKey": "underwater-04",
+        "region": "玛丽亚纳县",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+        "location": "以 Key Lento 为参照，前往其西南侧的水下标记。对照下方地图，将船停在标点上方，潜入水中靠近珊瑚养殖场，直至游戏登记发现。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-04-1.webp",
+            "alt": "珊瑚养殖场 · Coral Farm · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-04-2.webp",
+            "alt": "珊瑚养殖场 · Coral Farm · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          }
+        ]
+      },
+      {
+        "name": "沉没的捕鱼船 · Sunken Fishing Vessel",
+        "mapId": "decouverte-sous-marine-1098967",
+        "sourceKey": "underwater-07",
+        "region": "玛丽亚纳县",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+        "location": "以 Key Lento 为参照，前往其南侧的水下标记。对照下方地图，将船停在标点上方，潜入水中靠近沉没的捕鱼船，直至游戏登记发现。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-07-1.webp",
+            "alt": "沉没的捕鱼船 · Sunken Fishing Vessel · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-07-2.webp",
+            "alt": "沉没的捕鱼船 · Sunken Fishing Vessel · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          }
+        ]
+      },
+      {
+        "name": "失事潜艇 · Wrecked Submarine",
+        "mapId": "decouverte-sous-marine-1098969",
+        "sourceKey": "underwater-10",
+        "region": "玛丽亚纳县",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+        "location": "以 Key Lento 为参照，前往其东南侧的水下标记。对照下方地图，将船停在标点上方，潜入水中靠近失事潜艇，直至游戏登记发现。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-10-1.webp",
+            "alt": "失事潜艇 · Wrecked Submarine · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-10-2.webp",
+            "alt": "失事潜艇 · Wrecked Submarine · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          }
+        ]
+      },
+      {
+        "name": "伯格设施 5 号 · Burg Facility 5",
+        "mapId": "decouverte-sous-marine-1098966",
+        "sourceKey": "underwater-12",
+        "region": "玛丽亚纳县",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+        "location": "以 Key Lento 为参照，前往其东南侧的水下标记。对照下方地图，将船停在标点上方，潜入水中靠近伯格设施 5 号，直至游戏登记发现。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-12-1.webp",
+            "alt": "伯格设施 5 号 · Burg Facility 5 · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-12-2.webp",
+            "alt": "伯格设施 5 号 · Burg Facility 5 · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          }
+        ]
+      },
+      {
+        "name": "沉没的客机 · Sunken Passenger Jet",
+        "mapId": "decouverte-sous-marine-1098963",
+        "sourceKey": "underwater-13",
+        "region": "玛丽亚纳县",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+        "location": "以 Key Lento 为参照，前往其东侧的水下标记。对照下方地图，将船停在标点上方，潜入水中靠近沉没的客机，直至游戏登记发现。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-13-1.webp",
+            "alt": "沉没的客机 · Sunken Passenger Jet · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-13-2.webp",
+            "alt": "沉没的客机 · Sunken Passenger Jet · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          }
+        ]
+      },
+      {
+        "name": "古老的沉船 · Old Shipwreck",
+        "mapId": "decouverte-sous-marine-1098962",
+        "sourceKey": "underwater-14",
+        "region": "玛丽亚纳县",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+        "location": "以 Key Lento 为参照，前往其东侧的水下标记。对照下方地图，将船停在标点上方，潜入水中靠近古老的沉船，直至游戏登记发现。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-14-1.webp",
+            "alt": "古老的沉船 · Old Shipwreck · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-14-2.webp",
+            "alt": "古老的沉船 · Old Shipwreck · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          }
+        ]
+      },
+      {
+        "name": "水下渔船 · Submerged Fishing Boat",
+        "mapId": "decouverte-sous-marine-1098961",
+        "sourceKey": "underwater-15",
+        "region": "玛丽亚纳县",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+        "location": "以 Key Lento 为参照，前往其东侧的水下标记。对照下方地图，将船停在标点上方，潜入水中靠近水下渔船，直至游戏登记发现。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-15-1.webp",
+            "alt": "水下渔船 · Submerged Fishing Boat · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-15-2.webp",
+            "alt": "水下渔船 · Submerged Fishing Boat · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          }
+        ]
+      },
+      {
+        "name": "货轮残骸 · Freighter Wreck",
+        "mapId": "decouverte-sous-marine-1098959",
+        "sourceKey": "underwater-16",
+        "region": "玛丽亚纳县",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+        "location": "以 Key Lento 为参照，前往其东侧的水下标记。对照下方地图，将船停在标点上方，潜入水中靠近货轮残骸，直至游戏登记发现。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-16-1.webp",
+            "alt": "货轮残骸 · Freighter Wreck · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-16-2.webp",
+            "alt": "货轮残骸 · Freighter Wreck · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          }
+        ]
+      },
+      {
+        "name": "坠海的直升机 · Sunken Helicopter",
+        "mapId": "decouverte-sous-marine-1098958",
+        "sourceKey": "underwater-17",
+        "region": "玛丽亚纳县",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+        "location": "以 Key Lento 为参照，前往其东侧的水下标记。对照下方地图，将船停在标点上方，潜入水中靠近坠海的直升机，直至游戏登记发现。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-17-1.webp",
+            "alt": "坠海的直升机 · Sunken Helicopter · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-17-2.webp",
+            "alt": "坠海的直升机 · Sunken Helicopter · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          }
+        ]
+      },
+      {
+        "name": "帆船残骸 · Wrecked Sailing Ship",
+        "mapId": "decouverte-sous-marine-1098956",
+        "sourceKey": "underwater-18",
+        "region": "玛丽亚纳县",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+        "location": "以 Key Lento 为参照，前往其东侧的水下标记。对照下方地图，将船停在标点上方，潜入水中靠近帆船残骸，直至游戏登记发现。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-18-1.webp",
+            "alt": "帆船残骸 · Wrecked Sailing Ship · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-18-2.webp",
+            "alt": "帆船残骸 · Wrecked Sailing Ship · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          }
+        ]
+      },
+      {
+        "name": "沉没的游艇 · Sunken Yacht",
+        "mapId": "decouverte-sous-marine-1098954",
+        "sourceKey": "underwater-19",
+        "region": "玛丽亚纳县",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+        "location": "以 Key Lento 为参照，前往其东侧的水下标记。对照下方地图，将船停在标点上方，潜入水中靠近沉没的游艇，直至游戏登记发现。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-19-1.webp",
+            "alt": "沉没的游艇 · Sunken Yacht · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-19-2.webp",
+            "alt": "沉没的游艇 · Sunken Yacht · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          }
+        ]
+      },
+      {
+        "name": "帆艇残骸 · Sailboat Wreck",
+        "mapId": "decouverte-sous-marine-1098953",
+        "sourceKey": "underwater-20",
+        "region": "玛丽亚纳县",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+        "location": "以 Key Lento 为参照，前往其东侧的水下标记。对照下方地图，将船停在标点上方，潜入水中靠近帆艇残骸，直至游戏登记发现。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-20-1.webp",
+            "alt": "帆艇残骸 · Sailboat Wreck · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-20-2.webp",
+            "alt": "帆艇残骸 · Sailboat Wreck · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          }
+        ]
+      },
+      {
+        "name": "坠海的战斗机 · Sunken Fighter Plane",
+        "mapId": "decouverte-sous-marine-1098952",
+        "sourceKey": "underwater-21",
+        "region": "玛丽亚纳县",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+        "location": "以 Key Lento 为参照，前往其东侧的水下标记。对照下方地图，将船停在标点上方，潜入水中靠近坠海的战斗机，直至游戏登记发现。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-21-1.webp",
+            "alt": "坠海的战斗机 · Sunken Fighter Plane · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-21-2.webp",
+            "alt": "坠海的战斗机 · Sunken Fighter Plane · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          }
+        ]
+      },
+      {
+        "name": "水下旅馆 · Underwater Hotel",
+        "mapId": "decouverte-sous-marine-1098960",
+        "sourceKey": "underwater-23",
+        "region": "玛丽亚纳县",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+        "location": "以 Key Lento 为参照，前往其西南侧的水下标记。对照下方地图，将船停在标点上方，潜入水中靠近水下旅馆，直至游戏登记发现。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-23-1.webp",
+            "alt": "水下旅馆 · Underwater Hotel · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-23-2.webp",
+            "alt": "水下旅馆 · Underwater Hotel · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          }
+        ]
+      },
+      {
+        "name": "电车人工礁 · Trolley Car Reefs",
+        "mapId": "decouverte-sous-marine-1098957",
+        "sourceKey": "underwater-24",
+        "region": "玛丽亚纳县",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+        "location": "以 Gambit Bay 为参照，前往其西侧的水下标记。对照下方地图，将船停在标点上方，潜入水中靠近电车人工礁，直至游戏登记发现。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-24-1.webp",
+            "alt": "电车人工礁 · Trolley Car Reefs · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-24-2.webp",
+            "alt": "电车人工礁 · Trolley Car Reefs · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          }
+        ]
+      },
+      {
+        "name": "伯格设施 4 号 · Burg Facility 4",
+        "mapId": "decouverte-sous-marine-1098955",
+        "sourceKey": "underwater-25",
+        "region": "玛丽亚纳县",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+        "location": "以 Watson Bay 为参照，前往其西南侧的水下标记。对照下方地图，将船停在标点上方，潜入水中靠近伯格设施 4 号，直至游戏登记发现。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-25-1.webp",
+            "alt": "伯格设施 4 号 · Burg Facility 4 · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-25-2.webp",
+            "alt": "伯格设施 4 号 · Burg Facility 4 · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          }
+        ]
+      },
+      {
+        "name": "莱昂尼达湾遗骸 · Leonida Bay Carcass",
+        "mapId": "decouverte-sous-marine-1098950",
+        "sourceKey": "underwater-26",
+        "region": "玛丽亚纳县",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+        "location": "以 Watson Bay 为参照，前往其西侧的水下标记。对照下方地图，将船停在标点上方，潜入水中靠近莱昂尼达湾遗骸，直至游戏登记发现。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-26-1.webp",
+            "alt": "莱昂尼达湾遗骸 · Leonida Bay Carcass · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-26-2.webp",
+            "alt": "莱昂尼达湾遗骸 · Leonida Bay Carcass · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          }
+        ]
+      },
+      {
+        "name": "山猫岛遗骸 · Bobcat Key Carcass",
+        "mapId": "decouverte-sous-marine-1098948",
+        "sourceKey": "underwater-27",
+        "region": "玛丽亚纳县",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+        "location": "以 Watson Bay 为参照，前往其西侧的水下标记。对照下方地图，将船停在标点上方，潜入水中靠近山猫岛遗骸，直至游戏登记发现。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-27-1.webp",
+            "alt": "山猫岛遗骸 · Bobcat Key Carcass · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-27-2.webp",
+            "alt": "山猫岛遗骸 · Bobcat Key Carcass · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          }
+        ]
+      },
+      {
+        "name": "水生动物骸骨 · Aquatic Bones",
+        "mapId": "decouverte-sous-marine-1098949",
+        "sourceKey": "underwater-28",
+        "region": "玛丽亚纳县",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+        "location": "以 Capri 为参照，前往其南侧的水下标记。对照下方地图，将船停在标点上方，潜入水中靠近水生动物骸骨，直至游戏登记发现。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-28-1.webp",
+            "alt": "水生动物骸骨 · Aquatic Bones · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-28-2.webp",
+            "alt": "水生动物骸骨 · Aquatic Bones · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          }
+        ]
+      },
+      {
+        "name": "卡普里湾遗骸 · Capri Sound Carcass",
+        "mapId": "decouverte-sous-marine-1098946",
+        "sourceKey": "underwater-29",
+        "region": "玛丽亚纳县",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+        "location": "以 Capri 为参照，前往其西南侧的水下标记。对照下方地图，将船停在标点上方，潜入水中靠近卡普里湾遗骸，直至游戏登记发现。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-29-1.webp",
+            "alt": "卡普里湾遗骸 · Capri Sound Carcass · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-29-2.webp",
+            "alt": "卡普里湾遗骸 · Capri Sound Carcass · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          }
+        ]
+      },
+      {
+        "name": "伯格设施 3 号 · Burg Facility 3",
+        "mapId": "decouverte-sous-marine-1098945",
+        "sourceKey": "underwater-30",
+        "region": "凯利县",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+        "location": "以 Wild Hog Point 为参照，前往其西侧的水下标记。对照下方地图，将船停在标点上方，潜入水中靠近伯格设施 3 号，直至游戏登记发现。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-30-1.webp",
+            "alt": "伯格设施 3 号 · Burg Facility 3 · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-30-2.webp",
+            "alt": "伯格设施 3 号 · Burg Facility 3 · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          }
+        ]
+      },
+      {
+        "name": "自拍环 · Selfie Circle",
+        "mapId": "decouverte-sous-marine-1098944",
+        "sourceKey": "underwater-31",
+        "region": "凯利县",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+        "location": "以 Wild Hog Point 为参照，前往其西南侧的水下标记。对照下方地图，将船停在标点上方，潜入水中靠近自拍环，直至游戏登记发现。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-31-1.webp",
+            "alt": "自拍环 · Selfie Circle · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-31-2.webp",
+            "alt": "自拍环 · Selfie Circle · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          }
+        ]
+      },
+      {
+        "name": "海怪雕像 · Kraken Sculpture",
+        "mapId": "decouverte-sous-marine-1098947",
+        "sourceKey": "underwater-32",
+        "region": "维斯戴尔县",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+        "location": "以 Ocean Beach 为参照，前往其南侧的水下标记。对照下方地图，将船停在标点上方，潜入水中靠近海怪雕像，直至游戏登记发现。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-32-1.webp",
+            "alt": "海怪雕像 · Kraken Sculpture · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-32-2.webp",
+            "alt": "海怪雕像 · Kraken Sculpture · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          }
+        ]
+      },
+      {
+        "name": "伯格设施 2 号 · Burg Facility 2",
+        "mapId": "decouverte-sous-marine-1098943",
+        "sourceKey": "underwater-33",
+        "region": "莱昂纳德县",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+        "location": "以 Waning Sands 为参照，前往其东北侧的水下标记。对照下方地图，将船停在标点上方，潜入水中靠近伯格设施 2 号，直至游戏登记发现。",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-33-1.webp",
+            "alt": "伯格设施 2 号 · Burg Facility 2 · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/under-33-2.webp",
+            "alt": "伯格设施 2 号 · Burg Facility 2 · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+          }
+        ]
       }
     ],
     "videos": [
@@ -1386,7 +4024,7 @@
     "title": "隐藏歌单",
     "total": 2,
     "unit": "套",
-    "description": "用手机扫描海报后，可在车载电台或耳机中打开歌单。第一套收集四张，第二套扫描一张；详情页有五张海报各自的现场图。",
+    "description": "用手机的 WAiNK 应用扫描海报。The Sniper of La Perle 需要找到四家店的海报，各张可单独勾选。The Vault Radio 扫描夜店入口接待处对面的红色海报就能解锁。",
     "sourceUrl": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/",
     "sourceName": "PowerPyx",
     "items": [
@@ -1420,12 +4058,30 @@
             "sourceUrl": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/"
           }
         ],
-        "guideUrl": "/gtavi-cn/guides/collectibles/la-perle-sniper-playlist.html"
+        "guideUrl": "/gtavi-cn/guides/collectibles/la-perle-sniper-playlist.html",
+        "progressPosters": [
+          {
+            "id": "playlist-003",
+            "label": "Aunt Zola’s Soul Food 收银台"
+          },
+          {
+            "id": "playlist-002",
+            "label": "TWA Ponya Tattoo 入口桌"
+          },
+          {
+            "id": "playlist-001",
+            "label": "Drip Drops 柜台"
+          },
+          {
+            "id": "playlist-004",
+            "label": "Jack of Hearts 二楼录音间"
+          }
+        ]
       },
       {
         "name": "The Vault Radio",
-        "location": "进 Downtown 的 The Vault 夜店，在门厅举起手机扫描墙上的红色海报。",
-        "sourceUrl": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/",
+        "location": "进入 Downtown 的 The Vault 夜店，在入口接待处对面扫描墙上的红色海报。扫描完成后，打开车载电台或耳机就能收听。",
+        "sourceUrl": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-playlists/",
         "images": [
           {
             "url": "/gtavi-cn/assets/discoveries/collect-playlists-18.jpg",
@@ -1440,7 +4096,14 @@
             "sourceUrl": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/"
           }
         ],
-        "guideUrl": "/gtavi-cn/guides/collectibles/downtown-vault-radio.html"
+        "guideUrl": "/gtavi-cn/guides/collectibles/downtown-vault-radio.html",
+        "progressPosters": [
+          {
+            "id": "playlist-005",
+            "label": "The Vault 入口接待处对面的红色海报"
+          }
+        ],
+        "note": "社区地图另外标出了 DJ 台后方走廊和楼梯顶的两张同主题海报。入口这张有实机验证，扫描一次即可完成本歌单。"
       }
     ],
     "videos": [

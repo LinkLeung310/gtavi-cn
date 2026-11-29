@@ -610,125 +610,669 @@
   },
   {
     "id": "luxury-watches",
-    "title": "可拾取的豪华腕表",
+    "title": "可收集的豪华腕表",
     "total": 34,
     "unit": "款",
-    "description": "在「进度 → 收藏 → 已发现的造型」查看 Luxury Watches。靠近可拿取的表时，画面会出现金色标志。按表款统计，同款在不同据点出现时合并列出。",
-    "sourceName": "Gamerch、PowerPyx 与 GTA 6 Map",
-    "sourceUrl": "https://gamerch.com/gta6/1034772",
+    "description": "游戏「已发现的造型」共列出 34 款腕表，同系列的不同配色分别计数。每条列出对应建筑、可拾取的位置或人物事件，并附位置图和实机视频。",
+    "sourceName": "Warp Pipes · Perfect Score · Palm Underworld",
+    "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches",
     "items": [
       {
-        "name": "Crowex Octane ‘Orca’",
-        "location": "Port Gellhorn 的 Kingpin Bowling 保龄球馆。穿过球道到东南侧办公室，找角落的小桌。",
-        "sourceUrl": "https://www.powerpyx.com/gta-6-hit-kingpin-bowling-walkthrough/",
-        "mapUrl": "https://gta6tracker.org/l/kingpin-bowling",
+        "name": "Crowex Octane 'Orca' · 铂金",
+        "region": "Port Gellhorn",
+        "sourceKey": "lw-crowex-octane-orca-platinum",
+        "mapId": "lw-crowex-octane-orca-platinum",
+        "location": "进入 Kingpin Bowling，穿过球道到南侧办公室，检查东门旁的小圆桌。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-crowex-octane-orca-platinum",
         "images": [
           {
             "url": "/gtavi-cn/assets/atlas-extras/watch-kingpin-office.webp",
             "alt": "Kingpin Bowling 办公室寻表位置。",
             "credit": "PowerPyx",
             "sourceUrl": "https://www.powerpyx.com/gta-6-hit-kingpin-bowling-walkthrough/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-crowex-octane-orca-platinum.webp",
+            "alt": "Port Gellhorn · Crowex Octane 'Orca' · 铂金，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-crowex-octane-orca-platinum"
           }
-        ]
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=388s",
+        "videoCredit": "Perfect Score"
       },
       {
-        "name": "Crowex Octane ‘Elite’",
-        "location": "Palmer Fishing Warehouse，La Polilla Negra 的渔业仓库。到据点后查看任务资产清单，寻找带金色标志的腕表。",
-        "sourceUrl": "https://gamerch.com/gta6/1034772",
-        "mapUrl": "https://gta6tracker.org/l/palmer-fishing-warehouse",
+        "name": "Crowex Octane 'Elite' 'Bobby Ambrose' · 黄金",
+        "region": "Bobcat Key",
+        "sourceKey": "lw-crowex-octane-elite-bobby-ambrose-gold",
+        "mapId": "lw-crowex-octane-elite-bobby-ambrose-gold",
+        "location": "到 Bobcat Key 南端的 Palmer Fishing Warehouse。上楼走进办公室，腕表在矮茶几上。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-crowex-octane-elite-bobby-ambrose-gold",
         "images": [
           {
             "url": "/gtavi-cn/assets/atlas-extras/watch-palmer-fishing-warehouse.webp",
             "alt": "Palmer Fishing Warehouse 的据点地图，腕表是该据点的贵重物品。",
             "credit": "PowerPyx",
             "sourceUrl": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-crowex-octane-elite-bobby-ambrose-gold.webp",
+            "alt": "Bobcat Key · Crowex Octane 'Elite' 'Bobby Ambrose' · 黄金，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-crowex-octane-elite-bobby-ambrose-gold"
           }
-        ]
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=81s",
+        "videoCredit": "Perfect Score"
       },
       {
-        "name": "B&G Ark Royal Quantum",
-        "location": "前往 La Polilla Negra 在 Watson Bay 的安全屋，在据点贵重物品中找这款表。",
-        "sourceUrl": "https://gamerch.com/gta6/1034772",
-        "mapUrl": "https://gta6tracker.org/l/watson-bay-safehouse",
+        "name": "B&G Ark Royal Quantum · 黑色",
+        "region": "Watson Bay",
+        "sourceKey": "lw-b-g-ark-royal-quantum-black",
+        "mapId": "lw-b-g-ark-royal-quantum-black",
+        "location": "进入 La Polilla Negra 在 Watson Bay 的高脚安全屋。上二楼，在主房间监控屏前的桌上找。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-b-g-ark-royal-quantum-black",
         "images": [
           {
             "url": "/gtavi-cn/assets/atlas-extras/watch-watson-bay-safehouse.webp",
             "alt": "Watson Bay Safehouse 的据点地图，腕表是该据点的贵重物品。",
             "credit": "PowerPyx",
             "sourceUrl": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-b-g-ark-royal-quantum-black.webp",
+            "alt": "Watson Bay · B&G Ark Royal Quantum · 黑色，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-b-g-ark-royal-quantum-black"
           }
-        ]
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=53s",
+        "videoCredit": "Perfect Score"
       },
       {
-        "name": "Crowex Ambassador",
-        "location": "前往 Guardia 兄弟的 Casa Guardia 据点。地图上的据点信息列有 Ambassador 腕表。",
-        "sourceUrl": "https://gamerch.com/gta6/1034772",
-        "mapUrl": "https://gta6tracker.org/l/casa-guardia",
+        "name": "Crowex Ambassador · 黄金",
+        "region": "Little Cuba",
+        "sourceKey": "lw-crowex-ambassador-gold",
+        "mapId": "lw-crowex-ambassador-gold",
+        "location": "去 NW 3rd Ave 附近的 Casa Guardia，沿旋梯向上到三楼室内阳台，腕表在北端桌上。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-crowex-ambassador-gold",
         "images": [
           {
             "url": "/gtavi-cn/assets/atlas-extras/watch-casa-guardia.webp",
             "alt": "Casa Guardia 的据点地图，腕表是该据点的贵重物品。",
             "credit": "PowerPyx",
             "sourceUrl": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-crowex-ambassador-gold.webp",
+            "alt": "Little Cuba · Crowex Ambassador · 黄金，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-crowex-ambassador-gold"
           }
-        ]
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=1205s",
+        "videoCredit": "Perfect Score"
       },
       {
-        "name": "B&G Ark Royal Ashore",
-        "location": "两个据点列有同一表款。可去 Southside Trap House，也可到 Guardia 兄弟的 Saber Shipping Facility。",
-        "sourceUrl": "https://gta6tracker.org/l/saber-shipping-facility",
-        "mapUrl": "https://gta6tracker.org/l/southside-trap-house",
+        "name": "B&G Ark Royal Ashore · 玫瑰金",
+        "region": "Southside",
+        "sourceKey": "lw-b-g-ark-royal-ashore-rose",
+        "mapId": "lw-b-g-ark-royal-ashore-rose",
+        "location": "在 SW 3rd Ave 的 Xero 洗车场旁找 Southside Trap House。推开后面的纱门，腕表在厨房台面上。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-b-g-ark-royal-ashore-rose",
         "images": [
           {
-            "url": "/gtavi-cn/assets/atlas-extras/watch-southside-trap-house.webp",
-            "alt": "Southside Trap House 的据点地图，腕表是该据点的贵重物品。",
-            "credit": "PowerPyx",
-            "sourceUrl": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/"
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-b-g-ark-royal-ashore-rose.webp",
+            "alt": "Southside · B&G Ark Royal Ashore · 玫瑰金，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-b-g-ark-royal-ashore-rose"
           }
-        ]
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=1664s",
+        "videoCredit": "Perfect Score"
       },
       {
-        "name": "Crowex Octane ‘Midas’",
-        "location": "目标是 Leonida Carrier Warehouse 的贵重物品。进入货运仓库，在现场查看金色拾取提示。",
-        "sourceUrl": "https://gamerch.com/gta6/1034772",
-        "mapUrl": "https://gta6tracker.org/l/leonida-carrier-warehouse",
+        "name": "Crowex Octane 'Midas' · 镶钻黄金",
+        "region": "Balsero",
+        "sourceKey": "lw-crowex-octane-midas-diamonds-gold",
+        "mapId": "lw-crowex-octane-midas-diamonds-gold",
+        "location": "进 Leonida Carrier Warehouse 的西侧车库门，到车库办公室找办公桌。东南外墙的梯子也能通到屋顶入口。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-crowex-octane-midas-diamonds-gold",
         "images": [
           {
             "url": "/gtavi-cn/assets/atlas-extras/watch-leonida-carrier-warehouse.webp",
             "alt": "Leonida Carrier Warehouse 的据点地图，腕表是该据点的贵重物品。",
             "credit": "PowerPyx",
             "sourceUrl": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-crowex-octane-midas-diamonds-gold.webp",
+            "alt": "Balsero · Crowex Octane 'Midas' · 镶钻黄金，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-crowex-octane-midas-diamonds-gold"
           }
-        ]
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=1468s",
+        "videoCredit": "Perfect Score"
       },
       {
-        "name": "Novak Laurent Alcazar",
-        "location": "Key Lento 的 Dolphin Dr 派对屋。走外楼梯从楼上进，左手第一间卧室的窗前桌上有表，同一房间还能读到《Pêche》。",
-        "sourceUrl": "https://www.pushsquare.com/guides/gta-6-key-lento-collectibles-and-secrets-walkthrough",
+        "name": "Novak Laurent Alcázar · 精钢与鲑红色",
+        "region": "Key Lento",
+        "sourceKey": "lw-novak-laurent-alcazar-steel-opaline-salmon",
+        "mapId": "lw-novak-laurent-alcazar-steel-opaline-salmon",
+        "location": "在 Dolphin Dr 找黄色派对屋。沿屋外楼梯上去，进左边第一间卧室，检查靠窗的桌子。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-novak-laurent-alcazar-steel-opaline-salmon",
         "images": [
           {
             "url": "/gtavi-cn/assets/atlas-extras/watch-alcazar.webp",
             "alt": "寻路顺序示意，Dolphin Dr 北段，找到聚会过后的住宅，然后屋外楼梯，上楼后走进左侧第一间卧室，然后窗前桌，拿走桌上的腕表。",
             "credit": "本站制图 · 据 Push Square",
             "sourceUrl": "https://www.pushsquare.com/guides/gta-6-key-lento-collectibles-and-secrets-walkthrough"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-novak-laurent-alcazar-steel-opaline-salmon.webp",
+            "alt": "Key Lento · Novak Laurent Alcázar · 精钢与鲑红色，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-novak-laurent-alcazar-steel-opaline-salmon"
           }
-        ]
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30",
+        "videoCredit": "Perfect Score"
       },
       {
-        "name": "Novak Laurent Argonaut",
-        "location": "Kamar Devon Community Center 属于 PTT Youngin$。据点贵重物品清单列有这款表和一把手枪，腕表单独记录。",
-        "sourceUrl": "https://gta6tracker.org/l/kamar-devon-community-center",
-        "mapUrl": "https://gta6tracker.org/l/kamar-devon-community-center",
+        "name": "Novak Laurent Argonaut · 珠宝彩镶",
+        "region": "Southside",
+        "sourceKey": "lw-novak-laurent-argonaut-bijoux-fantaisie",
+        "mapId": "lw-novak-laurent-argonaut-bijoux-fantaisie",
+        "location": "从 Kamar Devon Community Center 正门进入，看门旁放着电视和游戏机的桌子。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-novak-laurent-argonaut-bijoux-fantaisie",
         "images": [
           {
             "url": "/gtavi-cn/assets/atlas-extras/watch-kamar-devon-community-center.webp",
             "alt": "Kamar Devon Community Center 的据点地图，腕表是该据点的贵重物品。",
             "credit": "PowerPyx",
             "sourceUrl": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-novak-laurent-argonaut-bijoux-fantaisie.webp",
+            "alt": "Southside · Novak Laurent Argonaut · 珠宝彩镶，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-novak-laurent-argonaut-bijoux-fantaisie"
           }
-        ]
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=1639s",
+        "videoCredit": "Perfect Score"
+      },
+      {
+        "name": "B&G Ark Royal Quantum · 海军蓝",
+        "region": "Leaf Links",
+        "sourceKey": "lw-b-g-ark-royal-quantum-navy",
+        "mapId": "lw-b-g-ark-royal-quantum-navy",
+        "location": "去 Leaf Links 东侧的 Delamore Dr 找临近桥头的大宅。进入侧面车库，检查角落的柜子。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-b-g-ark-royal-quantum-navy",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-b-g-ark-royal-quantum-navy.webp",
+            "alt": "Leaf Links · B&G Ark Royal Quantum · 海军蓝，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-b-g-ark-royal-quantum-navy"
+          }
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=663s",
+        "videoCredit": "Perfect Score"
+      },
+      {
+        "name": "Crowex Octane 'Kaleidoscope' · 蓝宝石与黄金",
+        "region": "Casanova Island",
+        "sourceKey": "lw-crowex-octane-kaleidoscope-sapphires-gold",
+        "mapId": "lw-crowex-octane-kaleidoscope-sapphires-gold",
+        "location": "沿 Rialto Cswy 前往岛北的白绿临水别墅。在楼上卧室、通往阳台的门旁找圆桌。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-crowex-octane-kaleidoscope-sapphires-gold",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-crowex-octane-kaleidoscope-sapphires-gold.webp",
+            "alt": "Casanova Island · Crowex Octane 'Kaleidoscope' · 蓝宝石与黄金，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-crowex-octane-kaleidoscope-sapphires-gold"
+          }
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=696s",
+        "videoCredit": "Perfect Score"
+      },
+      {
+        "name": "B&G Ark Royal Ashore Chronograph · 玫瑰金",
+        "region": "Vespucci Island",
+        "sourceKey": "lw-b-g-ark-royal-ashore-chronograph-rose",
+        "mapId": "lw-b-g-ark-royal-ashore-chronograph-rose",
+        "location": "沿 Neptune Cir 找东南岸的白色现代别墅。上楼进卧室，检查房间里的桌子。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-b-g-ark-royal-ashore-chronograph-rose",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-b-g-ark-royal-ashore-chronograph-rose.webp",
+            "alt": "Vespucci Island · B&G Ark Royal Ashore Chronograph · 玫瑰金，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-b-g-ark-royal-ashore-chronograph-rose"
+          }
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=738s",
+        "videoCredit": "Perfect Score"
+      },
+      {
+        "name": "Crowex Ambassador · 镶钻黄金",
+        "region": "Vespucci Island",
+        "sourceKey": "lw-crowex-ambassador-diamonds-gold",
+        "mapId": "lw-crowex-ambassador-diamonds-gold",
+        "location": "沿 Neptune Cir 到西北端的白色、蓝绿色别墅。走上楼，在床对面的电视柜一角找。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-crowex-ambassador-diamonds-gold",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-crowex-ambassador-diamonds-gold.webp",
+            "alt": "Vespucci Island · Crowex Ambassador · 镶钻黄金，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-crowex-ambassador-diamonds-gold"
+          }
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=784s",
+        "videoCredit": "Perfect Score"
+      },
+      {
+        "name": "Crowex Submerge 'Ratface' · 精钢与黑色",
+        "region": "Ocean Beach",
+        "sourceKey": "lw-crowex-submerge-ratface-steel-black",
+        "mapId": "lw-crowex-submerge-ratface-steel-black",
+        "location": "找到 Koko Blvd 的 Luxx Artemis Heights，上顶楼露台，检查沙发旁堆着购物袋的位置。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-crowex-submerge-ratface-steel-black",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-crowex-submerge-ratface-steel-black.webp",
+            "alt": "Ocean Beach · Crowex Submerge 'Ratface' · 精钢与黑色，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-crowex-submerge-ratface-steel-black"
+          }
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=826s",
+        "videoCredit": "Perfect Score"
+      },
+      {
+        "name": "Novak Laurent Haute Grandeur · 铂金与绿色漆面",
+        "region": "Ocean Beach",
+        "sourceKey": "lw-novak-laurent-haute-grandeur-platinum-lacquered-green",
+        "mapId": "lw-novak-laurent-haute-grandeur-platinum-lacquered-green",
+        "location": "前往 Koko Blvd 的 Condatis 大楼，在屋顶露台上查看小型 L 形沙发。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-novak-laurent-haute-grandeur-platinum-lacquered-green",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-novak-laurent-haute-grandeur-platinum-lacquered-green.webp",
+            "alt": "Ocean Beach · Novak Laurent Haute Grandeur · 铂金与绿色漆面，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-novak-laurent-haute-grandeur-platinum-lacquered-green"
+          }
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=893s",
+        "videoCredit": "Perfect Score"
+      },
+      {
+        "name": "B&G Ark Royal Ashore Chronograph 'Charlie' · 海雾色",
+        "region": "Dalton Island",
+        "sourceKey": "lw-b-g-ark-royal-ashore-chronograph-charlie-ocean-fog",
+        "mapId": "lw-b-g-ark-royal-ashore-chronograph-charlie-ocean-fog",
+        "location": "到岛东南沙滩的 Catterline Residence 附近，从躺椅往灌木里走，寻找藏起来的营地。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-b-g-ark-royal-ashore-chronograph-charlie-ocean-fog",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-b-g-ark-royal-ashore-chronograph-charlie-ocean-fog.webp",
+            "alt": "Dalton Island · B&G Ark Royal Ashore Chronograph 'Charlie' · 海雾色，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-b-g-ark-royal-ashore-chronograph-charlie-ocean-fog"
+          }
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=947s",
+        "videoCredit": "Perfect Score"
+      },
+      {
+        "name": "Crowex Ambassador · 玫瑰金",
+        "region": "Port Vice City",
+        "sourceKey": "lw-crowex-ambassador-rose-gold",
+        "mapId": "lw-crowex-ambassador-rose-gold",
+        "location": "到港区西北端 E 航站楼，进入行李间，找屋子中央的桌子。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-crowex-ambassador-rose-gold",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-crowex-ambassador-rose-gold.webp",
+            "alt": "Port Vice City · Crowex Ambassador · 玫瑰金，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-crowex-ambassador-rose-gold"
+          }
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=980s",
+        "videoCredit": "Perfect Score"
+      },
+      {
+        "name": "Crowex Ambassador 'Breakfast' · 铂金",
+        "region": "Crosstown",
+        "sourceKey": "lw-crowex-ambassador-breakfast-platinum",
+        "mapId": "lw-crowex-ambassador-breakfast-platinum",
+        "location": "沿 NW 8th St 找挂广告牌的废弃 Marbelle Hotel。到一楼深处的楼梯间，打开保险柜，密码为 955214。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-crowex-ambassador-breakfast-platinum",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-crowex-ambassador-breakfast-platinum.webp",
+            "alt": "Crosstown · Crowex Ambassador 'Breakfast' · 铂金，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-crowex-ambassador-breakfast-platinum"
+          }
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=1033s",
+        "videoCredit": "Perfect Score"
+      },
+      {
+        "name": "Novak Laurent Argonaut · 玫瑰金",
+        "region": "Rockridge",
+        "sourceKey": "lw-novak-laurent-argonaut-rose-gold",
+        "mapId": "lw-novak-laurent-argonaut-rose-gold",
+        "location": "在 NW 8th St 找黄色的 Augie’s Accounting Solutions。绕到前台后面的主办公室，打开柜子上的保险箱。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-novak-laurent-argonaut-rose-gold",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-novak-laurent-argonaut-rose-gold.webp",
+            "alt": "Rockridge · Novak Laurent Argonaut · 玫瑰金，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-novak-laurent-argonaut-rose-gold"
+          }
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=1163s",
+        "videoCredit": "Perfect Score"
+      },
+      {
+        "name": "Novak Laurent Haute Grandeur · 黄金与蛋白石白",
+        "region": "Little Cuba",
+        "sourceKey": "lw-novak-laurent-haute-grandeur-yellow-gold-opaline-white",
+        "mapId": "lw-novak-laurent-haute-grandeur-yellow-gold-opaline-white",
+        "location": "在 NW 3rd St 与 NW 4th Ave 的蓝色 Farmacia Tu Salud 旁进左侧公寓，打开卧室床头柜上的保险箱。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-novak-laurent-haute-grandeur-yellow-gold-opaline-white",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-novak-laurent-haute-grandeur-yellow-gold-opaline-white.webp",
+            "alt": "Little Cuba · Novak Laurent Haute Grandeur · 黄金与蛋白石白，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-novak-laurent-haute-grandeur-yellow-gold-opaline-white"
+          }
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=1264s",
+        "videoCredit": "Perfect Score"
+      },
+      {
+        "name": "B&G Ark Royal Ashore 'Crystal Meth' · 水晶蓝",
+        "region": "Balsero",
+        "sourceKey": "lw-b-g-ark-royal-ashore-crystal-meth-crystal-seas",
+        "mapId": "lw-b-g-ark-royal-ashore-crystal-meth-crystal-seas",
+        "location": "去 Westbrook Drive 附近的 Saber Shipping Facility。从屋顶入口下到楼上办公室，在靠墙的柜子上找。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-b-g-ark-royal-ashore-crystal-meth-crystal-seas",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-b-g-ark-royal-ashore-crystal-meth-crystal-seas.webp",
+            "alt": "Balsero · B&G Ark Royal Ashore 'Crystal Meth' · 水晶蓝，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-b-g-ark-royal-ashore-crystal-meth-crystal-seas"
+          }
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=1313s",
+        "videoCredit": "Perfect Score"
+      },
+      {
+        "name": "Crowex Submerge · 黄金与绿色",
+        "region": "Salton",
+        "sourceKey": "lw-crowex-submerge-yellow-gold-green",
+        "mapId": "lw-crowex-submerge-yellow-gold-green",
+        "location": "在 Ammu-Nation 以南的 Levelheaded Machining 进入后方储物间，找到 Domestobot。对机器人做出游戏中的竖中指手势，打开它的暗格取表。",
+        "sourceUrl": "https://intoindiegames.com/walkthroughs/tips-tricks/grand-theft-auto-6-gta6-domestobot-easter-egg/",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-crowex-submerge-yellow-gold-green.webp",
+            "alt": "Salton · Crowex Submerge · 黄金与绿色，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-crowex-submerge-yellow-gold-green"
+          }
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=1369s",
+        "videoCredit": "Perfect Score"
+      },
+      {
+        "name": "Crowex Octane 'Plutus' · 铂金",
+        "region": "VCIA 东侧",
+        "sourceKey": "lw-crowex-octane-plutus-platinum",
+        "mapId": "lw-crowex-octane-plutus-platinum",
+        "location": "进 Park Apartments，上到顶层，在走廊右侧靠里的一户找卧室梳妆台。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-crowex-octane-plutus-platinum",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-crowex-octane-plutus-platinum.webp",
+            "alt": "VCIA 东侧 · Crowex Octane 'Plutus' · 铂金，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-crowex-octane-plutus-platinum"
+          }
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=1531s",
+        "videoCredit": "Perfect Score"
+      },
+      {
+        "name": "B&G Ark Royal Ashore Commodore · 战舰灰",
+        "region": "VCIA 机场",
+        "sourceKey": "lw-b-g-ark-royal-ashore-commodore-battleship",
+        "mapId": "lw-b-g-ark-royal-ashore-commodore-battleship",
+        "location": "进机场航站楼，寻找 Lost & Found 失物招领处，腕表在柜台后方房间中央的桌上。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-b-g-ark-royal-ashore-commodore-battleship",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-b-g-ark-royal-ashore-commodore-battleship.webp",
+            "alt": "VCIA 机场 · B&G Ark Royal Ashore Commodore · 战舰灰，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-b-g-ark-royal-ashore-commodore-battleship"
+          }
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=1593s",
+        "videoCredit": "Perfect Score"
+      },
+      {
+        "name": "Novak Laurent Argonaut · 高级彩镶",
+        "region": "Catalan Key",
+        "sourceKey": "lw-novak-laurent-argonaut-haute-fantaisie",
+        "mapId": "lw-novak-laurent-argonaut-haute-fantaisie",
+        "location": "沿 Ocean Sound Rd 到尽头的泳池别墅，走到屋后上层阳台，检查户外沙发角落。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-novak-laurent-argonaut-haute-fantaisie",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-novak-laurent-argonaut-haute-fantaisie.webp",
+            "alt": "Catalan Key · Novak Laurent Argonaut · 高级彩镶，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-novak-laurent-argonaut-haute-fantaisie"
+          }
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=1691s",
+        "videoCredit": "Perfect Score"
+      },
+      {
+        "name": "Novak Laurent Haute Grandeur · 铂金与红色漆面",
+        "region": "Vice Beach 随机事件",
+        "sourceKey": "lw-novak-laurent-haute-grandeur-platinum-lacquered-red",
+        "mapId": "lw-novak-laurent-haute-grandeur-platinum-lacquered-red",
+        "location": "在 Vice Beach 一带遇到呼救的 Gene 后，按他的要求载他回家并替他保密。腕表是事件奖励；地图给出可能遇到他的区域。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-novak-laurent-haute-grandeur-platinum-lacquered-red",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-novak-laurent-haute-grandeur-platinum-lacquered-red.webp",
+            "alt": "Vice Beach 随机事件 · Novak Laurent Haute Grandeur · 铂金与红色漆面，Gene 随机事件参考区域",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-novak-laurent-haute-grandeur-platinum-lacquered-red"
+          }
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=1781s",
+        "videoCredit": "Perfect Score"
+      },
+      {
+        "name": "B&G Ark Royal Ashore Chronograph · 海军蓝",
+        "region": "Capri",
+        "sourceKey": "lw-b-g-ark-royal-ashore-chronograph-navy",
+        "mapId": "lw-b-g-ark-royal-ashore-chronograph-navy",
+        "location": "去 Ravella Dr 南边的现代别墅，进楼上卧室，检查窗前的小圆桌。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-b-g-ark-royal-ashore-chronograph-navy",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-b-g-ark-royal-ashore-chronograph-navy.webp",
+            "alt": "Capri · B&G Ark Royal Ashore Chronograph · 海军蓝，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-b-g-ark-royal-ashore-chronograph-navy"
+          }
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=132s",
+        "videoCredit": "Perfect Score"
+      },
+      {
+        "name": "Novak Laurent Argonaut · 精钢",
+        "region": "Capri",
+        "sourceKey": "lw-novak-laurent-argonaut-steel",
+        "mapId": "lw-novak-laurent-argonaut-steel",
+        "location": "沿 Clovis Way 到西北面有环形车道的淡黄色住宅，在主卧室的床角找。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-novak-laurent-argonaut-steel",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-novak-laurent-argonaut-steel.webp",
+            "alt": "Capri · Novak Laurent Argonaut · 精钢，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-novak-laurent-argonaut-steel"
+          }
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=188s",
+        "videoCredit": "Perfect Score"
+      },
+      {
+        "name": "Crowex Ambassador · 镶钻铂金",
+        "region": "Capri",
+        "sourceKey": "lw-crowex-ambassador-diamonds-platinum",
+        "mapId": "lw-crowex-ambassador-diamonds-platinum",
+        "location": "沿 Coconut Cove Ct 走到底，进临水的白色别墅。上楼找卧室，在床对面的电视柜上拾取。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-crowex-ambassador-diamonds-platinum",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-crowex-ambassador-diamonds-platinum.webp",
+            "alt": "Capri · Crowex Ambassador · 镶钻铂金，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-crowex-ambassador-diamonds-platinum"
+          }
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=232s",
+        "videoCredit": "Perfect Score"
+      },
+      {
+        "name": "B&G Ark Royal Ashore 'Croc-O-Dial' · 海沫绿",
+        "region": "Capri",
+        "sourceKey": "lw-b-g-ark-royal-ashore-croc-o-dial-seafoam",
+        "mapId": "lw-b-g-ark-royal-ashore-croc-o-dial-seafoam",
+        "location": "沿 Coconut Cove Ct 找临水的白绿别墅。上楼进卧室，腕表放在床头柜上。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-b-g-ark-royal-ashore-croc-o-dial-seafoam",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-b-g-ark-royal-ashore-croc-o-dial-seafoam.webp",
+            "alt": "Capri · B&G Ark Royal Ashore 'Croc-O-Dial' · 海沫绿，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-b-g-ark-royal-ashore-croc-o-dial-seafoam"
+          }
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=283s",
+        "videoCredit": "Perfect Score"
+      },
+      {
+        "name": "B&G Ark Royal Ashore · 海军蓝",
+        "region": "Belpoint",
+        "sourceKey": "lw-b-g-ark-royal-ashore-navy",
+        "mapId": "lw-b-g-ark-royal-ashore-navy",
+        "location": "到 Belpoint 南侧弯钩形半岛的岸边，进入倾覆游艇，打开地板上的保险柜。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-b-g-ark-royal-ashore-navy",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-b-g-ark-royal-ashore-navy.webp",
+            "alt": "Belpoint · B&G Ark Royal Ashore · 海军蓝，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-b-g-ark-royal-ashore-navy"
+          }
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=328s",
+        "videoCredit": "Perfect Score"
+      },
+      {
+        "name": "Novak Laurent Haute Grandeur · 铂金与蓝色漆面",
+        "region": "Millport",
+        "sourceKey": "lw-novak-laurent-haute-grandeur-platinum-lacquered-blue",
+        "mapId": "lw-novak-laurent-haute-grandeur-platinum-lacquered-blue",
+        "location": "到 Millport 东北、US-28 附近的货港。在集装箱堆的顶层打开关闭的箱门，走到箱子深处。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-novak-laurent-haute-grandeur-platinum-lacquered-blue",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-novak-laurent-haute-grandeur-platinum-lacquered-blue.webp",
+            "alt": "Millport · Novak Laurent Haute Grandeur · 铂金与蓝色漆面，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-novak-laurent-haute-grandeur-platinum-lacquered-blue"
+          }
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=471s",
+        "videoCredit": "Perfect Score"
+      },
+      {
+        "name": "B&G Ark Royal Ashore 'Titanic' · 黑色与玫瑰金",
+        "region": "Waning Sands",
+        "sourceKey": "lw-b-g-ark-royal-ashore-titanic-black-rose",
+        "mapId": "lw-b-g-ark-royal-ashore-titanic-black-rose",
+        "location": "沿 Mamey Cir 到南面的白色西班牙式别墅，在卧室里查看床对面的抽屉柜。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-b-g-ark-royal-ashore-titanic-black-rose",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-b-g-ark-royal-ashore-titanic-black-rose.webp",
+            "alt": "Waning Sands · B&G Ark Royal Ashore 'Titanic' · 黑色与玫瑰金，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-b-g-ark-royal-ashore-titanic-black-rose"
+          }
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=634s",
+        "videoCredit": "Perfect Score"
+      },
+      {
+        "name": "B&G Ark Royal Quantum · 红色",
+        "region": "Ambrosia",
+        "sourceKey": "lw-b-g-ark-royal-quantum-red",
+        "mapId": "lw-b-g-ark-royal-quantum-red",
+        "location": "沿 Reservoir St 找东侧白绿色住宅，走进屋内走廊，打开桌子上的保险箱。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-b-g-ark-royal-quantum-red",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-b-g-ark-royal-quantum-red.webp",
+            "alt": "Ambrosia · B&G Ark Royal Quantum · 红色，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-b-g-ark-royal-quantum-red"
+          }
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=1735s",
+        "videoCredit": "Perfect Score"
+      },
+      {
+        "name": "Crowex Ambassador 'Sprunk' · 铂金",
+        "region": "Lake Tallaloko",
+        "sourceKey": "lw-crowex-ambassador-sprunk-platinum",
+        "mapId": "lw-crowex-ambassador-sprunk-platinum",
+        "location": "在卢莫克斯县的 Tallaloko 湖畔找小木屋，上楼查看床头小桌。",
+        "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-crowex-ambassador-sprunk-platinum",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/watch-crowex-ambassador-sprunk-platinum.webp",
+            "alt": "Lake Tallaloko · Crowex Ambassador 'Sprunk' · 铂金，收集位置",
+            "credit": "本站标注 · Warp Pipes 地图",
+            "sourceUrl": "https://warppipes.com/en/gta-6/luxury-watches/lw-crowex-ambassador-sprunk-platinum"
+          }
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Dy1Br0RFk30&t=414s",
+        "videoCredit": "Perfect Score"
       }
-    ]
+    ],
+    "coverageLabel": "34 / 34 款"
   },
   {
     "id": "story-reward-watch",

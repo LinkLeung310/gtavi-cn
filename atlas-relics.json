@@ -1,12 +1,12 @@
 [
   {
     "id": "kenton-relics",
-    "title": "五艘沉船的成套宝藏",
-    "total": 30,
+    "title": "Kenton 七套潜水宝藏",
+    "total": 41,
     "unit": "件",
-    "description": "以五艘有成套遗物的沉船为单位查找。每条列出物品英文名、相对船身的方向和对应潜区图。金币教学与海域里的其他发现另列。",
-    "sourceName": "GTA Network France",
-    "sourceUrl": "https://www.gta6.fr/guide/paquets-caches.html",
+    "description": "七处正式潜点共 41 件。每件都可单独对照地图、现场图与名称，并记录自己的拾取进度。",
+    "sourceName": "PowerPyx",
+    "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
     "items": [
       {
         "name": "古鼻烟盒 Ancient Snuff Box",
@@ -14,6 +14,18 @@
         "location": "Nuestra Señora de la Ética Laxa · 从折断的桅杆往沉船西南角找，留意紫色海扇下面。",
         "guideUrl": "/gtavi-cn/guides/collectibles/wreck-etica-laxa.html",
         "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-1-1-1.webp",
+            "alt": "古鼻烟盒 Ancient Snuff Box · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-1-1-2.webp",
+            "alt": "古鼻烟盒 Ancient Snuff Box · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
           {
             "url": "/gtavi-cn/assets/discoveries/more-etica-laxa-map.jpg",
             "alt": "选中南侧的 Ética Laxa 潜区。",
@@ -26,7 +38,10 @@
             "credit": "GTA BOOM",
             "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
           }
-        ]
+        ],
+        "mapId": "tresor-kenton-1098837",
+        "sourceKey": "kenton-relic-1-1",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
       },
       {
         "name": "金圣杯 Golden Chalice",
@@ -35,12 +50,27 @@
         "guideUrl": "/gtavi-cn/guides/collectibles/wreck-etica-laxa.html",
         "images": [
           {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-1-4-1.webp",
+            "alt": "金圣杯 Golden Chalice · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-1-4-2.webp",
+            "alt": "金圣杯 Golden Chalice · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
             "url": "/gtavi-cn/assets/discoveries/more-etica-laxa-map.jpg",
             "alt": "选中南侧的 Ética Laxa 潜区。",
             "credit": "GTA BOOM",
             "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
           }
-        ]
+        ],
+        "mapId": "tresor-kenton-1098839",
+        "sourceKey": "kenton-relic-1-4",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
       },
       {
         "name": "金吊坠 Golden Pendant",
@@ -49,12 +79,27 @@
         "guideUrl": "/gtavi-cn/guides/collectibles/wreck-etica-laxa.html",
         "images": [
           {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-1-5-1.webp",
+            "alt": "金吊坠 Golden Pendant · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-1-5-2.webp",
+            "alt": "金吊坠 Golden Pendant · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
             "url": "/gtavi-cn/assets/discoveries/more-etica-laxa-map.jpg",
             "alt": "选中南侧的 Ética Laxa 潜区。",
             "credit": "GTA BOOM",
             "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
           }
-        ]
+        ],
+        "mapId": "tresor-kenton-1098838",
+        "sourceKey": "kenton-relic-1-5",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
       },
       {
         "name": "仪式用匙 Ceremonial Spoon",
@@ -63,12 +108,27 @@
         "guideUrl": "/gtavi-cn/guides/collectibles/wreck-etica-laxa.html",
         "images": [
           {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-1-3-1.webp",
+            "alt": "仪式用匙 Ceremonial Spoon · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-1-3-2.webp",
+            "alt": "仪式用匙 Ceremonial Spoon · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
             "url": "/gtavi-cn/assets/discoveries/more-etica-laxa-map.jpg",
             "alt": "选中南侧的 Ética Laxa 潜区。",
             "credit": "GTA BOOM",
             "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
           }
-        ]
+        ],
+        "mapId": "tresor-kenton-1098840",
+        "sourceKey": "kenton-relic-1-3",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
       },
       {
         "name": "磨损的杜布隆 Battered Doubloon",
@@ -77,12 +137,27 @@
         "guideUrl": "/gtavi-cn/guides/collectibles/wreck-etica-laxa.html",
         "images": [
           {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-1-2-1.webp",
+            "alt": "磨损的杜布隆 Battered Doubloon · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-1-2-2.webp",
+            "alt": "磨损的杜布隆 Battered Doubloon · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
             "url": "/gtavi-cn/assets/discoveries/more-etica-laxa-map.jpg",
             "alt": "选中南侧的 Ética Laxa 潜区。",
             "credit": "GTA BOOM",
             "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
           }
-        ]
+        ],
+        "mapId": "tresor-kenton-1098841",
+        "sourceKey": "kenton-relic-1-2",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
       },
       {
         "name": "蛇形雕像 Serpentine Statue",
@@ -91,12 +166,27 @@
         "guideUrl": "/gtavi-cn/guides/collectibles/wreck-la-noche.html",
         "images": [
           {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-2-6-1.webp",
+            "alt": "蛇形雕像 Serpentine Statue · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-2-6-2.webp",
+            "alt": "蛇形雕像 Serpentine Statue · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
             "url": "/gtavi-cn/assets/discoveries/more-wreck-map.jpg",
             "alt": "地图上的 La Noche 潜区及七件宝藏计数。",
             "credit": "GTA BOOM",
             "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
           }
-        ]
+        ],
+        "mapId": "tresor-kenton-1098848",
+        "sourceKey": "kenton-relic-2-6",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
       },
       {
         "name": "锡手甲 Pewter Gauntlet",
@@ -105,12 +195,27 @@
         "guideUrl": "/gtavi-cn/guides/collectibles/wreck-la-noche.html",
         "images": [
           {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-2-4-1.webp",
+            "alt": "锡手甲 Pewter Gauntlet · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-2-4-2.webp",
+            "alt": "锡手甲 Pewter Gauntlet · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
             "url": "/gtavi-cn/assets/discoveries/more-wreck-map.jpg",
             "alt": "地图上的 La Noche 潜区及七件宝藏计数。",
             "credit": "GTA BOOM",
             "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
           }
-        ]
+        ],
+        "mapId": "tresor-kenton-1098847",
+        "sourceKey": "kenton-relic-2-4",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
       },
       {
         "name": "象牙圣像 Ivory Saint",
@@ -119,12 +224,27 @@
         "guideUrl": "/gtavi-cn/guides/collectibles/wreck-la-noche.html",
         "images": [
           {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-2-3-1.webp",
+            "alt": "象牙圣像 Ivory Saint · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-2-3-2.webp",
+            "alt": "象牙圣像 Ivory Saint · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
             "url": "/gtavi-cn/assets/discoveries/more-wreck-map.jpg",
             "alt": "地图上的 La Noche 潜区及七件宝藏计数。",
             "credit": "GTA BOOM",
             "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
           }
-        ]
+        ],
+        "mapId": "tresor-kenton-1098843",
+        "sourceKey": "kenton-relic-2-3",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
       },
       {
         "name": "龙形烟斗 Dragon Pipe",
@@ -133,12 +253,27 @@
         "guideUrl": "/gtavi-cn/guides/collectibles/wreck-la-noche.html",
         "images": [
           {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-2-2-1.webp",
+            "alt": "龙形烟斗 Dragon Pipe · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-2-2-2.webp",
+            "alt": "龙形烟斗 Dragon Pipe · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
             "url": "/gtavi-cn/assets/discoveries/more-wreck-map.jpg",
             "alt": "地图上的 La Noche 潜区及七件宝藏计数。",
             "credit": "GTA BOOM",
             "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
           }
-        ]
+        ],
+        "mapId": "tresor-kenton-1098845",
+        "sourceKey": "kenton-relic-2-2",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
       },
       {
         "name": "古董烛台 Antique Candlestick",
@@ -147,12 +282,27 @@
         "guideUrl": "/gtavi-cn/guides/collectibles/wreck-la-noche.html",
         "images": [
           {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-2-1-1.webp",
+            "alt": "古董烛台 Antique Candlestick · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-2-1-2.webp",
+            "alt": "古董烛台 Antique Candlestick · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
             "url": "/gtavi-cn/assets/discoveries/more-wreck-map.jpg",
             "alt": "地图上的 La Noche 潜区及七件宝藏计数。",
             "credit": "GTA BOOM",
             "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
           }
-        ]
+        ],
+        "mapId": "tresor-kenton-1098842",
+        "sourceKey": "kenton-relic-2-1",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
       },
       {
         "name": "紫宝石 Purple Gemstone",
@@ -160,6 +310,18 @@
         "location": "Nuestra Señora de la Noche · 沿船侧游到船尾，查看木桶与渔网旁的海床。",
         "guideUrl": "/gtavi-cn/guides/collectibles/wreck-la-noche.html",
         "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-2-5-1.webp",
+            "alt": "紫宝石 Purple Gemstone · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-2-5-2.webp",
+            "alt": "紫宝石 Purple Gemstone · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
           {
             "url": "/gtavi-cn/assets/discoveries/more-wreck-map.jpg",
             "alt": "地图上的 La Noche 潜区及七件宝藏计数。",
@@ -172,7 +334,10 @@
             "credit": "GTA BOOM",
             "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
           }
-        ]
+        ],
+        "mapId": "tresor-kenton-1098844",
+        "sourceKey": "kenton-relic-2-5",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
       },
       {
         "name": "带污渍的杜布隆 Stained Doubloon",
@@ -181,12 +346,27 @@
         "guideUrl": "/gtavi-cn/guides/collectibles/wreck-la-noche.html",
         "images": [
           {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-2-7-1.webp",
+            "alt": "带污渍的杜布隆 Stained Doubloon · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-2-7-2.webp",
+            "alt": "带污渍的杜布隆 Stained Doubloon · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
             "url": "/gtavi-cn/assets/discoveries/more-wreck-map.jpg",
             "alt": "地图上的 La Noche 潜区及七件宝藏计数。",
             "credit": "GTA BOOM",
             "sourceUrl": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73/"
           }
-        ]
+        ],
+        "mapId": "tresor-kenton-1098846",
+        "sourceKey": "kenton-relic-2-7",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
       },
       {
         "name": "礼仪盘 Ceremonial Plate",
@@ -195,12 +375,27 @@
         "guideUrl": "/gtavi-cn/guides/collectibles/wreck-cinco-torres.html",
         "images": [
           {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-3-2-1.webp",
+            "alt": "礼仪盘 Ceremonial Plate · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-3-2-2.webp",
+            "alt": "礼仪盘 Ceremonial Plate · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
             "url": "/gtavi-cn/assets/discoveries/more-torres-map.jpg",
             "alt": "Cinco Torres 的地图卡片与钩形小岛东侧的搜索区。",
             "credit": "GTA BOOM",
             "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
           }
-        ]
+        ],
+        "mapId": "tresor-kenton-1098853",
+        "sourceKey": "kenton-relic-3-2",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
       },
       {
         "name": "玉眼杯 Jade-Eye Cup",
@@ -209,12 +404,27 @@
         "guideUrl": "/gtavi-cn/guides/collectibles/wreck-cinco-torres.html",
         "images": [
           {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-3-4-1.webp",
+            "alt": "玉眼杯 Jade-Eye Cup · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-3-4-2.webp",
+            "alt": "玉眼杯 Jade-Eye Cup · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
             "url": "/gtavi-cn/assets/discoveries/more-torres-map.jpg",
             "alt": "Cinco Torres 的地图卡片与钩形小岛东侧的搜索区。",
             "credit": "GTA BOOM",
             "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
           }
-        ]
+        ],
+        "mapId": "tresor-kenton-1098854",
+        "sourceKey": "kenton-relic-3-4",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
       },
       {
         "name": "金手套 Golden Glove",
@@ -223,12 +433,27 @@
         "guideUrl": "/gtavi-cn/guides/collectibles/wreck-cinco-torres.html",
         "images": [
           {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-3-3-1.webp",
+            "alt": "金手套 Golden Glove · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-3-3-2.webp",
+            "alt": "金手套 Golden Glove · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
             "url": "/gtavi-cn/assets/discoveries/more-torres-map.jpg",
             "alt": "Cinco Torres 的地图卡片与钩形小岛东侧的搜索区。",
             "credit": "GTA BOOM",
             "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
           }
-        ]
+        ],
+        "mapId": "tresor-kenton-1098851",
+        "sourceKey": "kenton-relic-3-3",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
       },
       {
         "name": "神圣项链 Sacred Necklace",
@@ -237,12 +462,27 @@
         "guideUrl": "/gtavi-cn/guides/collectibles/wreck-cinco-torres.html",
         "images": [
           {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-3-6-1.webp",
+            "alt": "神圣项链 Sacred Necklace · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-3-6-2.webp",
+            "alt": "神圣项链 Sacred Necklace · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
             "url": "/gtavi-cn/assets/discoveries/more-torres-map.jpg",
             "alt": "Cinco Torres 的地图卡片与钩形小岛东侧的搜索区。",
             "credit": "GTA BOOM",
             "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
           }
-        ]
+        ],
+        "mapId": "tresor-kenton-1098850",
+        "sourceKey": "kenton-relic-3-6",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
       },
       {
         "name": "锈蚀的杜布隆 Rusty Doubloon",
@@ -251,12 +491,27 @@
         "guideUrl": "/gtavi-cn/guides/collectibles/wreck-cinco-torres.html",
         "images": [
           {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-3-5-1.webp",
+            "alt": "锈蚀的杜布隆 Rusty Doubloon · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-3-5-2.webp",
+            "alt": "锈蚀的杜布隆 Rusty Doubloon · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
             "url": "/gtavi-cn/assets/discoveries/more-torres-map.jpg",
             "alt": "Cinco Torres 的地图卡片与钩形小岛东侧的搜索区。",
             "credit": "GTA BOOM",
             "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
           }
-        ]
+        ],
+        "mapId": "tresor-kenton-1098852",
+        "sourceKey": "kenton-relic-3-5",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
       },
       {
         "name": "古仪式面具 Ancient Ceremonial Mask",
@@ -265,12 +520,27 @@
         "guideUrl": "/gtavi-cn/guides/collectibles/wreck-cinco-torres.html",
         "images": [
           {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-3-1-1.webp",
+            "alt": "古仪式面具 Ancient Ceremonial Mask · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-3-1-2.webp",
+            "alt": "古仪式面具 Ancient Ceremonial Mask · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
             "url": "/gtavi-cn/assets/discoveries/more-torres-map.jpg",
             "alt": "Cinco Torres 的地图卡片与钩形小岛东侧的搜索区。",
             "credit": "GTA BOOM",
             "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
           }
-        ]
+        ],
+        "mapId": "tresor-kenton-1098849",
+        "sourceKey": "kenton-relic-3-1",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
       },
       {
         "name": "礼仪刀 Ceremonial Knife",
@@ -279,12 +549,27 @@
         "guideUrl": "/gtavi-cn/guides/collectibles/wreck-lujuriosa.html",
         "images": [
           {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-4-2-1.webp",
+            "alt": "礼仪刀 Ceremonial Knife · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-4-2-2.webp",
+            "alt": "礼仪刀 Ceremonial Knife · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
             "url": "/gtavi-cn/assets/discoveries/more-lujuriosa-map.jpg",
             "alt": "两座近海小岛之间选中的 Lujuriosa 潜区，卡片标有六件宝藏。",
             "credit": "GTA BOOM",
             "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
           }
-        ]
+        ],
+        "mapId": "tresor-kenton-1098858",
+        "sourceKey": "kenton-relic-4-2",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
       },
       {
         "name": "玉饰啤酒杯 Jade-Lobe Tankard",
@@ -293,12 +578,27 @@
         "guideUrl": "/gtavi-cn/guides/collectibles/wreck-lujuriosa.html",
         "images": [
           {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-4-5-1.webp",
+            "alt": "玉饰啤酒杯 Jade-Lobe Tankard · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-4-5-2.webp",
+            "alt": "玉饰啤酒杯 Jade-Lobe Tankard · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
             "url": "/gtavi-cn/assets/discoveries/more-lujuriosa-map.jpg",
             "alt": "两座近海小岛之间选中的 Lujuriosa 潜区，卡片标有六件宝藏。",
             "credit": "GTA BOOM",
             "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
           }
-        ]
+        ],
+        "mapId": "tresor-kenton-1098860",
+        "sourceKey": "kenton-relic-4-5",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
       },
       {
         "name": "黄金小塑像 Golden Statuette",
@@ -307,12 +607,27 @@
         "guideUrl": "/gtavi-cn/guides/collectibles/wreck-lujuriosa.html",
         "images": [
           {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-4-4-1.webp",
+            "alt": "黄金小塑像 Golden Statuette · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-4-4-2.webp",
+            "alt": "黄金小塑像 Golden Statuette · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
             "url": "/gtavi-cn/assets/discoveries/more-lujuriosa-map.jpg",
             "alt": "两座近海小岛之间选中的 Lujuriosa 潜区，卡片标有六件宝藏。",
             "credit": "GTA BOOM",
             "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
           }
-        ]
+        ],
+        "mapId": "tresor-kenton-1098857",
+        "sourceKey": "kenton-relic-4-4",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
       },
       {
         "name": "金羊驼 Golden Llama",
@@ -321,12 +636,27 @@
         "guideUrl": "/gtavi-cn/guides/collectibles/wreck-lujuriosa.html",
         "images": [
           {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-4-3-1.webp",
+            "alt": "金羊驼 Golden Llama · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-4-3-2.webp",
+            "alt": "金羊驼 Golden Llama · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
             "url": "/gtavi-cn/assets/discoveries/more-lujuriosa-map.jpg",
             "alt": "两座近海小岛之间选中的 Lujuriosa 潜区，卡片标有六件宝藏。",
             "credit": "GTA BOOM",
             "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
           }
-        ]
+        ],
+        "mapId": "tresor-kenton-1098856",
+        "sourceKey": "kenton-relic-4-3",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
       },
       {
         "name": "礼仪碗 Ceremonial Bowl",
@@ -335,12 +665,27 @@
         "guideUrl": "/gtavi-cn/guides/collectibles/wreck-lujuriosa.html",
         "images": [
           {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-4-1-1.webp",
+            "alt": "礼仪碗 Ceremonial Bowl · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-4-1-2.webp",
+            "alt": "礼仪碗 Ceremonial Bowl · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
             "url": "/gtavi-cn/assets/discoveries/more-lujuriosa-map.jpg",
             "alt": "两座近海小岛之间选中的 Lujuriosa 潜区，卡片标有六件宝藏。",
             "credit": "GTA BOOM",
             "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
           }
-        ]
+        ],
+        "mapId": "tresor-kenton-1098855",
+        "sourceKey": "kenton-relic-4-1",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
       },
       {
         "name": "闪亮的杜布隆 Shiny Doubloon",
@@ -349,12 +694,27 @@
         "guideUrl": "/gtavi-cn/guides/collectibles/wreck-lujuriosa.html",
         "images": [
           {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-4-6-1.webp",
+            "alt": "闪亮的杜布隆 Shiny Doubloon · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-4-6-2.webp",
+            "alt": "闪亮的杜布隆 Shiny Doubloon · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
             "url": "/gtavi-cn/assets/discoveries/more-lujuriosa-map.jpg",
             "alt": "两座近海小岛之间选中的 Lujuriosa 潜区，卡片标有六件宝藏。",
             "credit": "GTA BOOM",
             "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
           }
-        ]
+        ],
+        "mapId": "tresor-kenton-1098859",
+        "sourceKey": "kenton-relic-4-6",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
       },
       {
         "name": "黄铜望远镜 Brass Spyglass",
@@ -363,12 +723,27 @@
         "guideUrl": "/gtavi-cn/guides/collectibles/wreck-santa-sierra.html",
         "images": [
           {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-5-1-1.webp",
+            "alt": "黄铜望远镜 Brass Spyglass · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-5-1-2.webp",
+            "alt": "黄铜望远镜 Brass Spyglass · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
             "url": "/gtavi-cn/assets/discoveries/more-sierra-map.jpg",
             "alt": "地图上位于远海的 Santa Sierra 潜区及其六件宝藏计数。",
             "credit": "GTA BOOM",
             "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
           }
-        ]
+        ],
+        "mapId": "tresor-kenton-1098864",
+        "sourceKey": "kenton-relic-5-1",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
       },
       {
         "name": "分规 Dividing Compass",
@@ -377,12 +752,27 @@
         "guideUrl": "/gtavi-cn/guides/collectibles/wreck-santa-sierra.html",
         "images": [
           {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-5-2-1.webp",
+            "alt": "分规 Dividing Compass · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-5-2-2.webp",
+            "alt": "分规 Dividing Compass · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
             "url": "/gtavi-cn/assets/discoveries/more-sierra-map.jpg",
             "alt": "地图上位于远海的 Santa Sierra 潜区及其六件宝藏计数。",
             "credit": "GTA BOOM",
             "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
           }
-        ]
+        ],
+        "mapId": "tresor-kenton-1098861",
+        "sourceKey": "kenton-relic-5-2",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
       },
       {
         "name": "船钟 Sierra Santa Bell",
@@ -391,12 +781,27 @@
         "guideUrl": "/gtavi-cn/guides/collectibles/wreck-santa-sierra.html",
         "images": [
           {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-5-4-1.webp",
+            "alt": "船钟 Sierra Santa Bell · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-5-4-2.webp",
+            "alt": "船钟 Sierra Santa Bell · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
             "url": "/gtavi-cn/assets/discoveries/more-sierra-map.jpg",
             "alt": "地图上位于远海的 Santa Sierra 潜区及其六件宝藏计数。",
             "credit": "GTA BOOM",
             "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
           }
-        ]
+        ],
+        "mapId": "tresor-kenton-1098862",
+        "sourceKey": "kenton-relic-5-4",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
       },
       {
         "name": "雕花怀表 Ornate Pocket Watch",
@@ -405,12 +810,27 @@
         "guideUrl": "/gtavi-cn/guides/collectibles/wreck-santa-sierra.html",
         "images": [
           {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-5-3-1.webp",
+            "alt": "雕花怀表 Ornate Pocket Watch · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-5-3-2.webp",
+            "alt": "雕花怀表 Ornate Pocket Watch · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
             "url": "/gtavi-cn/assets/discoveries/more-sierra-map.jpg",
             "alt": "地图上位于远海的 Santa Sierra 潜区及其六件宝藏计数。",
             "credit": "GTA BOOM",
             "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
           }
-        ]
+        ],
+        "mapId": "tresor-kenton-1098863",
+        "sourceKey": "kenton-relic-5-3",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
       },
       {
         "name": "银质酒壶 Silver Hip Flask",
@@ -419,12 +839,27 @@
         "guideUrl": "/gtavi-cn/guides/collectibles/wreck-santa-sierra.html",
         "images": [
           {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-5-5-1.webp",
+            "alt": "银质酒壶 Silver Hip Flask · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-5-5-2.webp",
+            "alt": "银质酒壶 Silver Hip Flask · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
             "url": "/gtavi-cn/assets/discoveries/more-sierra-map.jpg",
             "alt": "地图上位于远海的 Santa Sierra 潜区及其六件宝藏计数。",
             "credit": "GTA BOOM",
             "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
           }
-        ]
+        ],
+        "mapId": "tresor-kenton-1098865",
+        "sourceKey": "kenton-relic-5-5",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
       },
       {
         "name": "旧杜布隆 Worn Doubloon",
@@ -433,10 +868,267 @@
         "guideUrl": "/gtavi-cn/guides/collectibles/wreck-santa-sierra.html",
         "images": [
           {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-5-6-1.webp",
+            "alt": "旧杜布隆 Worn Doubloon · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-5-6-2.webp",
+            "alt": "旧杜布隆 Worn Doubloon · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
             "url": "/gtavi-cn/assets/discoveries/more-sierra-map.jpg",
             "alt": "地图上位于远海的 Santa Sierra 潜区及其六件宝藏计数。",
             "credit": "GTA BOOM",
             "sourceUrl": "https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889"
+          }
+        ],
+        "mapId": "tresor-kenton-1098866",
+        "sourceKey": "kenton-relic-5-6",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+      },
+      {
+        "name": "船长哨子 · Captain’s Whistle",
+        "region": "Bobcat Dive Site",
+        "location": "在山猫潜点潜下后，以潜点图标为中心，往东侧搜索。下方图片给出这件宝物对应的上方位置和水下现场。",
+        "mapId": "tresor-kenton-1098871",
+        "sourceKey": "kenton-relic-6-1",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-6-1-1.webp",
+            "alt": "船长哨子 · Captain’s Whistle · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-6-1-2.webp",
+            "alt": "船长哨子 · Captain’s Whistle · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          }
+        ]
+      },
+      {
+        "name": "海盗扣饰 · Pirate’s Buckle",
+        "region": "Bobcat Dive Site",
+        "location": "在山猫潜点潜下后，以潜点图标为中心，往东侧搜索。下方图片给出这件宝物对应的上方位置和水下现场。",
+        "mapId": "tresor-kenton-1098872",
+        "sourceKey": "kenton-relic-6-2",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-6-2-1.webp",
+            "alt": "海盗扣饰 · Pirate’s Buckle · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-6-2-2.webp",
+            "alt": "海盗扣饰 · Pirate’s Buckle · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          }
+        ]
+      },
+      {
+        "name": "象牙日晷 · Ivory Sundial",
+        "region": "Bobcat Dive Site",
+        "location": "在山猫潜点潜下后，以潜点图标为中心，往东北侧搜索。下方图片给出这件宝物对应的上方位置和水下现场。",
+        "mapId": "tresor-kenton-1098873",
+        "sourceKey": "kenton-relic-6-3",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-6-3-1.webp",
+            "alt": "象牙日晷 · Ivory Sundial · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-6-3-2.webp",
+            "alt": "象牙日晷 · Ivory Sundial · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          }
+        ]
+      },
+      {
+        "name": "星盘 · Astrolabe",
+        "region": "Bobcat Dive Site",
+        "location": "在山猫潜点潜下后，以潜点图标为中心，往北侧搜索。下方图片给出这件宝物对应的上方位置和水下现场。",
+        "mapId": "tresor-kenton-1098875",
+        "sourceKey": "kenton-relic-6-4",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-6-4-1.webp",
+            "alt": "星盘 · Astrolabe · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-6-4-2.webp",
+            "alt": "星盘 · Astrolabe · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          }
+        ]
+      },
+      {
+        "name": "陶制海盗像 · Ceramic Pirate",
+        "region": "Bobcat Dive Site",
+        "location": "在山猫潜点潜下后，以潜点图标为中心，往北侧搜索。下方图片给出这件宝物对应的上方位置和水下现场。",
+        "mapId": "tresor-kenton-1098876",
+        "sourceKey": "kenton-relic-6-5",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-6-5-1.webp",
+            "alt": "陶制海盗像 · Ceramic Pirate · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-6-5-2.webp",
+            "alt": "陶制海盗像 · Ceramic Pirate · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          }
+        ]
+      },
+      {
+        "name": "航海沙漏 · Naval Hourglass",
+        "region": "Bobcat Dive Site",
+        "location": "在山猫潜点潜下后，以潜点图标为中心，往西侧搜索。下方图片给出这件宝物对应的上方位置和水下现场。",
+        "mapId": "tresor-kenton-1098874",
+        "sourceKey": "kenton-relic-6-6",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-6-6-1.webp",
+            "alt": "航海沙漏 · Naval Hourglass · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-6-6-2.webp",
+            "alt": "航海沙漏 · Naval Hourglass · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          }
+        ]
+      },
+      {
+        "name": "鸟纹盘 · Avian Plate",
+        "region": "Belpoint Strait",
+        "location": "在贝尔角海峡潜下后，以潜点图标为中心，往东侧搜索。下方图片给出这件宝物对应的上方位置和水下现场。",
+        "mapId": "tresor-kenton-1098881",
+        "sourceKey": "kenton-relic-7-1",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-7-1-1.webp",
+            "alt": "鸟纹盘 · Avian Plate · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-7-1-2.webp",
+            "alt": "鸟纹盘 · Avian Plate · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          }
+        ]
+      },
+      {
+        "name": "古代金属锭 · Ancient Ingot",
+        "region": "Belpoint Strait",
+        "location": "在贝尔角海峡潜下后，以潜点图标为中心，往东北侧搜索。下方图片给出这件宝物对应的上方位置和水下现场。",
+        "mapId": "tresor-kenton-1098879",
+        "sourceKey": "kenton-relic-7-2",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-7-2-1.webp",
+            "alt": "古代金属锭 · Ancient Ingot · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-7-2-2.webp",
+            "alt": "古代金属锭 · Ancient Ingot · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          }
+        ]
+      },
+      {
+        "name": "金鱼饰件 · Golden Fish",
+        "region": "Belpoint Strait",
+        "location": "在贝尔角海峡潜下后，以潜点图标为中心，往东南侧搜索。下方图片给出这件宝物对应的上方位置和水下现场。",
+        "mapId": "tresor-kenton-1098880",
+        "sourceKey": "kenton-relic-7-3",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-7-3-1.webp",
+            "alt": "金鱼饰件 · Golden Fish · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-7-3-2.webp",
+            "alt": "金鱼饰件 · Golden Fish · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          }
+        ]
+      },
+      {
+        "name": "恋人圣杯 · Lover’s Grail",
+        "region": "Belpoint Strait",
+        "location": "在贝尔角海峡潜下后，以潜点图标为中心，往西北侧搜索。下方图片给出这件宝物对应的上方位置和水下现场。",
+        "mapId": "tresor-kenton-1098877",
+        "sourceKey": "kenton-relic-7-4",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-7-4-1.webp",
+            "alt": "恋人圣杯 · Lover’s Grail · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-7-4-2.webp",
+            "alt": "恋人圣杯 · Lover’s Grail · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          }
+        ]
+      },
+      {
+        "name": "古手镯 · Ancient Bracelet",
+        "region": "Belpoint Strait",
+        "location": "在贝尔角海峡潜下后，以潜点图标为中心，往西侧搜索。下方图片给出这件宝物对应的上方位置和水下现场。",
+        "mapId": "tresor-kenton-1098878",
+        "sourceKey": "kenton-relic-7-5",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-7-5-1.webp",
+            "alt": "古手镯 · Ancient Bracelet · 位置与现场图 1",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-exploration/field/relic-7-5-2.webp",
+            "alt": "古手镯 · Ancient Bracelet · 位置与现场图 2",
+            "credit": "PowerPyx",
+            "sourceUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
           }
         ]
       }
