@@ -16,8 +16,39 @@
   let level = 0;
   let current = -1;
   let street;
+  let viewer;
   const done = row => row.parts?.length ? row.parts.every(p=>window.collectionProgress?.has(p.key)) : !!window.collectionProgress?.has(row.key);
   const matches = row => (!group.value || row.group === group.value) && (!hideDone.checked || !done(row));
+  function sceneGallery(photos,row){
+    if(!photos.length)return null;
+    const section=document.createElement('section'),heading=document.createElement('h4');
+    section.className='atlas-scene-gallery';heading.textContent='拾取现场';section.append(heading);
+    photos.forEach((photo,index)=>{
+      const figure=document.createElement('figure'),button=document.createElement('button'),img=document.createElement('img'),caption=document.createElement('figcaption');
+      figure.className='atlas-target-photo';button.type='button';button.className='atlas-scene-open';
+      button.setAttribute('aria-label','放大现场图 · '+photo.alt);
+      img.src=photo.url;img.alt=photo.alt;img.loading='lazy';img.decoding='async';
+      button.append(img);caption.append(photo.alt);
+      if(photo.sourceUrl){const source=document.createElement('a');source.href=photo.sourceUrl;source.target='_blank';source.rel='noreferrer';source.textContent=photo.credit||'图片出处';caption.append(' · ',source);}
+      button.addEventListener('click',()=>{
+        if(viewer)viewer.remove();
+        viewer=document.createElement('dialog');viewer.className='atlas-scene-viewer';viewer.setAttribute('aria-label',row.name+'的现场图');
+        const close=document.createElement('button'),large=document.createElement('img'),text=document.createElement('p'),nav=document.createElement('div'),previous=document.createElement('button'),next=document.createElement('button'),count=document.createElement('span');
+        close.type=previous.type=next.type='button';close.textContent='关闭';previous.textContent='上一张';next.textContent='下一张';
+        close.addEventListener('click',()=>viewer.close());
+        let active=index;
+        const draw=()=>{const p=photos[active];large.src=p.url;large.alt=p.alt;text.textContent=p.alt;previous.disabled=active===0;next.disabled=active===photos.length-1;count.textContent=(active+1)+' / '+photos.length;};
+        previous.onclick=()=>{if(active>0){active--;draw();}};
+        next.onclick=()=>{if(active<photos.length-1){active++;draw();}};
+        viewer.addEventListener('keydown',event=>{if(event.key==='ArrowLeft')previous.click();if(event.key==='ArrowRight')next.click();});
+        viewer.addEventListener('click',event=>{if(event.target===viewer)viewer.close();});
+        nav.append(previous,count,next);nav.hidden=photos.length<2;
+        viewer.append(close,large,text,nav);document.body.append(viewer);draw();viewer.showModal();
+      });
+      figure.append(button,caption);section.append(figure);
+    });
+    return section;
+  }
   function preview(row,p,title){
     const canvas=document.createElement('canvas');canvas.width=720;canvas.height=400;
     canvas.setAttribute('role','img');canvas.setAttribute('aria-label',title+'的街区定位图，标记在正中央');
@@ -42,6 +73,7 @@
     map.querySelector('[data-map-zoom="in"]').disabled = level === zooms.length - 1;
   }
   function choose(i, rowIndex, recenter) {
+    if(viewer){viewer.close();viewer.remove();viewer=null;}
     if (current >= 0) dots[current].classList.remove('is-current');
     current = i;
     selection.replaceChildren();
@@ -69,14 +101,8 @@
       const close=document.createElement('button');close.type='button';close.className='atlas-street-focus';close.textContent=p.kind==='landmark'?'放大参照位置':'放大到建筑附近';
       close.addEventListener('click',()=>{street.closePlace();street.focusPoint(p);stage.scrollIntoView({block:'nearest'});});selection.append(close);
     }
-    if(row.photo?.url){
-      const figure=document.createElement('figure'),link=document.createElement('a'),img=document.createElement('img'),caption=document.createElement('figcaption');
-      figure.className='atlas-target-photo';link.href=row.photo.url;link.target='_blank';link.rel='noreferrer';
-      img.alt=row.photo.alt||row.name+'的实机画面';img.src=row.photo.url;img.loading='lazy';img.decoding='async';
-      caption.textContent=row.photo.alt||'实机画面';
-      if(row.photo.sourceUrl){const src=document.createElement('a');src.href=row.photo.sourceUrl;src.target='_blank';src.rel='noreferrer';src.textContent=row.photo.credit||'图片出处';caption.append(' · ',src);}
-      link.append(img);figure.append(link,caption);selection.append(figure);
-    }
+    const gallery=sceneGallery(row.photos||[],row);
+    if(gallery)selection.append(gallery);
     selection.append(preview(row,p,title.textContent));
     if(row.key && window.collectionProgress)for(const p of row.parts||[{key:row.key}]) selection.append(window.collectionProgress.button(p.key,p.label));
     p.rows.forEach((r,j) => {

@@ -1,0 +1,59 @@
+[
+  {
+    "groupId": "unique-playlists",
+    "itemName": "The Sniper of La Perle",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-playlists-4.jpg",
+        "alt": "Aunt Zola’s 餐馆收银台旁的第一张海报",
+        "credit": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/",
+        "markerId": "playlist-003",
+        "kind": "photo",
+        "scope": "point"
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-playlists-8.jpg",
+        "alt": "纹身店入口桌边的第二张海报",
+        "credit": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/",
+        "markerId": "playlist-002",
+        "kind": "photo",
+        "scope": "point"
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-playlists-12.jpg",
+        "alt": "Drip Drops 柜台边的第三张海报",
+        "credit": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/",
+        "markerId": "playlist-001",
+        "kind": "photo",
+        "scope": "point"
+      },
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-playlists-16.jpg",
+        "alt": "Jack of Hearts 二楼东侧录音间箱子上的海报",
+        "credit": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/",
+        "markerId": "playlist-004",
+        "kind": "photo",
+        "scope": "point"
+      }
+    ]
+  },
+  {
+    "groupId": "unique-playlists",
+    "itemName": "The Vault Radio",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/discoveries/collect-playlists-20.jpg",
+        "alt": "门厅墙上的红色 VAULT 海报和旁边的机器",
+        "credit": "PowerPyx",
+        "sourceUrl": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/",
+        "markerId": "playlist-005",
+        "kind": "photo",
+        "scope": "point"
+      }
+    ]
+  }
+]
