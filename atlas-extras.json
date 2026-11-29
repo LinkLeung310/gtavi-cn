@@ -1,16 +1,22 @@
 [
   {
     "id": "style-magazines-looks",
-    "title": "发型与妆容杂志",
+    "title": "发型、胡须与妆容杂志",
     "total": 28,
     "unit": "项",
-    "description": "游戏分别统计杰森的 13 项和露西亚的 15 项杂志造型。在现场拿出 WAiNK 对准杂志封面扫描，再到收藏菜单的 Discovered Styles 核对。以下条目列出已公开的可操作路线。",
-    "sourceName": "The Big Lead · Kirk McKeand 实玩",
-    "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
+    "description": "14 本发型杂志，杰森和露西亚各 7 本。另有杰森的 6 本胡须杂志和露西亚的 8 本妆容杂志。到现场用游戏手机的 WAiNK 扫描封面，再去理发店查看造型。",
+    "sourceName": "GTABase · 造型杂志地图",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine",
     "items": [
       {
-        "name": "Sunset Blush · 日落腮红",
-        "location": "Key Lento 北岸住宅区。进入临海住宅后先找卧室，拿出手机扫描杂志封面。",
+        "name": "日落腮红 · Sunset Blush",
+        "styleType": "makeup",
+        "styleKey": "magazine-049",
+        "character": "露西亚",
+        "region": "Key Lento",
+        "location": "Key Lento。在 Sunset Dr 找临水的蓝绿色房子。进入右手边卧室，杂志摆在床上。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-049",
+        "sourceUrl": "https://www.pushsquare.com/guides/gta-6-magazine-style-locations",
         "images": [
           {
             "url": "/gtavi-cn/assets/atlas-extras/sunset-blush.webp",
@@ -18,11 +24,20 @@
             "credit": "本站制图 · 据 The Big Lead",
             "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/"
           }
+        ],
+        "aliases": [
+          "Sunset Blush · 日落腮红"
         ]
       },
       {
-        "name": "Ear Web Buzz Cut · 蛛网寸头",
-        "location": "Hamlet，先到 Righto Cash & Carry，朝西走进紧挨商店的拖车社区。杂志在一间拖车屋里。",
+        "name": "黑色蛛网寸头 · Black Ear Web Buzz Cut",
+        "styleType": "hair",
+        "styleKey": "magazine-074",
+        "character": "露西亚",
+        "region": "Hamlet",
+        "location": "Hamlet。从 Righto Cash & Carry 往西，找 Grisette Ave 上棕白相间的住宅。进入客厅，扫描玻璃茶几上的杂志。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-074",
+        "sourceUrl": "https://www.dexerto.com/wikis/gta-6/hairstyles/black-ear-web-buzz-cut/",
         "images": [
           {
             "url": "/gtavi-cn/assets/atlas-extras/ear-web.webp",
@@ -30,11 +45,22 @@
             "credit": "本站制图 · 据 The Big Lead",
             "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/"
           }
+        ],
+        "aliases": [
+          "Ear Web Buzz Cut",
+          "Lucia Buzz Cut",
+          "Ear Web Buzz Cut · 蛛网寸头"
         ]
       },
       {
-        "name": "Goth Garnet · 哥特石榴红妆",
-        "location": "Hamlet，地图上从警局往北找仓库。进仓库后一直走到后侧办公室，扫描杂志。",
+        "name": "哥特石榴红妆 · Gothic Garnet",
+        "styleType": "makeup",
+        "styleKey": "magazine-082",
+        "character": "露西亚",
+        "region": "Hamlet",
+        "location": "Hamlet。找到警局对面的 Sequoia Theater，从侧门进去走到后方，检查通向储物间的走廊地面。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-082",
+        "sourceUrl": "https://patchcrazy.co.uk/all-lucias-magazine-styles-locations-gta-6/",
         "images": [
           {
             "url": "/gtavi-cn/assets/atlas-extras/goth-garnet.webp",
@@ -42,11 +68,20 @@
             "credit": "本站制图 · 据 The Big Lead",
             "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/"
           }
+        ],
+        "aliases": [
+          "Goth Garnet · 哥特石榴红妆"
         ]
       },
       {
-        "name": "High Bun and Mymy Clip · 高发髻与发夹",
-        "location": "Capri 东南伸出的岬角根部。找楼上有 Franklin Turner 金卡的房屋，发型杂志也在楼上，适用于露西亚。",
+        "name": "高发髻与 MyMy 发夹 · High Bun & MyMy Clip",
+        "styleType": "hair",
+        "styleKey": "magazine-053",
+        "character": "露西亚",
+        "region": "Capri",
+        "location": "Capri。沿 Coconut Cove Ct 找临水大宅。上楼留意靠窗的小隔间，扫描白色矮凳上的杂志。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-053",
+        "sourceUrl": "https://patchcrazy.co.uk/all-lucias-magazine-styles-locations-gta-6/",
         "images": [
           {
             "url": "/gtavi-cn/assets/atlas-extras/mymy-clip.webp",
@@ -54,11 +89,20 @@
             "credit": "本站制图 · 据 The Big Lead",
             "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/"
           }
+        ],
+        "aliases": [
+          "High Bun and Mymy Clip · 高发髻与发夹"
         ]
       },
       {
-        "name": "Light Blond Wavy Spikes · 浅金波浪短刺",
-        "location": "Catalan Key 南面的封闭住宅区，沿中段的几栋房屋查看后院。杰森的发型杂志放在一把日光躺椅上。",
+        "name": "浅金波浪短刺 · Light Blonde Wavy Spikes",
+        "styleType": "hair",
+        "styleKey": "magazine-080",
+        "character": "杰森",
+        "region": "Catalan Key",
+        "location": "Catalan Key。在 Ocean Sound Rd 找到临水的大宅，绕到后院游泳池。扫描靠水一侧躺椅上的杂志。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-080",
+        "sourceUrl": "https://www.dexerto.com/wikis/gta-6/hairstyles/light-blonde-wavy-spikes/",
         "images": [
           {
             "url": "/gtavi-cn/assets/atlas-extras/wavy-spikes.webp",
@@ -66,11 +110,20 @@
             "credit": "本站制图 · 据 The Big Lead",
             "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/"
           }
+        ],
+        "aliases": [
+          "Light Blond Wavy Spikes · 浅金波浪短刺"
         ]
       },
       {
-        "name": "Diamond Adorned Pink Cat Eye · 镶钻粉色猫眼妆",
-        "location": "Belville 镇中心北边的一排住宅，找到摆满人形模特的那栋，进客厅扫描桌上的杂志。",
+        "name": "镶钻粉色猫眼妆 · Diamond Adorned Pink Cat Eye",
+        "styleType": "makeup",
+        "styleKey": "magazine-071",
+        "character": "露西亚",
+        "region": "Belville",
+        "location": "Belville。到 Prosperity St 与 Grace Ave 一带，找屋里摆着许多人体模特的住宅，从后门进屋，检查餐桌。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-071",
+        "sourceUrl": "https://patchcrazy.co.uk/all-lucias-magazine-styles-locations-gta-6/",
         "images": [
           {
             "url": "/gtavi-cn/assets/atlas-extras/pink-cat-eye.webp",
@@ -78,11 +131,20 @@
             "credit": "本站制图 · 据 The Big Lead",
             "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/"
           }
+        ],
+        "aliases": [
+          "Diamond Adorned Pink Cat Eye · 镶钻粉色猫眼妆"
         ]
       },
       {
-        "name": "Spiky Bun and Framing · 尖发髻与脸侧碎发",
-        "location": "Vice Beach 南端有一栋底层连着三家服装店的高楼。露西亚的发型杂志在这栋楼的屋顶。",
+        "name": "尖发髻与脸侧碎发 · Spiky Bun & Framing",
+        "styleType": "hair",
+        "styleKey": "style-magazine-012",
+        "character": "露西亚",
+        "region": "Ocean Beach",
+        "location": "Ocean Beach。去 Thompson Ave 的 Annabelle Hotel & Suites，乘电梯上屋顶。沿墙找两张长椅，中间的木桌上就是杂志。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-012",
+        "sourceUrl": "https://patchcrazy.co.uk/all-lucias-magazine-styles-locations-gta-6/",
         "images": [
           {
             "url": "/gtavi-cn/assets/atlas-extras/spiky-bun.webp",
@@ -90,22 +152,254 @@
             "credit": "本站制图 · 据 The Big Lead",
             "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/"
           }
+        ],
+        "aliases": [
+          "Spiky Bun and Framing · 尖发髻与脸侧碎发"
+        ]
+      },
+      {
+        "name": "花饰发髻与波浪鬓发 · Floral Bun & Wavy Framing",
+        "styleType": "hair",
+        "styleKey": "magazine-085",
+        "character": "露西亚",
+        "region": "Decor District",
+        "location": "Decor District。在 NE 17th St 找 In House 摄影棚，从工作室进入储物间。杂志在地上，旁边有摄影灯和白袋子。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-085",
+        "sourceUrl": "https://www.dexerto.com/wikis/gta-6/hairstyles/floral-bun-and-wavy-framing/"
+      },
+      {
+        "name": "精灵短发 · Pixie Cut",
+        "styleType": "hair",
+        "styleKey": "style-magazine-004",
+        "character": "露西亚",
+        "region": "Washington Beach",
+        "location": "Washington Beach。去 Shorebeach Rd 的 Albany Hotel。抵达屋顶后往下层露台走，到小型按摩池旁扫描地上的杂志。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-004",
+        "sourceUrl": "https://www.dexerto.com/wikis/gta-6/hairstyles/pixie-cut/"
+      },
+      {
+        "name": "玫瑰色高双丸子头 · Rose High Twin Buns",
+        "styleType": "hair",
+        "styleKey": "style-magazine-013",
+        "character": "露西亚",
+        "region": "La Perle",
+        "location": "La Perle。在 Mirimar Dr 找黄色公寓楼，认门上的 05 号。进屋后检查卧室床面。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-013",
+        "sourceUrl": "https://patchcrazy.co.uk/all-lucias-magazine-styles-locations-gta-6/"
+      },
+      {
+        "name": "浅紫棕色九十年代海滩卷 · Lilac-Brown 90s Beachy Waves",
+        "styleType": "hair",
+        "styleKey": "magazine-083",
+        "character": "露西亚",
+        "region": "Starlet Motel，Gellhorn",
+        "location": "Starlet Motel，Gellhorn。走到星光旅馆的泳池东南角，找池边标着 3FT 的位置。两把蓝色折叠椅旁的地上放着杂志。",
+        "mapUrl": "https://gtabest.com/gta-6/map#place=magazine-083",
+        "sourceUrl": "https://www.dexerto.com/wikis/gta-6/hairstyles/lilac-brown-90s-beachy-waves/"
+      },
+      {
+        "name": "铂金渐层鲻鱼头 · Platinum Undercut Mullet",
+        "styleType": "hair",
+        "styleKey": "style-magazine-014",
+        "character": "杰森",
+        "region": "Port Gellhorn",
+        "location": "Port Gellhorn。到 Ignatius Rd 和 Gellhorn Ave 交会处的架高住宅。上外梯，绕阳台走到尽头，在躺椅与冷藏箱旁找杂志。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-014",
+        "sourceUrl": "https://www.pushsquare.com/guides/gta-6-magazine-style-locations"
+      },
+      {
+        "name": "红色玉米辫顶髻 · Red Braided Cornrows Top Knot",
+        "styleType": "hair",
+        "styleKey": "magazine-036",
+        "character": "杰森",
+        "region": "Key Lento",
+        "location": "Key Lento。找到 Dolphin Dr 沿岸的八角形酒店，上到屋顶。日光躺椅旁边有小桌，扫描两者之间的杂志。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-036",
+        "sourceUrl": "https://www.dexerto.com/wikis/gta-6/hairstyles/red-braided-cornrows-top-knot/"
+      },
+      {
+        "name": "红绿碎片寸头 · Green & Red Shards Buzz Cut",
+        "styleType": "hair",
+        "styleKey": "style-magazine-017",
+        "character": "杰森",
+        "region": "Southside",
+        "location": "Southside。在 El Joven Blvd 找到 Phil’s Ammu-Nation，从它和 Mrs B’s 之间的小巷进去，在尽头的维修间门口看地面。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-017",
+        "sourceUrl": "https://www.ign.com/wikis/gta-6/Magazine_Styles",
+        "aliases": [
+          "Green-Red Triangle Buzz Cut"
+        ]
+      },
+      {
+        "name": "金棕色侧分帘式发型 · Blonde-Brown Side Part Curtains",
+        "styleType": "hair",
+        "styleKey": "style-magazine-019",
+        "character": "杰森",
+        "region": "Ocean Beach",
+        "location": "Ocean Beach。去 Thompson Ave 上的 The Emerald。到屋顶西端，从日光躺椅的下方找。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-019",
+        "sourceUrl": "https://www.ign.com/wikis/gta-6/Magazine_Styles"
+      },
+      {
+        "name": "彩虹豹纹寸头 · Rainbow Leopard Buzz Cut",
+        "styleType": "hair",
+        "styleKey": "style-magazine-009",
+        "character": "杰森",
+        "region": "Bayside",
+        "location": "Bayside。沿 Delphino Cir 去水边公园，走到绿色遮阳篷下面。杂志在棋桌上。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-009",
+        "sourceUrl": "https://www.ign.com/wikis/gta-6/Magazine_Styles"
+      },
+      {
+        "name": "玫瑰色寸头 · Rose Buzz Cut",
+        "styleType": "hair",
+        "styleKey": "style-magazine-006",
+        "character": "杰森",
+        "region": "Balsero",
+        "location": "Balsero。去 NW 25th Pl 与 NW 26th St 路口的蓝色住宅，进客厅查看茶几。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-006",
+        "sourceUrl": "https://www.dexerto.com/wikis/gta-6/hairstyles/rose-buzz-cut/"
+      },
+      {
+        "name": "方形山羊胡 · Square Goatee",
+        "styleType": "beard",
+        "styleKey": "magazine-034",
+        "character": "杰森",
+        "region": "Key Lento",
+        "location": "Key Lento。到 Peach Palm Dr 与 Egret Ln 一带、Rusty Anchor 酒吧以东的拖车屋。进门向左，扫描卧室床上的杂志。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-034",
+        "sourceUrl": "https://www.dexerto.com/wikis/gta-6/hairstyles/square-goatee/"
+      },
+      {
+        "name": "牛仔马蹄胡 · Cowboy Horseshoe Mustache",
+        "styleType": "beard",
+        "styleKey": "magazine-059",
+        "character": "杰森",
+        "region": "Watson Bay",
+        "location": "Watson Bay。沿 Kingston Rd 找到临水住宅，上楼进卧室，在角落的椅子上找杂志。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-059",
+        "sourceUrl": "https://game-checklists.com/gta6/styles-checklist/"
+      },
+      {
+        "name": "海象胡 · Walrus Mustache",
+        "styleType": "beard",
+        "styleKey": "style-magazine-016",
+        "character": "杰森",
+        "region": "Tequesta",
+        "location": "Tequesta。去 SW 5th Ave 的 Eternity Apartments。找到位置最低的屋顶露台，在背靠中央平台的长椅上找。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-016",
+        "sourceUrl": "https://www.ign.com/wikis/gta-6/Magazine_Styles",
+        "note": "完整攻略称 Walrus Mustache，社区地图称 Hipster Mustache；地图对街区仅作粗略归类，请以上述公寓为准。",
+        "aliases": [
+          "Hipster Mustache"
+        ]
+      },
+      {
+        "name": "连鬓胡 · Mutton Chops",
+        "styleType": "beard",
+        "styleKey": "style-magazine-001",
+        "character": "杰森",
+        "region": "Watson Bay",
+        "location": "Watson Bay。去 Sweetbay Rd 上的 Plaza Island 旅馆。经过接待台走进走廊，扫描桌上的杂志。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-001",
+        "sourceUrl": "https://www.dexerto.com/wikis/gta-6/hairstyles/mutton-chops/"
+      },
+      {
+        "name": "范戴克胡 · Van Dyke",
+        "styleType": "beard",
+        "styleKey": "magazine-089",
+        "character": "杰森",
+        "region": "Decor District",
+        "location": "Decor District。到 NE 18th St 的购物中心，找到圆形阶梯和球形雕塑。沿着楼梯检查旁边喷泉的大理石台沿。",
+        "mapUrl": "https://gtabest.com/gta-6/map#place=magazine-089",
+        "sourceUrl": "https://www.dexerto.com/wikis/gta-6/hairstyles/van-dyke/",
+        "note": "商场附近有两份同名社区标记，认准旋梯顶层的雕塑。"
+      },
+      {
+        "name": "伐木工大胡子 · Lumberjack",
+        "styleType": "beard",
+        "styleKey": "style-magazine-005",
+        "character": "杰森",
+        "region": "Balsero",
+        "location": "Balsero。在 NW 22nd Pl 找院子里堆着杂物的白色拖车屋，进屋扫描沙发上的杂志。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-005",
+        "sourceUrl": "https://www.dexerto.com/wikis/gta-6/hairstyles/lumberjack/"
+      },
+      {
+        "name": "八十年代流行闪妆 · 80s Pop Shimmer",
+        "styleType": "makeup",
+        "styleKey": "style-magazine-020",
+        "character": "露西亚",
+        "region": "Balsero",
+        "location": "Balsero。去 NW 17th St 的 Worn Out Warehouse，从绿色仓库走进后侧办公室，找桌上的杂志。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-020",
+        "sourceUrl": "https://patchcrazy.co.uk/all-lucias-magazine-styles-locations-gta-6/"
+      },
+      {
+        "name": "蓝色烟熏妆 · Blue Smoky",
+        "styleType": "makeup",
+        "styleKey": "style-magazine-003",
+        "character": "露西亚",
+        "region": "Port Gellhorn",
+        "location": "Port Gellhorn。去 I-404 旁边的 Easy Inn。在室外泳池边找躺椅，化妆杂志就放在旁边的地面。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-003",
+        "sourceUrl": "https://www.pushsquare.com/guides/gta-6-magazine-style-locations"
+      },
+      {
+        "name": "橙紫霓虹猫眼妆 · Orange-Purple Neon Cat Eye",
+        "styleType": "makeup",
+        "styleKey": "style-magazine-002",
+        "character": "露西亚",
+        "region": "Ocean Beach",
+        "location": "Ocean Beach。去 Koko Blvd 的 Luxx Artemis Heights，坐电梯上顶层。穿过用餐区到露台，扫描木桌一角的杂志。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-002",
+        "sourceUrl": "https://patchcrazy.co.uk/all-lucias-magazine-styles-locations-gta-6/"
+      },
+      {
+        "name": "虎眼妆 · Tiger Eyes",
+        "styleType": "makeup",
+        "styleKey": "magazine-060",
+        "character": "露西亚",
+        "region": "Stockyard",
+        "location": "Stockyard。去 NE 15th St 的 Lot 6 仓库，上楼找靠近屋顶出口的办公室。检查房间中央的矮柜。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-060",
+        "sourceUrl": "https://patchcrazy.co.uk/all-lucias-magazine-styles-locations-gta-6/"
+      },
+      {
+        "name": "流行歌星妆 · Pop Star",
+        "styleType": "makeup",
+        "styleKey": "magazine-033",
+        "character": "露西亚",
+        "region": "Abismo Key 州立公园",
+        "location": "Abismo Key 州立公园。从停车场往东走到救生员办公室，绕向有 Staff Only 标识的后门。在白椅旁的地面扫描。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-033",
+        "sourceUrl": "https://www.pushsquare.com/guides/gta-6-magazine-style-locations",
+        "note": "社区地图还收录了同一后门旁的第二份标记，收集清单按一册计。",
+        "aliases": [
+          "Pop Star Make-up"
         ]
       }
-    ]
+    ],
+    "coverageLabel": "28 本杂志 · 均可地图定位"
   },
   {
     "id": "style-magazines-tattoos",
     "title": "纹身杂志",
     "total": 17,
     "unit": "项",
-    "description": "纹身杂志在游戏造型清单中占 17 项。这份路线按扫描地点整理；同一册出现的两个图案会在同一条说明里列出。",
-    "sourceName": "The Big Lead · Kirk McKeand 实玩",
-    "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
+    "description": "17 本纹身杂志按扫描地点列出。有些杂志会给杰森和露西亚解锁不同图案。到现场用游戏手机的 WAiNK 扫描封面，再去纹身店查看。",
+    "sourceName": "GTABase · 造型杂志地图",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine",
     "items": [
       {
-        "name": "Graffiti Point · 涂鸦纹身",
-        "location": "卡拉加山国家公园。沿山路走到森林防火瞭望塔，登上塔顶，扫描杂志。",
+        "name": "涂鸦纹身 · Graffiti Point",
+        "styleType": "tattoo",
+        "styleKey": "magazine-055",
+        "character": "双主角",
+        "region": "Mount Kalaga 国家公园",
+        "location": "Mount Kalaga 国家公园。登上公园内的木制防火瞭望塔，一直爬到顶层；在角落的工作台上用手机扫描。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-055",
+        "sourceUrl": "https://www.gamespot.com/articles/gta-6-magazine-tattoos-guide/",
         "images": [
           {
             "url": "/gtavi-cn/assets/atlas-extras/graffiti-point.webp",
@@ -113,12 +407,20 @@
             "credit": "本站制图 · 据 The Big Lead",
             "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/"
           }
+        ],
+        "aliases": [
+          "Graffiti Point · 涂鸦纹身"
         ]
       },
       {
-        "name": "The Tower & The High Priestess · 高塔与女祭司",
-        "location": "凯利县北部的 Hoffman Observatory。进天文台后停在底层，扫描床垫上的杂志；两款塔罗图案在同一册。",
-        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091632",
+        "name": "高塔与女祭司 · The Tower Tarot & The High Priestess Tarot",
+        "styleType": "tattoo",
+        "styleKey": "magazine-086",
+        "character": "双主角",
+        "region": "Hoffman Observatory",
+        "location": "Hoffman Observatory。从废弃天文台外的残车攀到平台，翻窗入内，落到下层后扫描床垫上的杂志。杰森对应高塔，露西亚对应女祭司。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-086",
+        "sourceUrl": "https://www.pushsquare.com/guides/gta-6-magazine-style-locations",
         "images": [
           {
             "url": "/gtavi-cn/assets/atlas-extras/tarot-tattoo.webp",
@@ -126,11 +428,20 @@
             "credit": "本站制图 · 据 The Big Lead",
             "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/"
           }
+        ],
+        "aliases": [
+          "The Tower & The High Priestess · 高塔与女祭司"
         ]
       },
       {
-        "name": "Humanatee & Seductive Mermaid · 海牛人与美人鱼",
-        "location": "Catalan Key 东北角，进入仓库的小房间扫描杂志；两幅图案使用同一个扫描位置。",
+        "name": "海牛人与美人鱼 · Humanatee & Seductive Mermaid",
+        "styleType": "tattoo",
+        "styleKey": "magazine-064",
+        "character": "双主角",
+        "region": "Catalan Key",
+        "location": "Catalan Key。找海洋馆附近、摆着美人鱼雕像的水边仓库。从侧门进储物区，到靠里的椅子旁检查地面。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-064",
+        "sourceUrl": "https://www.gamespot.com/articles/gta-6-magazine-tattoos-guide/",
         "images": [
           {
             "url": "/gtavi-cn/assets/atlas-extras/mermaid-tattoo.webp",
@@ -138,12 +449,20 @@
             "credit": "本站制图 · 据 The Big Lead",
             "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/"
           }
+        ],
+        "aliases": [
+          "Humanatee & Seductive Mermaid · 海牛人与美人鱼"
         ]
       },
       {
-        "name": "Glide or Die · 气垫船纹身",
-        "location": "从 Belpoint 向北前往 Sandbars 的最南一座岛。去岛的北部找失事气垫船，杂志就在残骸旁的躺椅边。",
-        "mapUrl": "https://www.gtasixmap.com/?marker=ign-1091631",
+        "name": "气垫船纹身 · Glide or Die Hovercraft",
+        "styleType": "tattoo",
+        "styleKey": "magazine-044",
+        "character": "双主角",
+        "region": "Sandbars",
+        "location": "Sandbars。登上 Sandbars 最南端的小岛，沿北岸找到搁浅的气垫船。在营地的两把沙滩椅旁检查地面。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-044",
+        "sourceUrl": "https://www.gamespot.com/articles/gta-6-magazine-tattoos-guide/",
         "images": [
           {
             "url": "/gtavi-cn/assets/atlas-extras/hovercraft-tattoo.webp",
@@ -151,9 +470,143 @@
             "credit": "本站制图 · 据 The Big Lead",
             "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/"
           }
+        ],
+        "aliases": [
+          "Glide or Die · 气垫船纹身"
         ]
+      },
+      {
+        "name": "地狱之环骷髅 · Circles of Hell Skull",
+        "styleType": "tattoo",
+        "styleKey": "magazine-042",
+        "character": "双主角",
+        "region": "Port Gellhorn",
+        "location": "Port Gellhorn。沿 Gellhorn Ave 找外墙写着 Welcome to the Hellhole 的黄色房子。绕到侧门，在门边红色台沿上找杂志。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-042",
+        "sourceUrl": "https://www.pushsquare.com/guides/gta-6-magazine-style-locations"
+      },
+      {
+        "name": "罪城怪物雕塑 · Vice City Monster Sculpture",
+        "styleType": "tattoo",
+        "styleKey": "magazine-111",
+        "character": "双主角",
+        "region": "Washington Beach",
+        "location": "Washington Beach。到 Flamingo Pkwy 桥下的 Neptune Rises 雕塑，绕到桥墩后，在坏椅子旁的地面搜寻。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-111",
+        "sourceUrl": "https://www.gamespot.com/articles/gta-6-magazine-tattoos-guide/"
+      },
+      {
+        "name": "僵尸鹿 · Zombie Deer",
+        "styleType": "tattoo",
+        "styleKey": "style-magazine-010",
+        "character": "双主角",
+        "region": "Grayson",
+        "location": "Grayson。在 SR-45 找到遭破坏的 Benson Rentals 门店，进办公室查看桌子底下。遇到锁门时先推进 Grayson 的黑猫与宠物墓园彩蛋。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-010",
+        "sourceUrl": "https://www.gamespot.com/articles/gta-6-magazine-tattoos-guide/"
+      },
+      {
+        "name": "启悟之桥 · The Bridge to Enlightenment",
+        "styleType": "tattoo",
+        "styleKey": "magazine-078",
+        "character": "双主角",
+        "region": "Frogswater 与 Gellhorn 之间",
+        "location": "Frogswater 与 Gellhorn 之间。去连接两地的河桥下方，进入帐篷营地，检查黄色帐篷前的地面。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-078",
+        "sourceUrl": "https://www.gamespot.com/articles/gta-6-magazine-tattoos-guide/"
+      },
+      {
+        "name": "以街为家 · Home Street Home",
+        "styleType": "tattoo",
+        "styleKey": "magazine-031",
+        "character": "双主角",
+        "region": "Gellhorn",
+        "location": "Gellhorn。沿 Butternut Rd 进入林中营地，找旧露营拖车和叠起来的塑料桌，查看拖车门前。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-031",
+        "sourceUrl": "https://www.gamespot.com/articles/gta-6-magazine-tattoos-guide/"
+      },
+      {
+        "name": "后院摔跤腰带与女摔跤手 · Backyard Wrestler Belt & Luchadora",
+        "styleType": "tattoo",
+        "styleKey": "magazine-051",
+        "character": "双主角",
+        "region": "Hamlet",
+        "location": "Hamlet。沿 Grisette Ave 找后院有 B.A.M. 摔跤擂台的房子。走到观赛沙发前，扫描沙发上的杂志。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-051",
+        "sourceUrl": "https://www.gamespot.com/articles/gta-6-magazine-tattoos-guide/"
+      },
+      {
+        "name": "火星男人与金星女人 · Men From Mars & Women From Venus",
+        "styleType": "tattoo",
+        "styleKey": "style-magazine-015",
+        "character": "双主角",
+        "region": "Ambrosia",
+        "location": "Ambrosia。去 Cedar St 的飞碟造型房屋，从前院进入，在草坪躺椅旁寻找。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-015",
+        "sourceUrl": "https://www.gamespot.com/articles/gta-6-magazine-tattoos-guide/"
+      },
+      {
+        "name": "自由之筏 · The Freedom Raft",
+        "styleType": "tattoo",
+        "styleKey": "magazine-050",
+        "character": "双主角",
+        "region": "Permit Keys",
+        "location": "Permit Keys。前往群岛中间的小岛，在北岸登陆；寻找废弃活动场地的木平台，检查平台上放着的杂志。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-050",
+        "sourceUrl": "https://www.gamespot.com/articles/gta-6-magazine-tattoos-guide/"
+      },
+      {
+        "name": "仙林地精 · Fairyland Forest Gnome",
+        "styleType": "tattoo",
+        "styleKey": "style-magazine-018",
+        "character": "双主角",
+        "region": "Lummox County",
+        "location": "Lummox County。在 SR-37 附近沿铁路找废弃露营车，认准车顶上的蓝椅。爬上车顶寻找杂志。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-018",
+        "sourceUrl": "https://www.gamespot.com/articles/gta-6-magazine-tattoos-guide/"
+      },
+      {
+        "name": "至死不渝与一生一爱 · Even Death Can’t Part Us & One Life, One Love",
+        "styleType": "tattoo",
+        "styleKey": "magazine-066",
+        "character": "双主角",
+        "region": "Mount Kalaga 国家公园",
+        "location": "Mount Kalaga 国家公园。从 Forest Mill Rd 找到林间情侣营地。到床垫和心形抱枕旁，在铺开的毯子上寻找。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-066",
+        "sourceUrl": "https://www.gamespot.com/articles/gta-6-magazine-tattoos-guide/"
+      },
+      {
+        "name": "开球恐龙 · Tee’d Off Dino",
+        "styleType": "tattoo",
+        "styleKey": "magazine-047",
+        "character": "双主角",
+        "region": "Frogswater",
+        "location": "Frogswater。沿 SR-32 找废弃的 Dino Golf 迷你高尔夫球场。在建筑后的露台上检查中间那张桌子。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-047",
+        "sourceUrl": "https://www.gamespot.com/articles/gta-6-magazine-tattoos-guide/"
+      },
+      {
+        "name": "搁浅货物 · Beached Cargo",
+        "styleType": "tattoo",
+        "styleKey": "magazine-073",
+        "character": "双主角",
+        "region": "Featherstone Islands",
+        "location": "Featherstone Islands。乘船到翻覆货轮 Meerwunder 附近的海滩，找着地且敞着门的蓝色集装箱。进入箱内检查地面。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-073",
+        "sourceUrl": "https://www.gamespot.com/articles/gta-6-magazine-tattoos-guide/"
+      },
+      {
+        "name": "流浪牛仔与流浪女牛仔 · Wandering Cowboy & Wandering Cowgirl",
+        "styleType": "tattoo",
+        "styleKey": "magazine-096",
+        "character": "双主角",
+        "region": "Bonanza",
+        "location": "Bonanza。在镇中心找到废弃教堂，从正门移开封门木板。进屋后找靠墙的长椅，杂志在椅面上。",
+        "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-096",
+        "sourceUrl": "https://www.gamespot.com/articles/gta-6-magazine-tattoos-guide/"
       }
-    ]
+    ],
+    "coverageLabel": "17 本杂志 · 均可地图定位"
   },
   {
     "id": "luxury-watches",

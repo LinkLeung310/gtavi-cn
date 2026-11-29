@@ -2170,5 +2170,414 @@
         }
       ]
     }
+  },
+  "style-magazines-looks": {
+    "日落腮红 · Sunset Blush": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-a340021c7ec5f06b.webp",
+      "alt": "日落腮红 · Sunset Blush 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3270,
+      "py": 6592,
+      "label": "日落腮红 · Sunset Blush",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-049"
+    },
+    "黑色蛛网寸头 · Black Ear Web Buzz Cut": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-53173bb3d0eb46d8.webp",
+      "alt": "黑色蛛网寸头 · Black Ear Web Buzz Cut 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3245,
+      "py": 5539,
+      "label": "黑色蛛网寸头 · Black Ear Web Buzz Cut",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-074"
+    },
+    "哥特石榴红妆 · Gothic Garnet": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-390a49c56122b7bf.webp",
+      "alt": "哥特石榴红妆 · Gothic Garnet 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3312,
+      "py": 5594,
+      "label": "哥特石榴红妆 · Gothic Garnet",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-082"
+    },
+    "高发髻与 MyMy 发夹 · High Bun & MyMy Clip": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-c5ebe96278a417e9.webp",
+      "alt": "高发髻与 MyMy 发夹 · High Bun & MyMy Clip 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 1519,
+      "py": 4185,
+      "label": "高发髻与 MyMy 发夹 · High Bun & MyMy Clip",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-053"
+    },
+    "浅金波浪短刺 · Light Blonde Wavy Spikes": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-b40eb5c742ab2327.webp",
+      "alt": "浅金波浪短刺 · Light Blonde Wavy Spikes 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4179,
+      "py": 5245,
+      "label": "浅金波浪短刺 · Light Blonde Wavy Spikes",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-080"
+    },
+    "镶钻粉色猫眼妆 · Diamond Adorned Pink Cat Eye": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-77d1d6bcd64472c4.webp",
+      "alt": "镶钻粉色猫眼妆 · Diamond Adorned Pink Cat Eye 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3709,
+      "py": 3136,
+      "label": "镶钻粉色猫眼妆 · Diamond Adorned Pink Cat Eye",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-071"
+    },
+    "尖发髻与脸侧碎发 · Spiky Bun & Framing": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-5a9d7563b4ca7f77.webp",
+      "alt": "尖发髻与脸侧碎发 · Spiky Bun & Framing 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4970,
+      "py": 4322,
+      "label": "尖发髻与脸侧碎发 · Spiky Bun & Framing",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-012"
+    },
+    "花饰发髻与波浪鬓发 · Floral Bun & Wavy Framing": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-5a7cb61c47c3fac9.webp",
+      "alt": "花饰发髻与波浪鬓发 · Floral Bun & Wavy Framing 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4214,
+      "py": 3481,
+      "label": "花饰发髻与波浪鬓发 · Floral Bun & Wavy Framing",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-085"
+    },
+    "精灵短发 · Pixie Cut": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-1909a140bce082bf.webp",
+      "alt": "精灵短发 · Pixie Cut 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 5043,
+      "py": 3550,
+      "label": "精灵短发 · Pixie Cut",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-004"
+    },
+    "玫瑰色高双丸子头 · Rose High Twin Buns": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-7555a0a15c658604.webp",
+      "alt": "玫瑰色高双丸子头 · Rose High Twin Buns 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3936,
+      "py": 3684,
+      "label": "玫瑰色高双丸子头 · Rose High Twin Buns",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-013"
+    },
+    "浅紫棕色九十年代海滩卷 · Lilac-Brown 90s Beachy Waves": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-ebda962af2b73e2d.webp",
+      "alt": "浅紫棕色九十年代海滩卷 · Lilac-Brown 90s Beachy Waves 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2290,
+      "py": 2962,
+      "label": "浅紫棕色九十年代海滩卷 · Lilac-Brown 90s Beachy Waves",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTA Best",
+      "sourceUrl": "https://gtabest.com/gta-6/map#place=magazine-083"
+    },
+    "铂金渐层鲻鱼头 · Platinum Undercut Mullet": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-35267aaf65c45204.webp",
+      "alt": "铂金渐层鲻鱼头 · Platinum Undercut Mullet 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 1661,
+      "py": 2863,
+      "label": "铂金渐层鲻鱼头 · Platinum Undercut Mullet",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-014"
+    },
+    "红色玉米辫顶髻 · Red Braided Cornrows Top Knot": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-7d3a125c9454312e.webp",
+      "alt": "红色玉米辫顶髻 · Red Braided Cornrows Top Knot 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3600,
+      "py": 6336,
+      "label": "红色玉米辫顶髻 · Red Braided Cornrows Top Knot",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-036"
+    },
+    "红绿碎片寸头 · Green & Red Shards Buzz Cut": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-4eb03587b47c3eb6.webp",
+      "alt": "红绿碎片寸头 · Green & Red Shards Buzz Cut 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3614,
+      "py": 5199,
+      "label": "红绿碎片寸头 · Green & Red Shards Buzz Cut",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-017"
+    },
+    "金棕色侧分帘式发型 · Blonde-Brown Side Part Curtains": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-d50c04c855cafc8a.webp",
+      "alt": "金棕色侧分帘式发型 · Blonde-Brown Side Part Curtains 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4951,
+      "py": 3846,
+      "label": "金棕色侧分帘式发型 · Blonde-Brown Side Part Curtains",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-019"
+    },
+    "彩虹豹纹寸头 · Rainbow Leopard Buzz Cut": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-2db481a3ffeafd1d.webp",
+      "alt": "彩虹豹纹寸头 · Rainbow Leopard Buzz Cut 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4194,
+      "py": 3833,
+      "label": "彩虹豹纹寸头 · Rainbow Leopard Buzz Cut",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-009"
+    },
+    "玫瑰色寸头 · Rose Buzz Cut": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-00c359d78df59977.webp",
+      "alt": "玫瑰色寸头 · Rose Buzz Cut 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3302,
+      "py": 4094,
+      "label": "玫瑰色寸头 · Rose Buzz Cut",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-006"
+    },
+    "方形山羊胡 · Square Goatee": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-2bea1b3e6d7035c4.webp",
+      "alt": "方形山羊胡 · Square Goatee 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3487,
+      "py": 6286,
+      "label": "方形山羊胡 · Square Goatee",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-034"
+    },
+    "牛仔马蹄胡 · Cowboy Horseshoe Mustache": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-c37907ff56090c81.webp",
+      "alt": "牛仔马蹄胡 · Cowboy Horseshoe Mustache 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2440,
+      "py": 5424,
+      "label": "牛仔马蹄胡 · Cowboy Horseshoe Mustache",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-059"
+    },
+    "海象胡 · Walrus Mustache": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-68db6fb6fb5a5d05.webp",
+      "alt": "海象胡 · Walrus Mustache 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3843,
+      "py": 4813,
+      "label": "海象胡 · Walrus Mustache",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-016"
+    },
+    "连鬓胡 · Mutton Chops": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-15f2d1eae9355432.webp",
+      "alt": "连鬓胡 · Mutton Chops 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2357,
+      "py": 5478,
+      "label": "连鬓胡 · Mutton Chops",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-001"
+    },
+    "范戴克胡 · Van Dyke": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-83eac01e830913f3.webp",
+      "alt": "范戴克胡 · Van Dyke 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4210,
+      "py": 3422,
+      "label": "范戴克胡 · Van Dyke",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTA Best",
+      "sourceUrl": "https://gtabest.com/gta-6/map#place=magazine-089"
+    },
+    "伐木工大胡子 · Lumberjack": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-2fcb2a305fdf0ecd.webp",
+      "alt": "伐木工大胡子 · Lumberjack 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3312,
+      "py": 4019,
+      "label": "伐木工大胡子 · Lumberjack",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-005"
+    },
+    "八十年代流行闪妆 · 80s Pop Shimmer": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-29cc3f818330c6d1.webp",
+      "alt": "八十年代流行闪妆 · 80s Pop Shimmer 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3691,
+      "py": 4090,
+      "label": "八十年代流行闪妆 · 80s Pop Shimmer",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-020"
+    },
+    "蓝色烟熏妆 · Blue Smoky": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-7bbd453cb8cfffb3.webp",
+      "alt": "蓝色烟熏妆 · Blue Smoky 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 1980,
+      "py": 2615,
+      "label": "蓝色烟熏妆 · Blue Smoky",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-003"
+    },
+    "橙紫霓虹猫眼妆 · Orange-Purple Neon Cat Eye": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-a0ed5853f168c8bc.webp",
+      "alt": "橙紫霓虹猫眼妆 · Orange-Purple Neon Cat Eye 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4858,
+      "py": 4201,
+      "label": "橙紫霓虹猫眼妆 · Orange-Purple Neon Cat Eye",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-002"
+    },
+    "虎眼妆 · Tiger Eyes": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-487556068be74f6d.webp",
+      "alt": "虎眼妆 · Tiger Eyes 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4126,
+      "py": 3563,
+      "label": "虎眼妆 · Tiger Eyes",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-060"
+    },
+    "流行歌星妆 · Pop Star": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-6ac5d202331694e5.webp",
+      "alt": "流行歌星妆 · Pop Star 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2337,
+      "py": 7075,
+      "label": "流行歌星妆 · Pop Star",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-033"
+    }
+  },
+  "style-magazines-tattoos": {
+    "涂鸦纹身 · Graffiti Point": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-fda25e6c899f53d1.webp",
+      "alt": "涂鸦纹身 · Graffiti Point 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2690,
+      "py": 1778,
+      "label": "涂鸦纹身 · Graffiti Point",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-055"
+    },
+    "高塔与女祭司 · The Tower Tarot & The High Priestess Tarot": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-f803fe3dd0bec5e3.webp",
+      "alt": "高塔与女祭司 · The Tower Tarot & The High Priestess Tarot 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2625,
+      "py": 2233,
+      "label": "高塔与女祭司 · The Tower Tarot & The High Priestess Tarot",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-086"
+    },
+    "海牛人与美人鱼 · Humanatee & Seductive Mermaid": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-35f0f9613b093e3f.webp",
+      "alt": "海牛人与美人鱼 · Humanatee & Seductive Mermaid 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4377,
+      "py": 4884,
+      "label": "海牛人与美人鱼 · Humanatee & Seductive Mermaid",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-064"
+    },
+    "气垫船纹身 · Glide or Die Hovercraft": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-739bf26c753271c5.webp",
+      "alt": "气垫船纹身 · Glide or Die Hovercraft 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 864,
+      "py": 3611,
+      "label": "气垫船纹身 · Glide or Die Hovercraft",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-044"
+    },
+    "地狱之环骷髅 · Circles of Hell Skull": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-b53818e3b30e703d.webp",
+      "alt": "地狱之环骷髅 · Circles of Hell Skull 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 1900,
+      "py": 2621,
+      "label": "地狱之环骷髅 · Circles of Hell Skull",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-042"
+    },
+    "罪城怪物雕塑 · Vice City Monster Sculpture": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-1856b78dcaf55c96.webp",
+      "alt": "罪城怪物雕塑 · Vice City Monster Sculpture 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 4791,
+      "py": 3204,
+      "label": "罪城怪物雕塑 · Vice City Monster Sculpture",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-111"
+    },
+    "僵尸鹿 · Zombie Deer": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-0e7517a6cbe6ec43.webp",
+      "alt": "僵尸鹿 · Zombie Deer 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2138,
+      "py": 1692,
+      "label": "僵尸鹿 · Zombie Deer",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-010"
+    },
+    "启悟之桥 · The Bridge to Enlightenment": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-adff24c8ee8d575c.webp",
+      "alt": "启悟之桥 · The Bridge to Enlightenment 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2375,
+      "py": 2797,
+      "label": "启悟之桥 · The Bridge to Enlightenment",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-078"
+    },
+    "以街为家 · Home Street Home": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-7b7aa949f861cb90.webp",
+      "alt": "以街为家 · Home Street Home 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2030,
+      "py": 3019,
+      "label": "以街为家 · Home Street Home",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-031"
+    },
+    "后院摔跤腰带与女摔跤手 · Backyard Wrestler Belt & Luchadora": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-9a986519dfd5bb7b.webp",
+      "alt": "后院摔跤腰带与女摔跤手 · Backyard Wrestler Belt & Luchadora 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3239,
+      "py": 5550,
+      "label": "后院摔跤腰带与女摔跤手 · Backyard Wrestler Belt & Luchadora",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-051"
+    },
+    "火星男人与金星女人 · Men From Mars & Women From Venus": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-79122469cc23a6a5.webp",
+      "alt": "火星男人与金星女人 · Men From Mars & Women From Venus 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3090,
+      "py": 2709,
+      "label": "火星男人与金星女人 · Men From Mars & Women From Venus",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-015"
+    },
+    "自由之筏 · The Freedom Raft": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-550f0bcb74a58f01.webp",
+      "alt": "自由之筏 · The Freedom Raft 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2065,
+      "py": 6637,
+      "label": "自由之筏 · The Freedom Raft",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-050"
+    },
+    "仙林地精 · Fairyland Forest Gnome": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-4e112cd02c9c7130.webp",
+      "alt": "仙林地精 · Fairyland Forest Gnome 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2242,
+      "py": 1797,
+      "label": "仙林地精 · Fairyland Forest Gnome",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-018"
+    },
+    "至死不渝与一生一爱 · Even Death Can’t Part Us & One Life, One Love": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-6ff88bc784ab9f76.webp",
+      "alt": "至死不渝与一生一爱 · Even Death Can’t Part Us & One Life, One Love 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 3290,
+      "py": 1765,
+      "label": "至死不渝与一生一爱 · Even Death Can’t Part Us & One Life, One Love",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-066"
+    },
+    "开球恐龙 · Tee’d Off Dino": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-f7b1b3dd8726bb56.webp",
+      "alt": "开球恐龙 · Tee’d Off Dino 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2598,
+      "py": 2812,
+      "label": "开球恐龙 · Tee’d Off Dino",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-047"
+    },
+    "搁浅货物 · Beached Cargo": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-33070e1435a73a3f.webp",
+      "alt": "搁浅货物 · Beached Cargo 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2294,
+      "py": 1195,
+      "label": "搁浅货物 · Beached Cargo",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-073"
+    },
+    "流浪牛仔与流浪女牛仔 · Wandering Cowboy & Wandering Cowgirl": {
+      "url": "/gtavi-cn/assets/atlas-pins/pin-270faf10abe04318.webp",
+      "alt": "流浪牛仔与流浪女牛仔 · Wandering Cowboy & Wandering Cowgirl 的地图位置，红色图钉底部的圆心为目标，右下角为周边图。",
+      "px": 2791,
+      "py": 1048,
+      "label": "流浪牛仔与流浪女牛仔 · Wandering Cowboy & Wandering Cowgirl",
+      "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-096"
+    }
   }
 }

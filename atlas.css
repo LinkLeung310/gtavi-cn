@@ -71,5 +71,11 @@
 .atlas-map-selection img{width:min(100%,22rem);height:auto;display:block}
 .atlas-map-selection:empty{display:none}
 .atlas-map-source{padding-top:.5rem}
+.style-map-shortcuts{display:flex;flex-wrap:wrap;gap:.45rem;padding:.7rem 0}
+.atlas-point-map>.style-map-shortcuts{padding:.65rem 1rem .9rem}
+.style-map-shortcuts a{display:inline-flex;align-items:center;min-height:2.6rem;padding:.4rem .85rem;border:1px solid #817a95;border-radius:.35rem;background:#252636;color:#fff;font-weight:650;text-decoration:none}
+.style-map-shortcuts a:hover,.style-map-shortcuts a:focus-visible{border-color:#ff91c6}
+.style-map-shortcuts a[aria-current=true]{border-color:#ff98c8;background:#ff98c8;color:#211323}
+.atlas-point-map[data-style-active] .atlas-map-dot:not([hidden]){width:.88rem;height:.88rem}
 @media(max-width:720px){.atlas-map-layout{grid-template-columns:1fr}.atlas-map-stage{height:clamp(20rem,55vh,28rem)}.atlas-map-dot{width:.55rem;height:.55rem}.atlas-map-panel{padding:.7rem .85rem}}
 

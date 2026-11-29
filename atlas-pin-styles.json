@@ -1,0 +1,407 @@
+[
+  {
+    "groupId": "style-magazines-looks",
+    "itemName": "日落腮红 · Sunset Blush",
+    "px": 3270,
+    "py": 6592,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-049",
+    "markerId": "magazine-049",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-looks",
+    "itemName": "黑色蛛网寸头 · Black Ear Web Buzz Cut",
+    "px": 3245,
+    "py": 5539,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-074",
+    "markerId": "magazine-074",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-looks",
+    "itemName": "哥特石榴红妆 · Gothic Garnet",
+    "px": 3312,
+    "py": 5594,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-082",
+    "markerId": "magazine-082",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-looks",
+    "itemName": "高发髻与 MyMy 发夹 · High Bun & MyMy Clip",
+    "px": 1519,
+    "py": 4185,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-053",
+    "markerId": "magazine-053",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-looks",
+    "itemName": "浅金波浪短刺 · Light Blonde Wavy Spikes",
+    "px": 4179,
+    "py": 5245,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-080",
+    "markerId": "magazine-080",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-looks",
+    "itemName": "镶钻粉色猫眼妆 · Diamond Adorned Pink Cat Eye",
+    "px": 3709,
+    "py": 3136,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-071",
+    "markerId": "magazine-071",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-looks",
+    "itemName": "尖发髻与脸侧碎发 · Spiky Bun & Framing",
+    "px": 4970,
+    "py": 4322,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-012",
+    "markerId": "style-magazine-012",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-looks",
+    "itemName": "花饰发髻与波浪鬓发 · Floral Bun & Wavy Framing",
+    "px": 4214,
+    "py": 3481,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-085",
+    "markerId": "magazine-085",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-looks",
+    "itemName": "精灵短发 · Pixie Cut",
+    "px": 5043,
+    "py": 3550,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-004",
+    "markerId": "style-magazine-004",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-looks",
+    "itemName": "玫瑰色高双丸子头 · Rose High Twin Buns",
+    "px": 3936,
+    "py": 3684,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-013",
+    "markerId": "style-magazine-013",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-looks",
+    "itemName": "浅紫棕色九十年代海滩卷 · Lilac-Brown 90s Beachy Waves",
+    "px": 2290,
+    "py": 2962,
+    "sourceUrl": "https://gtabest.com/gta-6/map#place=magazine-083",
+    "markerId": "magazine-083",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTA Best"
+  },
+  {
+    "groupId": "style-magazines-looks",
+    "itemName": "铂金渐层鲻鱼头 · Platinum Undercut Mullet",
+    "px": 1661,
+    "py": 2863,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-014",
+    "markerId": "style-magazine-014",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-looks",
+    "itemName": "红色玉米辫顶髻 · Red Braided Cornrows Top Knot",
+    "px": 3600,
+    "py": 6336,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-036",
+    "markerId": "magazine-036",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-looks",
+    "itemName": "红绿碎片寸头 · Green & Red Shards Buzz Cut",
+    "px": 3614,
+    "py": 5199,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-017",
+    "markerId": "style-magazine-017",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-looks",
+    "itemName": "金棕色侧分帘式发型 · Blonde-Brown Side Part Curtains",
+    "px": 4951,
+    "py": 3846,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-019",
+    "markerId": "style-magazine-019",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-looks",
+    "itemName": "彩虹豹纹寸头 · Rainbow Leopard Buzz Cut",
+    "px": 4194,
+    "py": 3833,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-009",
+    "markerId": "style-magazine-009",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-looks",
+    "itemName": "玫瑰色寸头 · Rose Buzz Cut",
+    "px": 3302,
+    "py": 4094,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-006",
+    "markerId": "style-magazine-006",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-looks",
+    "itemName": "方形山羊胡 · Square Goatee",
+    "px": 3487,
+    "py": 6286,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-034",
+    "markerId": "magazine-034",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-looks",
+    "itemName": "牛仔马蹄胡 · Cowboy Horseshoe Mustache",
+    "px": 2440,
+    "py": 5424,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-059",
+    "markerId": "magazine-059",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-looks",
+    "itemName": "海象胡 · Walrus Mustache",
+    "px": 3843,
+    "py": 4813,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-016",
+    "markerId": "style-magazine-016",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-looks",
+    "itemName": "连鬓胡 · Mutton Chops",
+    "px": 2357,
+    "py": 5478,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-001",
+    "markerId": "style-magazine-001",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-looks",
+    "itemName": "范戴克胡 · Van Dyke",
+    "px": 4210,
+    "py": 3422,
+    "sourceUrl": "https://gtabest.com/gta-6/map#place=magazine-089",
+    "markerId": "magazine-089",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTA Best"
+  },
+  {
+    "groupId": "style-magazines-looks",
+    "itemName": "伐木工大胡子 · Lumberjack",
+    "px": 3312,
+    "py": 4019,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-005",
+    "markerId": "style-magazine-005",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-looks",
+    "itemName": "八十年代流行闪妆 · 80s Pop Shimmer",
+    "px": 3691,
+    "py": 4090,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-020",
+    "markerId": "style-magazine-020",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-looks",
+    "itemName": "蓝色烟熏妆 · Blue Smoky",
+    "px": 1980,
+    "py": 2615,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-003",
+    "markerId": "style-magazine-003",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-looks",
+    "itemName": "橙紫霓虹猫眼妆 · Orange-Purple Neon Cat Eye",
+    "px": 4858,
+    "py": 4201,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-002",
+    "markerId": "style-magazine-002",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-looks",
+    "itemName": "虎眼妆 · Tiger Eyes",
+    "px": 4126,
+    "py": 3563,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-060",
+    "markerId": "magazine-060",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-looks",
+    "itemName": "流行歌星妆 · Pop Star",
+    "px": 2337,
+    "py": 7075,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-033",
+    "markerId": "magazine-033",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-tattoos",
+    "itemName": "涂鸦纹身 · Graffiti Point",
+    "px": 2690,
+    "py": 1778,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-055",
+    "markerId": "magazine-055",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-tattoos",
+    "itemName": "高塔与女祭司 · The Tower Tarot & The High Priestess Tarot",
+    "px": 2625,
+    "py": 2233,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-086",
+    "markerId": "magazine-086",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-tattoos",
+    "itemName": "海牛人与美人鱼 · Humanatee & Seductive Mermaid",
+    "px": 4377,
+    "py": 4884,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-064",
+    "markerId": "magazine-064",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-tattoos",
+    "itemName": "气垫船纹身 · Glide or Die Hovercraft",
+    "px": 864,
+    "py": 3611,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-044",
+    "markerId": "magazine-044",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-tattoos",
+    "itemName": "地狱之环骷髅 · Circles of Hell Skull",
+    "px": 1900,
+    "py": 2621,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-042",
+    "markerId": "magazine-042",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-tattoos",
+    "itemName": "罪城怪物雕塑 · Vice City Monster Sculpture",
+    "px": 4791,
+    "py": 3204,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-111",
+    "markerId": "magazine-111",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-tattoos",
+    "itemName": "僵尸鹿 · Zombie Deer",
+    "px": 2138,
+    "py": 1692,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-010",
+    "markerId": "style-magazine-010",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-tattoos",
+    "itemName": "启悟之桥 · The Bridge to Enlightenment",
+    "px": 2375,
+    "py": 2797,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-078",
+    "markerId": "magazine-078",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-tattoos",
+    "itemName": "以街为家 · Home Street Home",
+    "px": 2030,
+    "py": 3019,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-031",
+    "markerId": "magazine-031",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-tattoos",
+    "itemName": "后院摔跤腰带与女摔跤手 · Backyard Wrestler Belt & Luchadora",
+    "px": 3239,
+    "py": 5550,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-051",
+    "markerId": "magazine-051",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-tattoos",
+    "itemName": "火星男人与金星女人 · Men From Mars & Women From Venus",
+    "px": 3090,
+    "py": 2709,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-015",
+    "markerId": "style-magazine-015",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-tattoos",
+    "itemName": "自由之筏 · The Freedom Raft",
+    "px": 2065,
+    "py": 6637,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-050",
+    "markerId": "magazine-050",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-tattoos",
+    "itemName": "仙林地精 · Fairyland Forest Gnome",
+    "px": 2242,
+    "py": 1797,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-018",
+    "markerId": "style-magazine-018",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-tattoos",
+    "itemName": "至死不渝与一生一爱 · Even Death Can’t Part Us & One Life, One Love",
+    "px": 3290,
+    "py": 1765,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-066",
+    "markerId": "magazine-066",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-tattoos",
+    "itemName": "开球恐龙 · Tee’d Off Dino",
+    "px": 2598,
+    "py": 2812,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-047",
+    "markerId": "magazine-047",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-tattoos",
+    "itemName": "搁浅货物 · Beached Cargo",
+    "px": 2294,
+    "py": 1195,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-073",
+    "markerId": "magazine-073",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  },
+  {
+    "groupId": "style-magazines-tattoos",
+    "itemName": "流浪牛仔与流浪女牛仔 · Wandering Cowboy & Wandering Cowgirl",
+    "px": 2791,
+    "py": 1048,
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-096",
+    "markerId": "magazine-096",
+    "credit": "底图 Rockstar Games / GTA6Wiki.eu · 点位 GTABase"
+  }
+]

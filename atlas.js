@@ -20,7 +20,7 @@
   const browse=document.querySelector('[data-atlas-browse]');
   const params=new URLSearchParams(location.search);
   let queryPage=1,ready,rows;
-  const normalize=s=>s.normalize('NFKC').toLowerCase().trim();
+  const normalize=s=>s.normalize('NFKC').replaceAll('文身','纹身').toLowerCase().trim();
 
   function pageButton(label,number) {
     const b=document.createElement('button');
@@ -34,7 +34,7 @@
     browse.hidden=Boolean(q);
     if (!q) return;
     try {
-      ready ||= fetch('/gtavi-cn/atlas-search.json').then(r=>{if(!r.ok)throw Error();return r.json();});
+      ready ||= fetch('/gtavi-cn/atlas-search.json?v=styles-1').then(r=>{if(!r.ok)throw Error();return r.json();});
       rows ||= await ready;
     } catch {
       ready=undefined;browse.hidden=false;info.textContent='搜索索引暂时无法加载，可从下方分类查找。';return;
