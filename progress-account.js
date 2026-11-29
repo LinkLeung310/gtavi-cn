@@ -187,9 +187,11 @@
       e.preventDefault();const submit=form.querySelector('[type=submit]');if(submit.disabled)return;
       submit.disabled=true;authMessage.textContent='正在连接账号服务…';
       try{
-        const data=await request('/'+mode,'POST',{username:form.elements.username.value.trim(),password:form.elements.password.value});
+        const visitorId=await window.atlasVisitor?.identityForAuth();
+        const data=await request('/'+mode,'POST',{username:form.elements.username.value.trim(),password:form.elements.password.value,...(visitorId?{visitorId}:{})});
         if(!data.user?.username || !data.token)throw Error('登录响应异常，请稍后再试。');
         put(sessionKey,JSON.stringify({user:{username:data.user.username},token:data.token}));
+        window.atlasVisitor?.sessionChanged();
         form.reset();form.hidden=true;message='';lastSync=0;refresh();await sync();
       }catch(err){authMessage.textContent=err.status?err.message:'无法连接账号服务，请稍后重试。访客进度仍可使用。';}
       finally{submit.disabled=false;}
