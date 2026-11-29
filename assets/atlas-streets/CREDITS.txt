@@ -1,0 +1,10 @@
+GTA VI Map Tiles (CC BY 4.0) — https://map.gtadb.org
+Copyright © 2025–2026 GTADB.ORG and contributors.
+Source: https://github.com/rolux/gtadb.org/tree/b1dcf103283475a78c4eabff15eb7718c4d3e0bc/maps/tiles/6/day
+License: https://creativecommons.org/licenses/by/4.0/
+Upstream data terms: https://github.com/rolux/gtadb.org/blob/b1dcf103283475a78c4eabff15eb7718c4d3e0bc/LICENSE-DATA
+
+The Chinese GTA VI guide reprojected the day radar onto its collectible-map coordinate grid,
+resampled it at four zoom levels, retiled it, and converted the output to WebP.
+本中文攻略站将日间雷达底图与既有收藏品坐标对齐，按四种比例重采样并转为 WebP。
+游戏地图美术与商标归 Rockstar Games / Take-Two Interactive 所有。本项目为非官方玩家攻略。

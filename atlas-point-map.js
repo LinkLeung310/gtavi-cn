@@ -15,16 +15,12 @@
   const zooms = [1, 1.8, 3.2, 5];
   let level = 0;
   let current = -1;
+  let street;
   const done = row => row.parts?.length ? row.parts.every(p=>window.collectionProgress?.has(p.key)) : !!window.collectionProgress?.has(row.key);
   const matches = row => (!group.value || row.group === group.value) && (!hideDone.checked || !done(row));
   function preview(row,p,title){
-    if(row.img){
-      const link=document.createElement('a'),img=document.createElement('img');
-      link.href=row.img;link.target='_blank';link.rel='noreferrer';
-      img.src=row.img;img.alt=title+'的局部定位图，点击放大';img.width=960;img.height=600;link.append(img);return link;
-    }
     const canvas=document.createElement('canvas');canvas.width=720;canvas.height=400;
-    canvas.setAttribute('role','img');canvas.setAttribute('aria-label',title+'的局部定位图，标记在正中央');
+    canvas.setAttribute('role','img');canvas.setAttribute('aria-label',title+'的街区定位图，标记在正中央');
     Object.assign(canvas.dataset,{x:p.x,y:p.y,kind:p.kind});
     queueMicrotask(()=>window.atlasRenderCrop?.(canvas));
     return canvas;
@@ -49,16 +45,39 @@
     if (current >= 0) dots[current].classList.remove('is-current');
     current = i;
     selection.replaceChildren();
-    if (i < 0) {target.value = ''; return;}
+    if (i < 0) {target.value = ''; street?.highlight(null); return;}
     const p = points[i];
     dots[i].classList.add('is-current');
     if (rowIndex < 0) rowIndex = p.rows.findIndex(matches);
     const row = p.rows[rowIndex];
+    if(!row)return;
+    street?.highlight(p);
     target.value = i + '/' + rowIndex;
     const title = document.createElement('h3');
     title.textContent = row.label && row.label!==row.name ? row.name+' · '+row.label : row.name;
     const route = document.createElement('p'); route.textContent = (row.character ? row.character+' · ' : '')+row.location;
-    selection.append(title,preview(row,p,title.textContent),route);
+    const accuracy=document.createElement('small');accuracy.className='atlas-target-type';
+    accuracy.textContent=p.kind==='landmark'?'附近参照 · 按路线寻找目标':'目标坐标';
+    selection.append(accuracy,title);
+    if(row.placeHint||row.entrance||row.floor){
+      const detail=document.createElement('p');detail.className='atlas-target-detail';
+      detail.textContent=[row.placeHint,row.entrance&&'入口 · '+row.entrance,row.floor&&'楼层 · '+row.floor].filter(Boolean).join('　');
+      selection.append(detail);
+    }
+    selection.append(route);
+    if(street){
+      const close=document.createElement('button');close.type='button';close.className='atlas-street-focus';close.textContent=p.kind==='landmark'?'放大参照位置':'放大到建筑附近';
+      close.addEventListener('click',()=>{street.closePlace();street.focusPoint(p);stage.scrollIntoView({block:'nearest'});});selection.append(close);
+    }
+    if(row.photo?.url){
+      const figure=document.createElement('figure'),link=document.createElement('a'),img=document.createElement('img'),caption=document.createElement('figcaption');
+      figure.className='atlas-target-photo';link.href=row.photo.url;link.target='_blank';link.rel='noreferrer';
+      img.alt=row.photo.alt||row.name+'的实机画面';img.src=row.photo.url;img.loading='lazy';img.decoding='async';
+      caption.textContent=row.photo.alt||'实机画面';
+      if(row.photo.sourceUrl){const src=document.createElement('a');src.href=row.photo.sourceUrl;src.target='_blank';src.rel='noreferrer';src.textContent=row.photo.credit||'图片出处';caption.append(' · ',src);}
+      link.append(img);figure.append(link,caption);selection.append(figure);
+    }
+    selection.append(preview(row,p,title.textContent));
     if(row.key && window.collectionProgress)for(const p of row.parts||[{key:row.key}]) selection.append(window.collectionProgress.button(p.key,p.label));
     p.rows.forEach((r,j) => {
       if (j !== rowIndex && !matches(r)) return;
@@ -71,7 +90,7 @@
       source.href=row.mapSource; source.target='_blank'; source.rel='noreferrer';
       source.textContent='核对来源地图'; selection.append(source);
     }
-    if (recenter) centerOn(p.x / 5775, p.y / 7900);
+    if (recenter) {if(street)street.focusPoint(p);else centerOn(p.x / 5775, p.y / 7900);}
   }
   function filter(restore=false) {
     const previous=restore && target.value;
@@ -99,6 +118,7 @@
       const active = kind.value==='pin' && (style ? a.dataset.styleFilter===style : !group.value && !a.dataset.styleFilter);
       if (active) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');
     }
+    street?.updateResults();
   }
   function changeLayer() {
     const nearby = kind.value === 'landmark';
@@ -117,6 +137,7 @@
   }
   function shareSelection() {
     const u=new URL(location.href);
+    if(street?.placeId&&!target.value)u.searchParams.set('place',street.placeId);else u.searchParams.delete('place');
     const style=selectedStyle();
     const [i,j]=target.value.split('/').map(Number);
     const key=target.value && points[i]?.rows[j]?.styleKey;
@@ -131,22 +152,24 @@
     const params=new URLSearchParams(location.search);
     const style=params.get('style'), key=params.get('item');
     kind.value='pin'; changeLayer();
+    if(params.get('place')&&street){map.open=true;street.applyPlace(params.get('place'));return;}
+    street?.closePlace();
     const collect=params.get('collect');
     if(collect){
       const at=params.get('at');
       const candidates=points.map((p,i)=>({p,i,j:p.rows.findIndex(r=>(r.mapKey||r.key)===collect)})).filter(c=>c.j>=0);
       const hit=candidates.find(c=>c.p.x+','+c.p.y===at)||candidates.find(c=>c.p.kind==='pin')||candidates[0];
-      if(hit){map.open=true;kind.value=hit.p.kind;changeLayer();group.value=hit.p.rows[hit.j].group;filter();if(!level)zoom(1);choose(hit.i,hit.j,true);}
+      if(hit){map.open=true;kind.value=hit.p.kind;changeLayer();group.value=hit.p.rows[hit.j].group;filter();if(!street&&!level)zoom(1);choose(hit.i,hit.j,true);}
       return;
     }
-    if (!style || !shortcuts.some(a=>a.dataset.styleFilter===style)) return;
+    if (!style || !shortcuts.some(a=>a.dataset.styleFilter===style)) {street?.command('reset');return;}
     map.open=true;
     group.value='style-'+style; filter();
-    if (!key) return;
+    if (!key) {street?.fitPoints(points.filter((p,i)=>!dots[i].hidden));return;}
     for (const [i,p] of points.entries()) {
       const j=p.rows.findIndex(r=>r.styleKey===key && matches(r));
       if (j<0 || p.kind!==kind.value) continue;
-      if (!level) zoom(1);
+      if (!street&&!level) zoom(1);
       choose(i,j,true);
       break;
     }
@@ -160,27 +183,37 @@
     applyLocation(); map.open=true;
   });
   window.addEventListener('popstate',applyLocation);
-  kind.addEventListener('change', () => { changeLayer(); shareSelection(); });
-  group.addEventListener('change', () => { filter(); shareSelection(); });
+  kind.addEventListener('change', () => { street?.closePlace();changeLayer();street?.command('reset');shareSelection(); });
+  group.addEventListener('change', () => { street?.closePlace();filter();street?.fitPoints(points.filter((p,i)=>!dots[i].hidden));shareSelection(); });
   hideDone.addEventListener('change',()=>{filter(true);shareSelection();});
   document.addEventListener('collection-progress-change',()=>filter(true));
   document.addEventListener('collection-progress-ready',()=>filter(true));
   target.addEventListener('change', () => {
+    street?.closePlace();
     if (!target.value) choose(-1,-1,false);
     else { const [i,j] = target.value.split('/').map(Number); choose(i,j,true); }
     shareSelection();
   });
   dots.forEach((dot,i) => dot.addEventListener('click', event => {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-    event.preventDefault(); choose(i,-1,false); shareSelection();
+    event.preventDefault(); street?.closePlace();choose(i,-1,Boolean(street)); shareSelection();
   }));
   map.querySelectorAll('[data-map-zoom]').forEach(button => button.addEventListener('click', () => {
     const mode = button.dataset.mapZoom;
-    zoom(mode === 'reset' ? 0 : level + (mode === 'in' ? 1 : -1));
+    if(street)street.command(mode);else zoom(mode === 'reset' ? 0 : level + (mode === 'in' ? 1 : -1));
   }));
   function followHash() { if (location.hash === '#map') map.open = true; }
   window.addEventListener('hashchange', followHash);
   for (const el of map.querySelectorAll('.atlas-map-filters,.atlas-map-toolbar')) el.hidden = false;
   map.querySelector('[data-map-zoom="out"]').disabled = true;
+  street=window.AtlasStreetMap?.mount(map,points,{
+    clearSelection(){choose(-1,-1,false);},
+    isHidden(row){return hideDone.checked&&done(row);},
+    select(i,j){
+      const p=points[i],row=p.rows[j];
+      if(hideDone.checked&&done(row))hideDone.checked=false;
+      kind.value=p.kind;changeLayer();group.value=row.group;filter();choose(i,j,true);shareSelection();
+    }
+  });
   applyLocation(); followHash();
 })();

@@ -1,0 +1,48 @@
+{
+  "world": {
+    "width": 5775,
+    "height": 7900
+  },
+  "levels": [
+    {
+      "id": 0,
+      "span": 1024,
+      "size": 512,
+      "columns": 6,
+      "rows": 8,
+      "url": "assets/atlas-streets/z0/{x}/{y}.webp"
+    },
+    {
+      "id": 1,
+      "span": 512,
+      "size": 512,
+      "columns": 12,
+      "rows": 16,
+      "url": "assets/atlas-streets/z1/{x}/{y}.webp"
+    },
+    {
+      "id": 2,
+      "span": 256,
+      "size": 512,
+      "columns": 23,
+      "rows": 31,
+      "url": "assets/atlas-streets/z2/{x}/{y}.webp"
+    },
+    {
+      "id": 3,
+      "span": 128,
+      "size": 512,
+      "columns": 46,
+      "rows": 62,
+      "url": "assets/atlas-streets/z3/{x}/{y}.webp"
+    }
+  ],
+  "overview": "assets/atlas-streets/overview.webp",
+  "sourceName": "GTA VI Map Tiles · GTADB.org and contributors",
+  "sourceUrl": "https://map.gtadb.org/",
+  "repositoryUrl": "https://github.com/rolux/gtadb.org/tree/b1dcf103283475a78c4eabff15eb7718c4d3e0bc/maps/tiles/6/day",
+  "licenseName": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "日间游戏地图按本站点位投影重新采样、分层切片并转为 WebP。",
+  "gameArtwork": "Rockstar Games / Take-Two Interactive"
+}

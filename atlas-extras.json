@@ -19,6 +19,27 @@
         "sourceUrl": "https://www.pushsquare.com/guides/gta-6-magazine-style-locations",
         "images": [
           {
+            "url": "/gtavi-cn/assets/atlas-extras/style-field/magazine-049-1.webp",
+            "alt": "Sunset Dr 临水蓝绿色房屋外观",
+            "credit": "Push Square",
+            "sourceUrl": "https://www.pushsquare.com/guides/gta-6-magazine-style-locations#makeup-sunset-blush",
+            "kind": "photo"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/style-field/magazine-049-2.webp",
+            "alt": "进门后向右侧卧室前进",
+            "credit": "Push Square",
+            "sourceUrl": "https://www.pushsquare.com/guides/gta-6-magazine-style-locations#makeup-sunset-blush",
+            "kind": "photo"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/style-field/magazine-049-3.webp",
+            "alt": "卧室床上的杂志位置",
+            "credit": "Push Square",
+            "sourceUrl": "https://www.pushsquare.com/guides/gta-6-magazine-style-locations#makeup-sunset-blush",
+            "kind": "photo"
+          },
+          {
             "url": "/gtavi-cn/assets/atlas-extras/sunset-blush.webp",
             "alt": "寻路顺序示意，Key Lento，前往岛的北岸，然后北岸住宅，进入临海的房屋，然后卧室杂志，用手机扫描封面。",
             "credit": "本站制图 · 据 The Big Lead",
@@ -205,7 +226,30 @@
         "region": "Port Gellhorn",
         "location": "Port Gellhorn。到 Ignatius Rd 和 Gellhorn Ave 交会处的架高住宅。上外梯，绕阳台走到尽头，在躺椅与冷藏箱旁找杂志。",
         "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-014",
-        "sourceUrl": "https://www.pushsquare.com/guides/gta-6-magazine-style-locations"
+        "sourceUrl": "https://www.pushsquare.com/guides/gta-6-magazine-style-locations",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/style-field/style-magazine-014-1.webp",
+            "alt": "Ignatius Rd 架高住宅外观",
+            "credit": "Push Square",
+            "sourceUrl": "https://www.pushsquare.com/guides/gta-6-magazine-style-locations#hair-platinum-undercut-mullet",
+            "kind": "photo"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/style-field/style-magazine-014-2.webp",
+            "alt": "上外梯后沿露台走向躺椅",
+            "credit": "Push Square",
+            "sourceUrl": "https://www.pushsquare.com/guides/gta-6-magazine-style-locations#hair-platinum-undercut-mullet",
+            "kind": "photo"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/style-field/style-magazine-014-3.webp",
+            "alt": "躺椅附近的杂志拾取位置",
+            "credit": "Push Square",
+            "sourceUrl": "https://www.pushsquare.com/guides/gta-6-magazine-style-locations#hair-platinum-undercut-mullet",
+            "kind": "photo"
+          }
+        ]
       },
       {
         "name": "红色玉米辫顶髻 · Red Braided Cornrows Top Knot",
@@ -215,7 +259,23 @@
         "region": "Key Lento",
         "location": "Key Lento。找到 Dolphin Dr 沿岸的八角形酒店，上到屋顶。日光躺椅旁边有小桌，扫描两者之间的杂志。",
         "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-036",
-        "sourceUrl": "https://www.dexerto.com/wikis/gta-6/hairstyles/red-braided-cornrows-top-knot/"
+        "sourceUrl": "https://www.dexerto.com/wikis/gta-6/hairstyles/red-braided-cornrows-top-knot/",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/style-field/magazine-036-1.webp",
+            "alt": "Key Lento 八角形酒店外观与屋顶",
+            "credit": "Push Square",
+            "sourceUrl": "https://www.pushsquare.com/guides/gta-6-magazine-style-locations#hair-red-braided-cornrows-top-knot-location",
+            "kind": "photo"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/style-field/magazine-036-2.webp",
+            "alt": "屋顶躺椅旁的杂志现场",
+            "credit": "Push Square",
+            "sourceUrl": "https://www.pushsquare.com/guides/gta-6-magazine-style-locations#hair-red-braided-cornrows-top-knot-location",
+            "kind": "photo"
+          }
+        ]
       },
       {
         "name": "红绿碎片寸头 · Green & Red Shards Buzz Cut",
@@ -483,7 +543,23 @@
         "region": "Port Gellhorn",
         "location": "Port Gellhorn。沿 Gellhorn Ave 找外墙写着 Welcome to the Hellhole 的黄色房子。绕到侧门，在门边红色台沿上找杂志。",
         "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-042",
-        "sourceUrl": "https://www.pushsquare.com/guides/gta-6-magazine-style-locations"
+        "sourceUrl": "https://www.pushsquare.com/guides/gta-6-magazine-style-locations",
+        "images": [
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/style-field/magazine-042-1.webp",
+            "alt": "Gellhorn Ave 黄色房屋外观与墙面涂鸦",
+            "credit": "Push Square",
+            "sourceUrl": "https://www.pushsquare.com/guides/gta-6-magazine-style-locations#circles-of-hell-location",
+            "kind": "photo"
+          },
+          {
+            "url": "/gtavi-cn/assets/atlas-extras/style-field/magazine-042-2.webp",
+            "alt": "房屋背面门边的杂志位置",
+            "credit": "Push Square",
+            "sourceUrl": "https://www.pushsquare.com/guides/gta-6-magazine-style-locations#circles-of-hell-location",
+            "kind": "photo"
+          }
+        ]
       },
       {
         "name": "罪城怪物雕塑 · Vice City Monster Sculpture",
