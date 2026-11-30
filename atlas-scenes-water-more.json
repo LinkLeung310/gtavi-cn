@@ -1,0 +1,332 @@
+[
+  {
+    "groupId": "underwater-discoveries",
+    "itemName": "水生动物骸骨 · Aquatic Bones",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-scenes/water-more/aquatic-bones.webp",
+        "alt": "Aquatic Bones：山猫岛西南方远海的完整巨型肋骨与四肢遗骸，画面显示水下发现计数。",
+        "sourceUrl": "https://www.youtube.com/watch?v=gBQTHLYV3tQ&t=880",
+        "credit": "100% Guides · GTA6Ops 来源核对",
+        "kind": "photo",
+        "x": 1476.77,
+        "y": 5376.6
+      },
+      {
+        "url": "/gtavi-cn/assets/atlas-scenes/water-more/easter-egg-051.webp",
+        "alt": "水生动物骸骨 · Aquatic Bones · 远海完整巨型动物颅骨、肋骨与四肢遗骸。",
+        "sourceUrl": "https://gtabest.com/gta-6/map/underwater-discoveries?place=easter-egg-051",
+        "credit": "Mer · GTA Best 社区",
+        "kind": "photo",
+        "x": 1476.77,
+        "y": 5376.6
+      }
+    ]
+  },
+  {
+    "groupId": "underwater-discoveries",
+    "itemName": "失事潜艇 · Wrecked Submarine",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-scenes/water-more/easter-egg-058.webp",
+        "alt": "失事潜艇 · Wrecked Submarine · 潜到海底后可见长条潜艇船体及周围海藻。",
+        "sourceUrl": "https://gtabest.com/gta-6/map/underwater-discoveries?place=easter-egg-058",
+        "credit": "Handré Rique · GTA Best 社区",
+        "kind": "photo",
+        "x": 3735.35,
+        "y": 6972.47
+      }
+    ]
+  },
+  {
+    "groupId": "underwater-discoveries",
+    "itemName": "货轮残骸 · Freighter Wreck",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-scenes/water-more/neon-16.webp",
+        "alt": "货轮残骸 · Freighter Wreck · 货轮船首与折断的甲板。",
+        "sourceUrl": "https://neonbay.gg/",
+        "credit": "ZacCoxTV · NeonBay 图源",
+        "kind": "photo",
+        "x": 3817.27,
+        "y": 6642.27
+      },
+      {
+        "url": "/gtavi-cn/assets/atlas-scenes/water-more/easter-egg-053.webp",
+        "alt": "货轮残骸 · Freighter Wreck · 货轮船体的破损舱口与海底斜坡。",
+        "sourceUrl": "https://gtabest.com/gta-6/map/underwater-discoveries?place=easter-egg-053",
+        "credit": "Handré Rique · GTA Best 社区",
+        "kind": "photo",
+        "x": 3817.27,
+        "y": 6642.27
+      }
+    ]
+  },
+  {
+    "groupId": "underwater-discoveries",
+    "itemName": "山猫岛遗骸 · Bobcat Key Carcass",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-scenes/water-more/neon-27.webp",
+        "alt": "山猫岛遗骸 · Bobcat Key Carcass · 山猫岛近岸海底的肋骨。",
+        "sourceUrl": "https://neonbay.gg/",
+        "credit": "100% Guides · NeonBay 图源",
+        "kind": "photo",
+        "x": 2133.56,
+        "y": 5421.74
+      },
+      {
+        "url": "/gtavi-cn/assets/atlas-scenes/water-more/underwater-007.webp",
+        "alt": "山猫岛遗骸 · Bobcat Key Carcass · 靠近山猫岛海岸的海床遗骸，骨架紧贴海底。",
+        "sourceUrl": "https://gtabest.com/gta-6/map/underwater-discoveries?place=underwater-007",
+        "credit": "Joshua Goss · GTA Best 社区",
+        "kind": "photo",
+        "x": 2133.56,
+        "y": 5421.74
+      }
+    ]
+  },
+  {
+    "groupId": "underwater-discoveries",
+    "itemName": "莱昂尼达湾遗骸 · Leonida Bay Carcass",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-scenes/water-more/neon-26.webp",
+        "alt": "莱昂尼达湾遗骸 · Leonida Bay Carcass · 莱昂尼达湾海床的动物头骨和骨架。",
+        "sourceUrl": "https://neonbay.gg/",
+        "credit": "100% Guides · NeonBay 图源",
+        "kind": "photo",
+        "x": 2083.08,
+        "y": 5722.62
+      },
+      {
+        "url": "/gtavi-cn/assets/atlas-scenes/water-more/underwater-009.webp",
+        "alt": "莱昂尼达湾遗骸 · Leonida Bay Carcass · 夜间潜到莱昂尼达湾海底可见的动物遗骸。",
+        "sourceUrl": "https://gtabest.com/gta-6/map/underwater-discoveries?place=underwater-009",
+        "credit": "grid · GTA Best 社区",
+        "kind": "photo",
+        "x": 2083.08,
+        "y": 5722.62
+      }
+    ]
+  },
+  {
+    "groupId": "underwater-discoveries",
+    "itemName": "帆船残骸 · Wrecked Sailing Ship",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-scenes/water-more/underwater-014.webp",
+        "alt": "帆船残骸 · Wrecked Sailing Ship · 深海帆船残骸的桅杆与索具。",
+        "sourceUrl": "https://gtabest.com/gta-6/map/underwater-discoveries?place=underwater-014",
+        "credit": "Joshua Goss · GTA Best 社区",
+        "kind": "photo",
+        "x": 3925.79,
+        "y": 6452.02
+      }
+    ]
+  },
+  {
+    "groupId": "underwater-discoveries",
+    "itemName": "坠海的战斗机 · Sunken Fighter Plane",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-scenes/water-more/neon-21.webp",
+        "alt": "坠海的战斗机 · Sunken Fighter Plane · 战斗机机翼、尾部和驾驶舱。",
+        "sourceUrl": "https://neonbay.gg/",
+        "credit": "ZacCoxTV · NeonBay 图源",
+        "kind": "photo",
+        "x": 3892.36,
+        "y": 6350.66
+      },
+      {
+        "url": "/gtavi-cn/assets/atlas-scenes/water-more/underwater-020.webp",
+        "alt": "坠海的战斗机 · Sunken Fighter Plane · 海底倒扣的战斗机机翼与尾部。",
+        "sourceUrl": "https://gtabest.com/gta-6/map/underwater-discoveries?place=underwater-020",
+        "credit": "Paul Jurgensen · GTA Best 社区",
+        "kind": "photo",
+        "x": 3892.36,
+        "y": 6350.66
+      }
+    ]
+  },
+  {
+    "groupId": "underwater-discoveries",
+    "itemName": "沉没的大帆船 · Wrecked Galleon",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-scenes/water-more/neon-07.webp",
+        "alt": "沉没的大帆船 · Wrecked Galleon · 沉船直立桅杆与破损船身。",
+        "sourceUrl": "https://neonbay.gg/",
+        "credit": "100% Guides · NeonBay 图源",
+        "kind": "photo",
+        "x": 2655.33,
+        "y": 7379.26
+      }
+    ]
+  },
+  {
+    "groupId": "underwater-discoveries",
+    "itemName": "坠海的私人喷气机 · Downed Private Jet",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-scenes/water-more/neon-08.webp",
+        "alt": "坠海的私人喷气机 · Downed Private Jet · 海底私人喷气机机身及舷窗。",
+        "sourceUrl": "https://neonbay.gg/",
+        "credit": "100% Guides · NeonBay 图源",
+        "kind": "photo",
+        "x": 3057.77,
+        "y": 7320.27
+      }
+    ]
+  },
+  {
+    "groupId": "underwater-discoveries",
+    "itemName": "珊瑚养殖场 · Coral Farm",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-scenes/water-more/neon-09.webp",
+        "alt": "珊瑚养殖场 · Coral Farm · 排列成行的珊瑚培育架。",
+        "sourceUrl": "https://neonbay.gg/",
+        "credit": "100% Guides · NeonBay 图源",
+        "kind": "photo",
+        "x": 2840.38,
+        "y": 7172
+      }
+    ]
+  },
+  {
+    "groupId": "underwater-discoveries",
+    "itemName": "沉没的客机 · Sunken Passenger Jet",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-scenes/water-more/neon-13.webp",
+        "alt": "沉没的客机 · Sunken Passenger Jet · 大型客机机身、机翼和垂直尾翼。",
+        "sourceUrl": "https://neonbay.gg/",
+        "credit": "100% Guides · NeonBay 图源",
+        "kind": "photo",
+        "x": 4020.75,
+        "y": 6780.33
+      }
+    ]
+  },
+  {
+    "groupId": "underwater-discoveries",
+    "itemName": "水下渔船 · Submerged Fishing Boat",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-scenes/water-more/neon-15.webp",
+        "alt": "水下渔船 · Submerged Fishing Boat · 海底完整小型捕鱼船及驾驶舱。",
+        "sourceUrl": "https://neonbay.gg/",
+        "credit": "ZacCoxTV · NeonBay 图源",
+        "kind": "photo",
+        "x": 3966.6,
+        "y": 6639.36
+      }
+    ]
+  },
+  {
+    "groupId": "underwater-discoveries",
+    "itemName": "坠海的直升机 · Sunken Helicopter",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-scenes/water-more/neon-17.webp",
+        "alt": "坠海的直升机 · Sunken Helicopter · 直升机尾梁和旋翼残骸。",
+        "sourceUrl": "https://neonbay.gg/",
+        "credit": "100% Guides · NeonBay 图源",
+        "kind": "photo",
+        "x": 3753.94,
+        "y": 6549.59
+      }
+    ]
+  },
+  {
+    "groupId": "underwater-discoveries",
+    "itemName": "沉没的游艇 · Sunken Yacht",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-scenes/water-more/neon-19.webp",
+        "alt": "沉没的游艇 · Sunken Yacht · 海底游艇船壳与上层结构。",
+        "sourceUrl": "https://neonbay.gg/",
+        "credit": "ZacCoxTV · NeonBay 图源",
+        "kind": "photo",
+        "x": 3777.48,
+        "y": 6428
+      }
+    ]
+  },
+  {
+    "groupId": "underwater-discoveries",
+    "itemName": "水下旅馆 · Underwater Hotel",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-scenes/water-more/neon-23.webp",
+        "alt": "水下旅馆 · Underwater Hotel · 水下旅馆的矩形墙体和开口。",
+        "sourceUrl": "https://neonbay.gg/",
+        "credit": "100% Guides · NeonBay 图源",
+        "kind": "photo",
+        "x": 3174.09,
+        "y": 6674.65
+      }
+    ]
+  },
+  {
+    "groupId": "underwater-discoveries",
+    "itemName": "电车人工礁 · Trolley Car Reefs",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-scenes/water-more/neon-24.webp",
+        "alt": "电车人工礁 · Trolley Car Reefs · 并排沉入海底的电车车厢。",
+        "sourceUrl": "https://neonbay.gg/",
+        "credit": "ZacCoxTV · NeonBay 图源",
+        "kind": "photo",
+        "x": 2684.22,
+        "y": 6506.64
+      }
+    ]
+  },
+  {
+    "groupId": "underwater-discoveries",
+    "itemName": "卡普里湾遗骸 · Capri Sound Carcass",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-scenes/water-more/neon-29.webp",
+        "alt": "卡普里湾遗骸 · Capri Sound Carcass · 卡普里湾沙质海床的小型动物骸骨。",
+        "sourceUrl": "https://neonbay.gg/",
+        "credit": "100% Guides · NeonBay 图源",
+        "kind": "photo",
+        "x": 1362.65,
+        "y": 4496.13
+      }
+    ]
+  },
+  {
+    "groupId": "underwater-discoveries",
+    "itemName": "自拍环 · Selfie Circle",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-scenes/water-more/neon-31.webp",
+        "alt": "自拍环 · Selfie Circle · 海床上围成一圈的人形雕塑。",
+        "sourceUrl": "https://neonbay.gg/",
+        "credit": "100% Guides · NeonBay 图源",
+        "kind": "photo",
+        "x": 1273.35,
+        "y": 3556.39
+      }
+    ]
+  },
+  {
+    "groupId": "underwater-discoveries",
+    "itemName": "海怪雕像 · Kraken Sculpture",
+    "images": [
+      {
+        "url": "/gtavi-cn/assets/atlas-scenes/water-more/neon-32.webp",
+        "alt": "海怪雕像 · Kraken Sculpture · 钢制触手绕过沉船的海怪雕像。",
+        "sourceUrl": "https://neonbay.gg/",
+        "credit": "ZacCoxTV · NeonBay 图源",
+        "kind": "photo",
+        "x": 5228.87,
+        "y": 4909.7
+      }
+    ]
+  }
+]

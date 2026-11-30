@@ -1,0 +1,971 @@
+[
+ {
+  "groupId": "scan-landmarks",
+  "itemName": "Kalaga Lookout",
+  "x": 2746,
+  "y": 1823,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/1d8001934f128a5f10.webp",
+    "alt": "Kalaga Lookout：山上遗址岩檐下的涂鸦岩石（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 2746,
+    "y": 1823
+   }
+  ]
+ },
+ {
+  "groupId": "scan-landmarks",
+  "itemName": "Tallaloko Amphitheater",
+  "x": 3360,
+  "y": 1574,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/c461bcdb6b5e6e069c.webp",
+    "alt": "Tallaloko Amphitheater：露天剧场遗址中央的钟楼（实机场景）。",
+    "credit": "PowerPyx",
+    "sourceUrl": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/#:~:text=Tallaloko%20Amphitheater",
+    "kind": "photo",
+    "x": 3360,
+    "y": 1574
+   }
+  ]
+ },
+ {
+  "groupId": "scan-landmarks",
+  "itemName": "Fleeca Field",
+  "x": 3697,
+  "y": 3864,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/99d0956ea1b51846aa.webp",
+    "alt": "Fleeca Field：Fleeca Field 球场外的 Manatees 标牌（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 3697,
+    "y": 3864
+   }
+  ]
+ },
+ {
+  "groupId": "scan-curiosities",
+  "itemName": "Camp Moonflower",
+  "x": 2746,
+  "y": 3560,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/adddcf6164e789f7a9.webp",
+    "alt": "Camp Moonflower：路边的 Camp Moonflower 木制入口牌（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 2746,
+    "y": 3560
+   }
+  ]
+ },
+ {
+  "groupId": "scan-curiosities",
+  "itemName": "Deserted Home",
+  "x": 2759,
+  "y": 3500,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/ab7f077b2243abd3b1.webp",
+    "alt": "Deserted Home：沼泽边被藤蔓覆盖的废弃木屋（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 2759,
+    "y": 3500
+   }
+  ]
+ },
+ {
+  "groupId": "scan-curiosities",
+  "itemName": "Intriguing Substance",
+  "x": 3808,
+  "y": 1614,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/b475f698043c903b83.webp",
+    "alt": "Intriguing Substance：下水道入口楼梯下流出的绿色黏液（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 3808,
+    "y": 1614
+   }
+  ]
+ },
+ {
+  "groupId": "scan-curiosities",
+  "itemName": "Vibrant Pond",
+  "x": 3024,
+  "y": 6255,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/63fe4e022fc1f86005.webp",
+    "alt": "Vibrant Pond：死鱼池塘岸边的警示牌（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 3024,
+    "y": 6255
+   }
+  ]
+ },
+ {
+  "groupId": "scan-curiosities",
+  "itemName": "C0-B8 Engine",
+  "x": 2699,
+  "y": 1293,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/0b57091fd2474cd51c.webp",
+    "alt": "C0-B8 Engine：埋在山坡上的 C0-B8 火箭引擎残骸（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 2699,
+    "y": 1293
+   }
+  ]
+ },
+ {
+  "groupId": "scan-curiosities",
+  "itemName": "Imperial Spanish Ruins",
+  "x": 2562,
+  "y": 1913,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/3e2221bbca0f18fd0a.webp",
+    "alt": "Imperial Spanish Ruins：西班牙遗址的石塔（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 2562,
+    "y": 1913
+   }
+  ]
+ },
+ {
+  "groupId": "scan-curiosities",
+  "itemName": "Fairy Lane",
+  "x": 2238,
+  "y": 1768,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/a3dc49349007bdc176.webp",
+    "alt": "Fairy Lane：林间树干上的红色仙子小屋（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 2238,
+    "y": 1768
+   }
+  ]
+ },
+ {
+  "groupId": "scan-sculptures",
+  "itemName": "Flam Gummies",
+  "x": 4270,
+  "y": 3992,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/f3fbc271dea802d19c.webp",
+    "alt": "Flam Gummies：Panos Plaza 水边漂浮的彩色熊雕塑（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 4270,
+    "y": 3992
+   }
+  ]
+ },
+ {
+  "groupId": "scan-sculptures",
+  "itemName": "Junkyard T-Rex",
+  "x": 3294,
+  "y": 1388,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/f0b20502cdb7bc57df.webp",
+    "alt": "Junkyard T-Rex：用轮毂与金属零件拼成的恐龙（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 3294,
+    "y": 1388
+   }
+  ]
+ },
+ {
+  "groupId": "scan-sculptures",
+  "itemName": "Grassrivers Visitor Center Status",
+  "x": 3285,
+  "y": 6074,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/eb585d9e8c8e1e4709.webp",
+    "alt": "Grassrivers Visitor Center Status：Grassrivers 游客中心前的动物雕像（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 3285,
+    "y": 6074
+   }
+  ]
+ },
+ {
+  "groupId": "scan-sculptures",
+  "itemName": "Chariot to Valhalla",
+  "x": 2464,
+  "y": 1584,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/73e2382b039dd53841.webp",
+    "alt": "Chariot to Valhalla：Rockledge Rd 路边纪念地的雕塑（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 2464,
+    "y": 1584
+   }
+  ]
+ },
+ {
+  "groupId": "scan-sculptures",
+  "itemName": "Princess Robot Bubblegum Statue",
+  "x": 5058,
+  "y": 3646,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/3c9e3781d17145b646.webp",
+    "alt": "Princess Robot Bubblegum Statue：Y Hotel 停车场旁的三座金色头像（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 5058,
+    "y": 3646
+   }
+  ]
+ },
+ {
+  "groupId": "scan-peewee",
+  "itemName": "Vice-Dale 广告牌",
+  "x": 3217.07,
+  "y": 3897.32,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/d9d9c0daec0623fc88.webp",
+    "alt": "Vice-Dale 广告牌：Balsero US-10 匝道旁的 Peewees 广告牌（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 3217.07,
+    "y": 3897.32
+   }
+  ]
+ },
+ {
+  "groupId": "scan-peewee",
+  "itemName": "Mariana 广告牌",
+  "x": 2533.74,
+  "y": 4898.34,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/4c7d254e0936304f4c.webp",
+    "alt": "Mariana 广告牌：US-82 中央分隔带的 Peewees 广告牌（实机场景）。",
+    "credit": "PowerPyx",
+    "sourceUrl": "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/#:~:text=Billboard%20%231%20%E2%80%93%20Mariana%20County%20Billboard",
+    "kind": "photo",
+    "x": 2533.74,
+    "y": 4898.34
+   }
+  ]
+ },
+ {
+  "groupId": "scan-peewee",
+  "itemName": "Lummox 广告牌",
+  "x": 2402.81,
+  "y": 1777.48,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/5fb0d6eacfa08da2f8.webp",
+    "alt": "Lummox 广告牌：Grayson 东南方公路旁树林边的 Peewees 广告牌（实机场景）。",
+    "credit": "PowerPyx",
+    "sourceUrl": "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/#:~:text=Billboard%20%234%20%E2%80%93%20Lummox%20County%20Billboard",
+    "kind": "photo",
+    "x": 2402.81,
+    "y": 1777.48
+   }
+  ]
+ },
+ {
+  "groupId": "scan-peewee",
+  "itemName": "Leonard 广告牌",
+  "x": 3706.94,
+  "y": 2169.05,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/d7863a828db8e8bef7.webp",
+    "alt": "Leonard 广告牌：Waning Sands 西北方铁路旁的 Peewees 广告牌（实机场景）。",
+    "credit": "PowerPyx",
+    "sourceUrl": "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/#:~:text=Billboard%20%233%20%E2%80%93%20Leonard%20County%20Billboard",
+    "kind": "photo",
+    "x": 3706.94,
+    "y": 2169.05
+   }
+  ]
+ },
+ {
+  "groupId": "scan-utility",
+  "itemName": "地面标记 9",
+  "x": 4876.18,
+  "y": 4189.33,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/9a93241ca542c9470f.webp",
+    "alt": "地面标记 9：Ocean Beach · 在 Koko Blvd 与 Admiral Cswy 路口，查看 Luxx Artemis Heights 门前人行道（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 4876.18,
+    "y": 4189.33
+   }
+  ]
+ },
+ {
+  "groupId": "scan-utility",
+  "itemName": "地面标记 10",
+  "x": 5020.82,
+  "y": 4188.74,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/1ca25160a135fc46c4.webp",
+    "alt": "地面标记 10：Ocean Beach · 到 Seaview Blvd 与 Shore Dr 路口，看 Hathaway Apartments 门前地面（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 5020.82,
+    "y": 4188.74
+   }
+  ]
+ },
+ {
+  "groupId": "scan-utility",
+  "itemName": "地面标记 11",
+  "x": 4974.23,
+  "y": 3994.96,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/ee67d783905dbdd233.webp",
+    "alt": "地面标记 11：Ocean Beach · 沿 Grape St 到 Jollies 门前，扫描人行道（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 4974.23,
+    "y": 3994.96
+   }
+  ]
+ },
+ {
+  "groupId": "scan-utility",
+  "itemName": "地面标记 12",
+  "x": 4909.42,
+  "y": 3779.68,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/2d1bb03ef8d4f31d48.webp",
+    "alt": "地面标记 12：Ocean Beach · 在 Cabega St 的 Tootsie Katz Shrimp House 店门口地面（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 4909.42,
+    "y": 3779.68
+   }
+  ]
+ },
+ {
+  "groupId": "scan-utility",
+  "itemName": "地面标记 15",
+  "x": 4923.62,
+  "y": 4056.06,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/e41796a3e47f058142.webp",
+    "alt": "地面标记 15：Ocean Beach · 沿 Huevo St 找 Bean Machine 咖啡馆，检查门前人行道（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 4923.62,
+    "y": 4056.06
+   }
+  ]
+ },
+ {
+  "groupId": "scan-utility",
+  "itemName": "地面标记 7",
+  "x": 5025.71,
+  "y": 4355.61,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/bad28b7715e9144076.webp",
+    "alt": "地面标记 7：Ocean Beach · 在南侧 Shore Dr 的 Positano Towers 大楼门口（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 5025.71,
+    "y": 4355.61
+   }
+  ]
+ },
+ {
+  "groupId": "scan-utility",
+  "itemName": "地面标记 2",
+  "x": 4808.28,
+  "y": 3759,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/2eef04cd161f6aa183.webp",
+    "alt": "地面标记 2：Ocean Beach · 在 Harborside Ave 尽头附近，Maritime Court Luxury Apartments 门前（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 4808.28,
+    "y": 3759
+   }
+  ]
+ },
+ {
+  "groupId": "scan-utility",
+  "itemName": "地面标记 3",
+  "x": 4797.03,
+  "y": 3999.85,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/f4a7d608a4db3ef811.webp",
+    "alt": "地面标记 3：Ocean Beach · 走到 Portside Ln 绕过蓝白建筑的拐弯处，看路面标记（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 4797.03,
+    "y": 3999.85
+   }
+  ]
+ },
+ {
+  "groupId": "scan-utility",
+  "itemName": "地面标记 4",
+  "x": 5041.77,
+  "y": 4062.74,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/8540eca56088fa365e.webp",
+    "alt": "地面标记 4：Ocean Beach · 在 Shore Dr 与 Huevo St 的 Banana Hole 酒吧门前人行道（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 5041.77,
+    "y": 4062.74
+   }
+  ]
+ },
+ {
+  "groupId": "scan-utility",
+  "itemName": "地面标记 5",
+  "x": 5009.85,
+  "y": 3817.56,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/46456ea805c54cf32d.webp",
+    "alt": "地面标记 5：Ocean Beach · 沿 D St 走到 Atlantic Ave 路口，Fuji Kitchen 正门前（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 5009.85,
+    "y": 3817.56
+   }
+  ]
+ },
+ {
+  "groupId": "scan-utility",
+  "itemName": "地面标记 14",
+  "x": 4935.11,
+  "y": 3374.72,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/6fb460bfabe3aa802d.webp",
+    "alt": "地面标记 14：Washington Beach · Northside Ave 附近的 Wash Haus 自助洗衣店门前（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 4935.11,
+    "y": 3374.72
+   }
+  ]
+ },
+ {
+  "groupId": "scan-utility",
+  "itemName": "地面标记 13",
+  "x": 5068.67,
+  "y": 3699.02,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/3ad7aba47ad37b2f45.webp",
+    "alt": "地面标记 13：Washington Beach · 沿 Barlow St 向海岸走，在 Sea Scoop Cafe 门前找标记（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 5068.67,
+    "y": 3699.02
+   }
+  ]
+ },
+ {
+  "groupId": "scan-utility",
+  "itemName": "地面标记 1",
+  "x": 5067.97,
+  "y": 3536.67,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/931356e165368f8bc0.webp",
+    "alt": "地面标记 1：Washington Beach · Shorebeach Rd 附近的小街上，High Tide Hotel 门前（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 5067.97,
+    "y": 3536.67
+   }
+  ]
+ },
+ {
+  "groupId": "scan-utility",
+  "itemName": "地面标记 6",
+  "x": 4794.75,
+  "y": 3248.41,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/74c97bf107afcf40c5.webp",
+    "alt": "地面标记 6：Washington Beach · 在北面的 Mariposa Ave，米色和蓝绿色的楼房门前（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 4794.75,
+    "y": 3248.41
+   }
+  ]
+ },
+ {
+  "groupId": "scan-utility",
+  "itemName": "地面标记 8",
+  "x": 4919.21,
+  "y": 3562.54,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/2abf54179269d4105f.webp",
+    "alt": "地面标记 8：Washington Beach · Oldby 岛 · 在 Oldby 岛 Oleander Blvd 与 SW 4th St 路口，Hotel Sapphire 门前（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 4919.21,
+    "y": 3562.54
+   }
+  ]
+ },
+ {
+  "groupId": "ahol-wheels",
+  "itemName": "Crosstown · 轮圈 114",
+  "x": 3969.44,
+  "y": 3934.82,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/e90a5f551ba52ae732.webp",
+    "alt": "Crosstown · 轮圈 114：Pedro’s Paint & Body Shop 墙边的 AHOL 轮圈（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 3969.44,
+    "y": 3934.82
+   }
+  ]
+ },
+ {
+  "groupId": "ahol-pallets",
+  "itemName": "Peacock Bay · 托盘 432",
+  "x": 3833.05,
+  "y": 4919.7,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/8c9ddc03313e6de512.webp",
+    "alt": "Peacock Bay · 托盘 432：Peacock Bay 银行外墙梯子下的 AHOL 托盘（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 3833.05,
+    "y": 4919.7
+   }
+  ]
+ },
+ {
+  "groupId": "ahol-chairs",
+  "itemName": "La Perle · 椅子 98",
+  "x": 3805.24,
+  "y": 3799.35,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/d7a1752656e704129b.webp",
+    "alt": "La Perle · 椅子 98：La Perle 小商场侧面铁门内的 AHOL 椅子（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 3805.24,
+    "y": 3799.35
+   }
+  ]
+ },
+ {
+  "groupId": "1010-murals",
+  "itemName": "Extraction Service",
+  "x": 4124,
+  "y": 4305,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/2748b226c8a29d0d63.webp",
+    "alt": "Extraction Service：从 New Quay Plaza 屋顶俯拍下方彩绘（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 4124,
+    "y": 4305
+   }
+  ]
+ },
+ {
+  "groupId": "1010-murals",
+  "itemName": "You Signed the Terms & Conditions",
+  "x": 4055,
+  "y": 3888,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/baee12d4973f0bbe6c.webp",
+    "alt": "You Signed the Terms & Conditions：Crosstown 高架车站的彩绘列车（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 4055,
+    "y": 3888
+   }
+  ]
+ },
+ {
+  "groupId": "1010-murals",
+  "itemName": "Loophole Architecture",
+  "x": 3802,
+  "y": 3979,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/9b84a62d9901170f64.webp",
+    "alt": "Loophole Architecture：从 Parlor Apartments 屋顶望向对面的彩色圆形楼顶（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 3802,
+    "y": 3979
+   }
+  ]
+ },
+ {
+  "groupId": "1010-murals",
+  "itemName": "Compliance Theater",
+  "x": 4119,
+  "y": 4440,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/5731b923a3898fd485.webp",
+    "alt": "Compliance Theater：从 Piker Financial Center 天线旁俯拍下方彩绘（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 4119,
+    "y": 4440
+   }
+  ]
+ },
+ {
+  "groupId": "1010-murals",
+  "itemName": "Privatized Pains Socialized Gains",
+  "x": 4832,
+  "y": 3724,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/50ee1ea607a7061b93.webp",
+    "alt": "Privatized Pains Socialized Gains：Ocean Beach 停车楼东南角下方的完整彩绘（实机场景）。",
+    "credit": "PowerPyx",
+    "sourceUrl": "https://www.powerpyx.com/gta-6-all-1010-mural-locations/#:~:text=Mural%20%234%20%E2%80%93%20Privatized%20Pains%20Socialized%20Gains",
+    "kind": "photo",
+    "x": 4832,
+    "y": 3724
+   }
+  ]
+ },
+ {
+  "groupId": "wyman-wrecks",
+  "itemName": "67 Transgressor · 残骸 1",
+  "x": 1836.56,
+  "y": 2853.88,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/e6a98e86ae553bd2ab.webp",
+    "alt": "67 Transgressor · 残骸 1：Port Gellhorn 拖车营地树下混凝土台上的蓝色残车（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 1836.56,
+    "y": 2853.88
+   }
+  ]
+ },
+ {
+  "groupId": "wyman-wrecks",
+  "itemName": "67 Transgressor · 残骸 2",
+  "x": 1867.98,
+  "y": 2626.91,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/2cceb48419d2c2c6ff.webp",
+    "alt": "67 Transgressor · 残骸 2：Gellhorn Ave 向日葵蓝屋后方的木制车库内残车（实机场景）。",
+    "credit": "PC Gamer · Rockstar Games（原视频截帧）",
+    "sourceUrl": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-transgressor-locations/#section-opposite-the-stash-house",
+    "kind": "photo",
+    "x": 1867.98,
+    "y": 2626.91
+   }
+  ]
+ },
+ {
+  "groupId": "wyman-wrecks",
+  "itemName": "67 Transgressor · 残骸 3",
+  "x": 1867.75,
+  "y": 3256.67,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/5be0efa58eff31ffb7.webp",
+    "alt": "67 Transgressor · 残骸 3：Dirt Merchants 后方木栅栏旁的残车（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 1867.75,
+    "y": 3256.67
+   }
+  ]
+ },
+ {
+  "groupId": "wyman-wrecks",
+  "itemName": "70 Riata · 残骸 1",
+  "x": 3251.69,
+  "y": 6639.62,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/a3d6d1ff2840ffc6a0.webp",
+    "alt": "70 Riata · 残骸 1：Key Lento 警方扣车场对面高脚屋下的残车（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 3251.69,
+    "y": 6639.62
+   }
+  ]
+ },
+ {
+  "groupId": "wyman-wrecks",
+  "itemName": "70 Riata · 残骸 2",
+  "x": 1933.41,
+  "y": 6739.02,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/9639500d1b8f704aab.webp",
+    "alt": "70 Riata · 残骸 2：Southwind 水边高脚屋下的残车（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 1933.41,
+    "y": 6739.02
+   }
+  ]
+ },
+ {
+  "groupId": "wyman-wrecks",
+  "itemName": "70 Riata · 残骸 3",
+  "x": 3329.26,
+  "y": 5995.85,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/5a9a5ff52da8243716.webp",
+    "alt": "70 Riata · 残骸 3：Old Fort Rd 废弃加油站后部棚下的残车（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 3329.26,
+    "y": 5995.85
+   }
+  ]
+ },
+ {
+  "groupId": "wyman-wrecks",
+  "itemName": "64 Mamba GT · 残骸 1",
+  "x": 2418.53,
+  "y": 3364.62,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/847801ed7b0b6ac5e2.webp",
+    "alt": "64 Mamba GT · 残骸 1：州立监狱北侧农舍独立车库内的 Mamba GT（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 2418.53,
+    "y": 3364.62
+   }
+  ]
+ },
+ {
+  "groupId": "wyman-wrecks",
+  "itemName": "64 Mamba GT · 残骸 2",
+  "x": 3307.64,
+  "y": 2704.79,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/656f10778aa444d3ba.webp",
+    "alt": "64 Mamba GT · 残骸 2：Ambrosia Xero 加油站后巷车库内的 Mamba GT（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 3307.64,
+    "y": 2704.79
+   }
+  ]
+ },
+ {
+  "groupId": "wyman-wrecks",
+  "itemName": "64 Mamba GT · 残骸 3",
+  "x": 3006.07,
+  "y": 1084.41,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/8e0ef9be31ea1bf147.webp",
+    "alt": "64 Mamba GT · 残骸 3：Moreau 断桥下水中的 Mamba GT（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 3006.07,
+    "y": 1084.41
+   }
+  ]
+ },
+ {
+  "groupId": "wyman-wrecks",
+  "itemName": "64 Mamba GT · 残骸 4",
+  "x": 2833.93,
+  "y": 2495.12,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/ca3e396708454901fd.webp",
+    "alt": "64 Mamba GT · 残骸 4：Thrillbilly Mud Club 泥地赛道旁池塘中的 Mamba GT（实机场景）。",
+    "credit": "SimDEX · Rockstar Games（经 GTA6Zero）",
+    "sourceUrl": "https://gta6zero.com/en/map/wyman-mamba-gt-3",
+    "kind": "photo",
+    "x": 2833.93,
+    "y": 2495.12
+   }
+  ]
+ },
+ {
+  "groupId": "wyman-wrecks",
+  "itemName": "Reynolds Kit Car · 残骸 1",
+  "x": 3766.38,
+  "y": 4473.33,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/c4c420ffc4cc906405.webp",
+    "alt": "Reynolds Kit Car · 残骸 1：Willie’s Service Center 车库内的 Reynolds Kit Car（实机场景）。",
+    "credit": "PC Gamer · Rockstar Games（原视频截帧）",
+    "sourceUrl": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-kit-car-locations/#section-at-willie-s-service-center-in-south-vice-city",
+    "kind": "photo",
+    "x": 3766.38,
+    "y": 4473.33
+   }
+  ]
+ },
+ {
+  "groupId": "wyman-wrecks",
+  "itemName": "Reynolds Kit Car · 残骸 2",
+  "x": 4621.53,
+  "y": 3721.59,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/4a4ac241f341b0085f.webp",
+    "alt": "Reynolds Kit Car · 残骸 2：Casanova Island 木门内车道上的 Reynolds Kit Car（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 4621.53,
+    "y": 3721.59
+   }
+  ]
+ },
+ {
+  "groupId": "wyman-wrecks",
+  "itemName": "Reynolds Kit Car · 残骸 3",
+  "x": 1366.48,
+  "y": 3087.63,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/a70ced90082f8221e4.webp",
+    "alt": "Reynolds Kit Car · 残骸 3：Wild Hog Point 海滩集装箱内的 Reynolds Kit Car（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 1366.48,
+    "y": 3087.63
+   }
+  ]
+ },
+ {
+  "groupId": "wyman-wrecks",
+  "itemName": "Reynolds Kit Car · 残骸 4",
+  "x": 2431.21,
+  "y": 5595.15,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/32d12f1dc34ab813f2.webp",
+    "alt": "Reynolds Kit Car · 残骸 4：Donnie’s Auto Repair 后巷中的 Reynolds Kit Car（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 2431.21,
+    "y": 5595.15
+   }
+  ]
+ },
+ {
+  "groupId": "wyman-wrecks",
+  "itemName": "Reynolds Kit Car · 残骸 5",
+  "x": 1489.64,
+  "y": 4067.51,
+  "images": [
+   {
+    "url": "/gtavi-cn/assets/atlas-scenes/cards-more/efce4cfa53f56d9c62.webp",
+    "alt": "Reynolds Kit Car · 残骸 5：Capri 别墅木边框车库内的 Reynolds Kit Car（实机场景）。",
+    "credit": "IGN · Rockstar Games（经 GTA6 Life）",
+    "sourceUrl": "https://gta6-life.com/en/tools/interactive-map/",
+    "kind": "photo",
+    "x": 1489.64,
+    "y": 4067.51
+   }
+  ]
+ }
+]
